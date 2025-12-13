@@ -16,7 +16,7 @@
 	"player": {
 		"js": "pano2vr_player.js"
 	},
-	"creationdate": "2025-12-10T15:43:58.898Z",
+	"creationdate": "2025-12-13T06:57:09.689Z",
 	"configuration": "pano.xml",
 	"preview": {
 		"img": "preview.jpg",

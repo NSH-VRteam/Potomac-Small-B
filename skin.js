@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.8/20986
 // Filename: NSH-360 UI.ggsk
-// Generated 2025-12-10T21:13:13
+// Generated 2025-12-13T12:27:08
 
 function pano2vrSkin(player,base) {
 	player.addVariable('Room_visibility_1F', 2, false, { ignoreInState: 0  });
@@ -1540,6 +1540,7 @@ function pano2vrSkin(player,base) {
 				me._rooms_blur_bg_ph.ggParameter.rx=0;me._rooms_blur_bg_ph.ggParameter.ry=-180;
 				me._rooms_blur_bg_ph.style.transform=parameterToTransform(me._rooms_blur_bg_ph.ggParameter);
 			}
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._room_name_p_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -4700,6 +4701,7 @@ function pano2vrSkin(player,base) {
 				me.__3rd_floornames_ph.ggVisible=true;
 			}
 			player.setVariableValue('product_hotspot', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._floorplan_b_ph.onmouseenter=function (e) {
 			me.elementMouseOver['floorplan_b_ph']=true;
@@ -5002,6 +5004,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_2F', false);
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._floors_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -5586,6 +5589,7 @@ function pano2vrSkin(player,base) {
 				me._floors_blur_bg_ph.ggParameter.rx=0;me._floors_blur_bg_ph.ggParameter.ry=-180;
 				me._floors_blur_bg_ph.style.transform=parameterToTransform(me._floors_blur_bg_ph.ggParameter);
 			}
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._floor_indication_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -5872,6 +5876,7 @@ function pano2vrSkin(player,base) {
 			me._floors_blur_bg_ph.ggParameter.rx=0;me._floors_blur_bg_ph.ggParameter.ry=0;
 			me._floors_blur_bg_ph.style.transform=parameterToTransform(me._floors_blur_bg_ph.ggParameter);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._minimap_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -6384,6 +6389,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_2F', false);
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._contact_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -7429,6 +7435,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('Floor_Visibility', false);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._extrerior_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -8030,6 +8037,7 @@ function pano2vrSkin(player,base) {
 			me._left_top_cornerpotrait.style.visibility='hidden';
 			me._left_top_cornerpotrait.ggVisible=false;
 			player.setVariableValue('product_hotspot', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._guide_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -8302,6 +8310,7 @@ function pano2vrSkin(player,base) {
 			me._left_top_cornerpotrait.style.visibility='hidden';
 			me._left_top_cornerpotrait.ggVisible=false;
 			player.setVariableValue('product_hotspot', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._showreel_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -8389,6 +8398,7 @@ function pano2vrSkin(player,base) {
 		me._previous_b_ph.logicBlock_position();
 		me._previous_b_ph.onclick=function (e) {
 			player.openNext("{"+player.getLastVisitedNode()+"}","$(cur)");
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._previous_b_ph.ggUpdatePosition=function (useTransition) {
 		}
@@ -15591,6 +15601,7 @@ function pano2vrSkin(player,base) {
 		el.className="ggskin ggskin_button ";
 		el.ggType='button';
 		hs ='';
+		hs+='z-index: 2;';
 		hs+='cursor : pointer;';
 		hs+='height : 220px;';
 		hs+='position : absolute;';
@@ -15623,18 +15634,19 @@ function pano2vrSkin(player,base) {
 		el.ggMapId = 'FirstFloor';
 		el.ggId="Mini Map";
 		el.ggDx=15;
-		el.ggDy=0;
+		el.ggDy=-1;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_map ";
 		el.ggType='map';
 		hs ='';
+		hs+='z-index: 2;';
 		hs+='border : 0px solid #000000;';
 		hs+='height : 230px;';
 		hs+='left : calc(50% - ((250px + 0px) / 2) + 15px);';
 		hs+='overflow : hidden;';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((230px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((230px + 0px) / 2) - 1px);';
 		hs+='visibility : inherit;';
 		hs+='width : 250px;';
 		hs+='pointer-events:auto;';
@@ -15760,6 +15772,7 @@ function pano2vrSkin(player,base) {
 			}
 			me._floors_blur_bg.ggParameter.rx=-10;me._floors_blur_bg.ggParameter.ry=-225;
 			me._floors_blur_bg.style.transform=parameterToTransform(me._floors_blur_bg.ggParameter);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._minimap_cb.onmouseenter=function (e) {
 			me.elementMouseOver['minimap_cb']=true;
@@ -15928,8 +15941,8 @@ function pano2vrSkin(player,base) {
 		hs+='border : 0px solid #000000;';
 		hs+='height : 220px;';
 		hs+='position : absolute;';
-		hs+='right : 0px;';
-		hs+='top : -2px;';
+		hs+='right : 2px;';
+		hs+='top : 2px;';
 		hs+='visibility : inherit;';
 		hs+='width : 225px;';
 		hs+='pointer-events:auto;';
@@ -16094,6 +16107,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_3F', !player.getVariableValue('Room_visibility_3F'));
 			player.setVariableValue('Floor_Visibility', false);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._room_name_p.onmouseenter=function (e) {
 			me._room_name_p__img.src=me._room_name_p__img.ggOverSrc;
@@ -19510,6 +19524,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_2F', false);
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._floors_b.onmouseenter=function (e) {
 			me._floors_b__img.src=me._floors_b__img.ggOverSrc;
@@ -19997,6 +20012,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_2F', false);
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._floor_indication_b.onmouseenter=function (e) {
 			me._floor_indication_b__img.src=me._floor_indication_b__img.ggOverSrc;
@@ -20362,6 +20378,7 @@ function pano2vrSkin(player,base) {
 			me._floors_blur_bg.ggParameter.rx=0;me._floors_blur_bg.ggParameter.ry=0;
 			me._floors_blur_bg.style.transform=parameterToTransform(me._floors_blur_bg.ggParameter);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._minimap_b.onmouseenter=function (e) {
 			me._minimap_b__img.src=me._minimap_b__img.ggOverSrc;
@@ -21331,6 +21348,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_2F', false);
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._contact.onmouseenter=function (e) {
 			me._contact__img.src=me._contact__img.ggOverSrc;
@@ -21621,7 +21639,7 @@ function pano2vrSkin(player,base) {
 		hs+='width: 100%;';
 		hs+='height: auto;';
 		hs+='max-height: 100%;';
-		hs+='font-size: 20px;';
+		hs+='font-size: 15px;';
 		hs+='font-weight: 300;';
 		hs+='text-align: left;';
 		hs+='position: absolute;';
@@ -21685,7 +21703,7 @@ function pano2vrSkin(player,base) {
 		hs+='width: 100%;';
 		hs+='height: auto;';
 		hs+='max-height: 100%;';
-		hs+='font-size: 25px;';
+		hs+='font-size: 20px;';
 		hs+='font-weight: 300;';
 		hs+='text-align: left;';
 		hs+='position: absolute;';
@@ -21975,7 +21993,7 @@ function pano2vrSkin(player,base) {
 		el.ggSubElement = els;
 		el.ggId="Phone icon";
 		el.ggDx=-90;
-		el.ggDy=78;
+		el.ggDy=70;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_image ";
@@ -21984,7 +22002,7 @@ function pano2vrSkin(player,base) {
 		hs+='height : 20px;';
 		hs+='left : calc(50% - ((20px + 0px) / 2) - 90px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((20px + 0px) / 2) + 78px);';
+		hs+='top : calc(50% - ((20px + 0px) / 2) + 70px);';
 		hs+='visibility : inherit;';
 		hs+='width : 20px;';
 		hs+='pointer-events:auto;';
@@ -22023,7 +22041,7 @@ function pano2vrSkin(player,base) {
 		el.ggSubElement = els;
 		el.ggId="Mail icon";
 		el.ggDx=-90;
-		el.ggDy=115;
+		el.ggDy=106;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_image ";
@@ -22032,7 +22050,7 @@ function pano2vrSkin(player,base) {
 		hs+='height : 16px;';
 		hs+='left : calc(50% - ((20px + 0px) / 2) - 90px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((16px + 0px) / 2) + 115px);';
+		hs+='top : calc(50% - ((16px + 0px) / 2) + 106px);';
 		hs+='visibility : inherit;';
 		hs+='width : 20px;';
 		hs+='pointer-events:auto;';
@@ -22582,6 +22600,7 @@ function pano2vrSkin(player,base) {
 			player.setVariableValue('Room_visibility_3F', false);
 			player.setVariableValue('Floor_Visibility', false);
 			player.setVariableValue('contactpanel', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._extrerior_b.onmouseenter=function (e) {
 			me._extrerior_b__img.src=me._extrerior_b__img.ggOverSrc;
@@ -22904,6 +22923,7 @@ function pano2vrSkin(player,base) {
 			me._laptop_qg.style.visibility='hidden';
 			me._laptop_qg.ggVisible=false;
 			player.setVariableValue('product_hotspot', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._guide_b.onmouseenter=function (e) {
 			me._guide_b__img.src=me._guide_b__img.ggOverSrc;
@@ -23387,6 +23407,7 @@ function pano2vrSkin(player,base) {
 				player.playSound("Showreel","0");
 			}
 			player.setVariableValue('product_hotspot', false);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._showreel_b.onmouseenter=function (e) {
 			me._showreel_b__img.src=me._showreel_b__img.ggOverSrc;
@@ -23575,6 +23596,7 @@ function pano2vrSkin(player,base) {
 		}
 		me._previous_b.onclick=function (e) {
 			player.openNext("{"+player.getLastVisitedNode()+"}","$(cur)");
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._previous_b.onmouseenter=function (e) {
 			me._previous_b__img.src=me._previous_b__img.ggOverSrc;
@@ -29193,8 +29215,8 @@ function pano2vrSkin(player,base) {
 				var id = ids[i];
 				var coords = player.getNodeMapCoordsInPercent(id, me._mini_map.ggMapId);
 				if (coords.length>=2) {
-					me._mini_map.ggHMarkerAnchorOffset = 12;
-					me._mini_map.ggVMarkerAnchorOffset = 20;
+					me._mini_map.ggHMarkerAnchorOffset = 100;
+					me._mini_map.ggVMarkerAnchorOffset = 100;
 					var markerParent = new Object();
 					markerParent.ggElementNodeId=function() { return id };
 					var markerClass = new SkinElement_map_pin_Class(me, markerParent);
@@ -29416,8 +29438,8 @@ function pano2vrSkin(player,base) {
 				var id = ids[i];
 				var coords = player.getNodeMapCoordsInPercent(id, me._floorplans.ggMapId);
 				if (coords.length>=2) {
-					me._floorplans.ggHMarkerAnchorOffset = 12;
-					me._floorplans.ggVMarkerAnchorOffset = 20;
+					me._floorplans.ggHMarkerAnchorOffset = 100;
+					me._floorplans.ggVMarkerAnchorOffset = 100;
 					var markerParent = new Object();
 					markerParent.ggElementNodeId=function() { return id };
 					var markerClass = new SkinElement_map_pin_Class(me, markerParent);
@@ -29456,16 +29478,6 @@ function pano2vrSkin(player,base) {
 		me._device_trigger.logicBlock_visible();
 		me._outside_close_for_small_product.logicBlock_backgroundcolor();
 		player.addListener('changenode', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_changenode();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_changenode();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_changenode();
@@ -29922,16 +29934,6 @@ function pano2vrSkin(player,base) {
 			me._outside_close_for_small_product.logicBlock_backgroundcolor();
 		});
 		player.addListener('configloaded', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_configloaded();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_configloaded();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_configloaded();
@@ -30331,12 +30333,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			me._outside_close_for_small_product.logicBlock_backgroundcolor();
 		});
 		player.addListener('hastouch', function(event) {
-			for (var i=0; i < me._mini_map_ph.ggMarkerInstances.length; i++) {
-				me._mini_map_ph.ggMarkerInstances[i].ggEvent_hastouch();
-			}
-			for (var i=0; i < me._floorplans_ph.ggMarkerInstances.length; i++) {
-				me._floorplans_ph.ggMarkerInstances[i].ggEvent_hastouch();
-			}
 			for (var i=0; i < me._mini_map.ggMarkerInstances.length; i++) {
 				me._mini_map.ggMarkerInstances[i].ggEvent_hastouch();
 			}
@@ -30386,16 +30382,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			me._switch_01.logicBlock_alpha();
 		});
 		player.addListener('varchanged_Desktop', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_varchanged_Desktop();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_varchanged_Desktop();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_varchanged_Desktop();
@@ -30605,6 +30591,12 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			}
 			me._productpanel_wolf_ph_land.logicBlock_visible();
 			me._productpanel_wolf_ph_port.logicBlock_visible();
+			for (var i=0; i < me._mini_map.ggMarkerInstances.length; i++) {
+				me._mini_map.ggMarkerInstances[i].ggEvent_varchanged_Hotspot_Visibility();
+			}
+			for (var i=0; i < me._floorplans.ggMarkerInstances.length; i++) {
+				me._floorplans.ggMarkerInstances[i].ggEvent_varchanged_Hotspot_Visibility();
+			}
 		});
 		player.addListener('varchanged_Map_Pin_Normal_E', function(event) {
 			for (var i=0; i < me._mini_map_ph.ggMarkerInstances.length; i++) {
@@ -30812,16 +30804,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			me._product_heading_ph_land.logicBlock_position();
 		});
 		player.addListener('varchanged_ProductNum', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_varchanged_ProductNum();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_varchanged_ProductNum();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_varchanged_ProductNum();
@@ -31160,16 +31142,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			me._right_top_corner_panel.logicBlock_visible();
 		});
 		player.addListener('varchanged_closeinfo', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_varchanged_closeinfo();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_varchanged_closeinfo();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_varchanged_closeinfo();
@@ -31291,31 +31263,7 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			me._contact_panel_blur_bg.logicBlock_position();
 			me._contact_panel_blur_bg.logicBlock_alpha();
 		});
-		player.addListener('varchanged_map_T_Active', function(event) {
-			for (var i=0; i < me._mini_map_ph.ggMarkerInstances.length; i++) {
-				me._mini_map_ph.ggMarkerInstances[i].ggEvent_varchanged_map_T_Active();
-			}
-			for (var i=0; i < me._floorplans_ph.ggMarkerInstances.length; i++) {
-				me._floorplans_ph.ggMarkerInstances[i].ggEvent_varchanged_map_T_Active();
-			}
-			for (var i=0; i < me._mini_map.ggMarkerInstances.length; i++) {
-				me._mini_map.ggMarkerInstances[i].ggEvent_varchanged_map_T_Active();
-			}
-			for (var i=0; i < me._floorplans.ggMarkerInstances.length; i++) {
-				me._floorplans.ggMarkerInstances[i].ggEvent_varchanged_map_T_Active();
-			}
-		});
 		player.addListener('varchanged_product_hotspot', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_varchanged_product_hotspot();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_varchanged_product_hotspot();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_varchanged_product_hotspot();
@@ -31418,16 +31366,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			}
 		});
 		player.addListener('varchanged_ui_mode', function(event) {
-			if (hotspotTemplates.hasOwnProperty('Sample 2')) {
-				for(var i = 0; i < hotspotTemplates['Sample 2'].length; i++) {
-					hotspotTemplates['Sample 2'][i].ggEvent_varchanged_ui_mode();
-				}
-			}
-			if (hotspotTemplates.hasOwnProperty('Sample')) {
-				for(var i = 0; i < hotspotTemplates['Sample'].length; i++) {
-					hotspotTemplates['Sample'][i].ggEvent_varchanged_ui_mode();
-				}
-			}
 			if (hotspotTemplates.hasOwnProperty('Signature Hardware-Boyce free standing tub')) {
 				for(var i = 0; i < hotspotTemplates['Signature Hardware-Boyce free standing tub'].length; i++) {
 					hotspotTemplates['Signature Hardware-Boyce free standing tub'][i].ggEvent_varchanged_ui_mode();
@@ -35238,14 +35176,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 				player.openNext("{"+me.ggNodeId+"}","");
 			}
 		}
-		me._map_pin_ph.onmouseenter=function (e) {
-			me.elementMouseOver['map_pin_ph']=true;
-			me._map_pin_tt_ph.logicBlock_alpha();
-		}
-		me._map_pin_ph.onmouseleave=function (e) {
-			me.elementMouseOver['map_pin_ph']=false;
-			me._map_pin_tt_ph.logicBlock_alpha();
-		}
 		me._map_pin_ph.ggUpdatePosition=function (useTransition) {
 		}
 		el=me._map_pin_active_ph=document.createElement('div');
@@ -35552,24 +35482,24 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 		el.ggTextDiv=els;
 		el.ggId="map_pin_tt_PH";
 		el.ggDx=0;
-		el.ggDy=38;
+		el.ggDy=-40;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=false;
 		el.className="ggskin ggskin_text tooltip";
 		el.ggType='text';
 		hs ='';
-		hs+='background : rgba(0,0,0,0.392157);';
+		hs+='background : rgba(27,27,27,0.196078);';
 		hs+='border : 0px solid #000000;';
 		hs+='border-radius : 5px;';
 		hs+='color : rgba(255,255,255,1);';
 		hs+='cursor : default;';
-		hs+='height : 20px;';
-		hs+='left : calc(50% - ((100px + 0px) / 2) + 0px);';
+		hs+='height : 50px;';
+		hs+='left : calc(50% - ((80px + 0px) / 2) + 0px);';
 		hs+='opacity : 0;';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((20px + 0px) / 2) + 38px);';
+		hs+='top : calc(50% - ((50px + 0px) / 2) - 40px);';
 		hs+='visibility : hidden;';
-		hs+='width : 100px;';
+		hs+='width : 80px;';
 		hs+='pointer-events:none;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
@@ -35584,7 +35514,7 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 		hs+='top: 50%;';
 		hs+='transform: translate(0, -50%);';
 		hs+='white-space: pre;';
-		hs+='padding: 4px 6px 4px 6px;';
+		hs+='padding: 4px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
 		me._map_pin_tt_ph.ggUpdateText=function() {
@@ -35614,169 +35544,24 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			}
 			return me.ggNodeId;
 		}
-		me._map_pin_tt_ph.logicBlock_position = function() {
-			var newLogicStatePosition;
-			if (
-				((player.getHasTouch() == true))
-			)
-			{
-				newLogicStatePosition = 0;
-			}
-			else {
-				newLogicStatePosition = -1;
-			}
-			if (me._map_pin_tt_ph.ggCurrentLogicStatePosition != newLogicStatePosition) {
-				me._map_pin_tt_ph.ggCurrentLogicStatePosition = newLogicStatePosition;
-				me._map_pin_tt_ph.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
-				if (me._map_pin_tt_ph.ggCurrentLogicStatePosition == 0) {
-					me._map_pin_tt_ph.style.left = 'calc(50% - (100px / 2))';
-					me._map_pin_tt_ph.style.top = 'calc(50% - (20px / 2) - (0px / 2) + -38px)';
-				}
-				else {
-					me._map_pin_tt_ph.style.left='calc(50% - ((100px + 0px) / 2) + 0px)';
-					me._map_pin_tt_ph.style.top='calc(50% - ((20px + 0px) / 2) + 38px)';
-				}
-			}
-		}
-		me._map_pin_tt_ph.logicBlock_position();
-		me._map_pin_tt_ph.logicBlock_scaling = function() {
-			var newLogicStateScaling;
-			if (
-				((player.getVariableValue('map_T_Active') == true))
-			)
-			{
-				newLogicStateScaling = 0;
-			}
-			else if (
-				((player.getVariableValue('map_T_Active') == false))
-			)
-			{
-				newLogicStateScaling = 1;
-			}
-			else {
-				newLogicStateScaling = -1;
-			}
-			if (me._map_pin_tt_ph.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._map_pin_tt_ph.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._map_pin_tt_ph.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
-				if (me._map_pin_tt_ph.ggCurrentLogicStateScaling == 0) {
-					me._map_pin_tt_ph.ggParameter.sx = 1.5;
-					me._map_pin_tt_ph.ggParameter.sy = 1.5;
-					me._map_pin_tt_ph.style.transform=parameterToTransform(me._map_pin_tt_ph.ggParameter);
-					skin.updateSize(me._map_pin_tt_ph);
-				}
-				else if (me._map_pin_tt_ph.ggCurrentLogicStateScaling == 1) {
-					me._map_pin_tt_ph.ggParameter.sx = 0;
-					me._map_pin_tt_ph.ggParameter.sy = 0;
-					me._map_pin_tt_ph.style.transform=parameterToTransform(me._map_pin_tt_ph.ggParameter);
-					skin.updateSize(me._map_pin_tt_ph);
-				}
-				else {
-					me._map_pin_tt_ph.ggParameter.sx = 1;
-					me._map_pin_tt_ph.ggParameter.sy = 1;
-					me._map_pin_tt_ph.style.transform=parameterToTransform(me._map_pin_tt_ph.ggParameter);
-					skin.updateSize(me._map_pin_tt_ph);
-				}
-			}
-		}
-		me._map_pin_tt_ph.logicBlock_scaling();
-		me._map_pin_tt_ph.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('map_T_Active') == true))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('map_T_Active') == false))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._map_pin_tt_ph.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._map_pin_tt_ph.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._map_pin_tt_ph.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
-				if (me._map_pin_tt_ph.ggCurrentLogicStateVisible == 0) {
-					me._map_pin_tt_ph.style.visibility=(Number(me._map_pin_tt_ph.style.opacity)>0||!me._map_pin_tt_ph.style.opacity)?'inherit':'hidden';
-					me._map_pin_tt_ph.ggVisible=true;
-				}
-				else if (me._map_pin_tt_ph.ggCurrentLogicStateVisible == 1) {
-					me._map_pin_tt_ph.style.visibility="hidden";
-					me._map_pin_tt_ph.ggVisible=false;
-				}
-				else {
-					me._map_pin_tt_ph.style.visibility="hidden";
-					me._map_pin_tt_ph.ggVisible=false;
-				}
-			}
-		}
-		me._map_pin_tt_ph.logicBlock_visible();
-		me._map_pin_tt_ph.logicBlock_alpha = function() {
-			var newLogicStateAlpha;
-			if (
-				((me.elementMouseOver['map_pin_ph'] == true)) && 
-				((player._(me.ggUserdata.title) != ""))
-			)
-			{
-				newLogicStateAlpha = 0;
-			}
-			else {
-				newLogicStateAlpha = -1;
-			}
-			if (me._map_pin_tt_ph.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
-				me._map_pin_tt_ph.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._map_pin_tt_ph.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
-				if (me._map_pin_tt_ph.ggCurrentLogicStateAlpha == 0) {
-					me._map_pin_tt_ph.style.visibility=me._map_pin_tt_ph.ggVisible?'inherit':'hidden';
-					me._map_pin_tt_ph.style.opacity=1;
-				}
-				else {
-					setTimeout(function() { if (me._map_pin_tt_ph.style.opacity == 0.0) { me._map_pin_tt_ph.style.visibility="hidden"; } }, 505);
-					me._map_pin_tt_ph.style.opacity=0;
-				}
-			}
-		}
-		me._map_pin_tt_ph.logicBlock_alpha();
 		me._map_pin_tt_ph.ggUpdatePosition=function (useTransition) {
 		}
 		me._map_pin_ph.appendChild(me._map_pin_tt_ph);
-		me.elementMouseOver['map_pin_ph']=false;
 		me._map_pin_active_ph.logicBlock_scaling();
 		me._map_pin_active_ph.logicBlock_angle();
 		me._map_pin_active_ph.logicBlock_alpha();
 		me._map_pin_normal_ph.logicBlock_scaling();
 		me._map_pin_normal_ph.logicBlock_alpha();
 		me.elementMouseOver['map_pin_normal_ph']=false;
-		me._map_pin_tt_ph.logicBlock_position();
-		me._map_pin_tt_ph.logicBlock_scaling();
-		me._map_pin_tt_ph.logicBlock_visible();
-		me._map_pin_tt_ph.logicBlock_alpha();
-			me.ggEvent_activehotspotchanged=function() {
-				me._map_pin_tt_ph.logicBlock_alpha();
-			};
 			me.ggEvent_changenode=function() {
 				me._map_pin_active_ph.logicBlock_scaling();
 				me._map_pin_active_ph.logicBlock_alpha();
 				me._map_pin_normal_ph.logicBlock_scaling();
 				me._map_pin_normal_ph.logicBlock_alpha();
-				me._map_pin_tt_ph.logicBlock_scaling();
-				me._map_pin_tt_ph.logicBlock_visible();
-				me._map_pin_tt_ph.logicBlock_alpha();
 			};
 			me.ggEvent_configloaded=function() {
 				me._map_pin_active_ph.logicBlock_scaling();
 				me._map_pin_normal_ph.logicBlock_scaling();
-				me._map_pin_tt_ph.logicBlock_position();
-				me._map_pin_tt_ph.logicBlock_scaling();
-				me._map_pin_tt_ph.logicBlock_visible();
-				me._map_pin_tt_ph.logicBlock_alpha();
-			};
-			me.ggEvent_hastouch=function() {
-				me._map_pin_tt_ph.logicBlock_position();
 			};
 			me.ggEvent_positionchanged=function() {
 				me._map_pin_active_ph.logicBlock_angle();
@@ -35786,10 +35571,6 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 			};
 			me.ggEvent_varchanged_Map_Pin_active_E=function() {
 				me._map_pin_active_ph.logicBlock_scaling();
-			};
-			me.ggEvent_varchanged_map_T_Active=function() {
-				me._map_pin_tt_ph.logicBlock_scaling();
-				me._map_pin_tt_ph.logicBlock_visible();
 			};
 	player.addListener('timer', function() { var hs='';
 if (me._map_pin_active_ph.ggParameter) {
@@ -38149,12 +37930,13 @@ me._map_pin_active_ph.style.transform=hs; });
 		el.className="ggskin ggskin_container ";
 		el.ggType='container';
 		hs ='';
-		hs+='height : 41px;';
-		hs+='left : calc(50% - ((24px + 0px) / 2) + 0px);';
+		hs+='z-index: 10;';
+		hs+='height : 200px;';
+		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((41px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
-		hs+='width : 24px;';
+		hs+='width : 200px;';
 		hs+='pointer-events:none;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
@@ -38179,9 +37961,24 @@ me._map_pin_active_ph.style.transform=hs; });
 		me._map_pin.onmouseenter=function (e) {
 			me.elementMouseOver['map_pin']=true;
 			me._map_pin_tt.logicBlock_alpha();
+			me._map_pin_tt.logicBlock_alpha();
+		}
+		me._map_pin.onmousedown=function (e) {
+			me.elementMouseDown['map_pin']=true;
+			me._map_pin_tt.logicBlock_alpha();
+			me._map_pin_tt.logicBlock_alpha();
+		}
+		me._map_pin.onmouseup=function (e) {
+			me.elementMouseDown['map_pin']=false;
+			me._map_pin_tt.logicBlock_alpha();
+			me._map_pin_tt.logicBlock_alpha();
 		}
 		me._map_pin.onmouseleave=function (e) {
+			me.elementMouseDown['map_pin']=false;
+			me._map_pin_tt.logicBlock_alpha();
+			me._map_pin_tt.logicBlock_alpha();
 			me.elementMouseOver['map_pin']=false;
+			me._map_pin_tt.logicBlock_alpha();
 			me._map_pin_tt.logicBlock_alpha();
 		}
 		me._map_pin.ggUpdatePosition=function (useTransition) {
@@ -38369,7 +38166,7 @@ me._map_pin_active_ph.style.transform=hs; });
 		el.className="ggskin ggskin_button ";
 		el.ggType='button';
 		hs ='';
-		hs+='z-index: 1;';
+		hs+='z-index: -5;';
 		hs+='cursor : pointer;';
 		hs+='height : 30px;';
 		hs+='left : calc(50% - ((30px + 0px) / 2) + 0px);';
@@ -38472,6 +38269,7 @@ me._map_pin_active_ph.style.transform=hs; });
 		me._map_pin_normal.logicBlock_alpha();
 		me._map_pin_normal.onclick=function (e) {
 			skin._fp_close_b.onclick.call(skin._fp_close_b);
+			player.setVariableValue('ProductNum', Number("0.00"));
 		}
 		me._map_pin_normal.onmouseenter=function (e) {
 			me.elementMouseOver['map_pin_normal']=true;
@@ -38490,39 +38288,41 @@ me._map_pin_active_ph.style.transform=hs; });
 		el.ggTextDiv=els;
 		el.ggId="map_pin_tt";
 		el.ggDx=0;
-		el.ggDy=38;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=false;
+		el.ggDy=40;
+		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'translate(0px, -50%) ' };
+		el.ggVisible=true;
 		el.className="ggskin ggskin_text tooltip";
 		el.ggType='text';
 		hs ='';
-		hs+='background : rgba(0,0,0,0.392157);';
-		hs+='border : 0px solid #000000;';
-		hs+='border-radius : 5px;';
+		hs+='z-index: 10;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='cursor : default;';
-		hs+='height : 20px;';
-		hs+='left : calc(50% - ((100px + 0px) / 2) + 0px);';
+		hs+='cursor : pointer;';
+		hs+='height : auto;';
+		hs+='left : calc(50% - ((80px + 0px) / 2) + 0px);';
 		hs+='opacity : 0;';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((20px + 0px) / 2) + 38px);';
+		hs+='top : calc(50% - ((0px + 0px) / 2) + 40px);';
+		hs+='transform : translate(0px, -50%);;';
 		hs+='visibility : hidden;';
-		hs+='width : 100px;';
-		hs+='pointer-events:none;';
+		hs+='width : 80px;';
+		hs+='pointer-events:auto;';
+		hs+='backdrop-filter: blur(10px) grayscale(0%); -webkit-backdrop-filter: blur(10px) grayscale(0%);';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
 		hs ='';
 		hs += 'box-sizing: border-box;';
 		hs+='width: 100%;';
 		hs+='height: auto;';
-		hs+='max-height: 100%;';
-		hs+='pointer-events: none;';
+		hs+=cssPrefix + 'background-clip : padding-box;';
+		hs+='background-clip : padding-box;';
+		hs+='background : rgba(27,27,27,0.196078);';
+		hs+='border : 0px solid rgba(255,255,255,0.196078);';
+		hs+='border-radius : 5px;';
+		hs+='font-size: 12px;';
+		hs+='font-weight: inherit;';
 		hs+='text-align: center;';
-		hs+='position: absolute;';
-		hs+='top: 50%;';
-		hs+='transform: translate(0, -50%);';
-		hs+='white-space: pre;';
-		hs+='padding: 4px 6px 4px 6px;';
+		hs+='white-space: pre-line;';
+		hs+='padding: 4px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
 		me._map_pin_tt.ggUpdateText=function() {
@@ -38565,69 +38365,28 @@ me._map_pin_active_ph.style.transform=hs; });
 			}
 			if (me._map_pin_tt.ggCurrentLogicStatePosition != newLogicStatePosition) {
 				me._map_pin_tt.ggCurrentLogicStatePosition = newLogicStatePosition;
-				me._map_pin_tt.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
+				me._map_pin_tt.style.transition='left 0s, top 0s, opacity 500ms ease 0ms';
 				if (me._map_pin_tt.ggCurrentLogicStatePosition == 0) {
-					me._map_pin_tt.style.left = 'calc(50% - (100px / 2))';
-					me._map_pin_tt.style.top = 'calc(50% - (20px / 2) - (0px / 2) + -38px)';
+					me._map_pin_tt.style.left = 'calc(50% - (80px / 2))';
+					me._map_pin_tt.style.top = 'calc(50% - (0px / 2) - (0px / 2) + -40px)';
 				}
 				else {
-					me._map_pin_tt.style.left='calc(50% - ((100px + 0px) / 2) + 0px)';
-					me._map_pin_tt.style.top='calc(50% - ((20px + 0px) / 2) + 38px)';
+					me._map_pin_tt.style.left='calc(50% - ((80px + 0px) / 2) + 0px)';
+					me._map_pin_tt.style.top='calc(50% - ((0px + 0px) / 2) + 40px)';
 				}
 			}
 		}
 		me._map_pin_tt.logicBlock_position();
-		me._map_pin_tt.logicBlock_scaling = function() {
-			var newLogicStateScaling;
-			if (
-				((player.getVariableValue('map_T_Active') == true))
-			)
-			{
-				newLogicStateScaling = 0;
-			}
-			else if (
-				((player.getVariableValue('map_T_Active') == false))
-			)
-			{
-				newLogicStateScaling = 1;
-			}
-			else {
-				newLogicStateScaling = -1;
-			}
-			if (me._map_pin_tt.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._map_pin_tt.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._map_pin_tt.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
-				if (me._map_pin_tt.ggCurrentLogicStateScaling == 0) {
-					me._map_pin_tt.ggParameter.sx = 1.5;
-					me._map_pin_tt.ggParameter.sy = 1.5;
-					me._map_pin_tt.style.transform=parameterToTransform(me._map_pin_tt.ggParameter);
-					skin.updateSize(me._map_pin_tt);
-				}
-				else if (me._map_pin_tt.ggCurrentLogicStateScaling == 1) {
-					me._map_pin_tt.ggParameter.sx = 0;
-					me._map_pin_tt.ggParameter.sy = 0;
-					me._map_pin_tt.style.transform=parameterToTransform(me._map_pin_tt.ggParameter);
-					skin.updateSize(me._map_pin_tt);
-				}
-				else {
-					me._map_pin_tt.ggParameter.sx = 1;
-					me._map_pin_tt.ggParameter.sy = 1;
-					me._map_pin_tt.style.transform=parameterToTransform(me._map_pin_tt.ggParameter);
-					skin.updateSize(me._map_pin_tt);
-				}
-			}
-		}
-		me._map_pin_tt.logicBlock_scaling();
 		me._map_pin_tt.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
-				((player.getVariableValue('map_T_Active') == true))
+				((player.getVariableValue('Hotspot_Visibility') == true))
 			)
 			{
 				newLogicStateVisible = 0;
 			}
 			else if (
-				((player.getVariableValue('map_T_Active') == false))
+				((player.getVariableValue('Hotspot_Visibility') == false))
 			)
 			{
 				newLogicStateVisible = 1;
@@ -38637,7 +38396,7 @@ me._map_pin_active_ph.style.transform=hs; });
 			}
 			if (me._map_pin_tt.ggCurrentLogicStateVisible != newLogicStateVisible) {
 				me._map_pin_tt.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._map_pin_tt.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
+				me._map_pin_tt.style.transition='left 0s, top 0s, opacity 500ms ease 0ms';
 				if (me._map_pin_tt.ggCurrentLogicStateVisible == 0) {
 					me._map_pin_tt.style.visibility=(Number(me._map_pin_tt.style.opacity)>0||!me._map_pin_tt.style.opacity)?'inherit':'hidden';
 					me._map_pin_tt.ggVisible=true;
@@ -38647,8 +38406,8 @@ me._map_pin_active_ph.style.transform=hs; });
 					me._map_pin_tt.ggVisible=false;
 				}
 				else {
-					me._map_pin_tt.style.visibility="hidden";
-					me._map_pin_tt.ggVisible=false;
+					me._map_pin_tt.style.visibility=(Number(me._map_pin_tt.style.opacity)>0||!me._map_pin_tt.style.opacity)?'inherit':'hidden';
+					me._map_pin_tt.ggVisible=true;
 				}
 			}
 		}
@@ -38656,21 +38415,30 @@ me._map_pin_active_ph.style.transform=hs; });
 		me._map_pin_tt.logicBlock_alpha = function() {
 			var newLogicStateAlpha;
 			if (
-				((me.elementMouseOver['map_pin'] == true)) && 
-				((player._(me.ggUserdata.title) != ""))
+				((me.elementMouseOver['map_pin'] == true))
 			)
 			{
 				newLogicStateAlpha = 0;
+			}
+			else if (
+				((me.elementMouseDown['map_pin'] == true))
+			)
+			{
+				newLogicStateAlpha = 1;
 			}
 			else {
 				newLogicStateAlpha = -1;
 			}
 			if (me._map_pin_tt.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._map_pin_tt.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._map_pin_tt.style.transition='left 0s, top 0s, transform 0s, opacity 500ms ease 0ms';
+				me._map_pin_tt.style.transition='left 0s, top 0s, opacity 500ms ease 0ms';
 				if (me._map_pin_tt.ggCurrentLogicStateAlpha == 0) {
 					me._map_pin_tt.style.visibility=me._map_pin_tt.ggVisible?'inherit':'hidden';
 					me._map_pin_tt.style.opacity=1;
+				}
+				else if (me._map_pin_tt.ggCurrentLogicStateAlpha == 1) {
+					setTimeout(function() { if (me._map_pin_tt.style.opacity == 0.0) { me._map_pin_tt.style.visibility="hidden"; } }, 505);
+					me._map_pin_tt.style.opacity=0;
 				}
 				else {
 					setTimeout(function() { if (me._map_pin_tt.style.opacity == 0.0) { me._map_pin_tt.style.visibility="hidden"; } }, 505);
@@ -38690,28 +38458,20 @@ me._map_pin_active_ph.style.transform=hs; });
 		me._map_pin_normal.logicBlock_alpha();
 		me.elementMouseOver['map_pin_normal']=false;
 		me._map_pin_tt.logicBlock_position();
-		me._map_pin_tt.logicBlock_scaling();
 		me._map_pin_tt.logicBlock_visible();
 		me._map_pin_tt.logicBlock_alpha();
-			me.ggEvent_activehotspotchanged=function() {
-				me._map_pin_tt.logicBlock_alpha();
-			};
 			me.ggEvent_changenode=function() {
 				me._map_pin_active.logicBlock_scaling();
 				me._map_pin_active.logicBlock_alpha();
 				me._map_pin_normal.logicBlock_scaling();
 				me._map_pin_normal.logicBlock_alpha();
-				me._map_pin_tt.logicBlock_scaling();
 				me._map_pin_tt.logicBlock_visible();
-				me._map_pin_tt.logicBlock_alpha();
 			};
 			me.ggEvent_configloaded=function() {
 				me._map_pin_active.logicBlock_scaling();
 				me._map_pin_normal.logicBlock_scaling();
 				me._map_pin_tt.logicBlock_position();
-				me._map_pin_tt.logicBlock_scaling();
 				me._map_pin_tt.logicBlock_visible();
-				me._map_pin_tt.logicBlock_alpha();
 			};
 			me.ggEvent_hastouch=function() {
 				me._map_pin_tt.logicBlock_position();
@@ -38719,15 +38479,14 @@ me._map_pin_active_ph.style.transform=hs; });
 			me.ggEvent_positionchanged=function() {
 				me._map_pin_active.logicBlock_angle();
 			};
+			me.ggEvent_varchanged_Hotspot_Visibility=function() {
+				me._map_pin_tt.logicBlock_visible();
+			};
 			me.ggEvent_varchanged_Map_Pin_Normal_E=function() {
 				me._map_pin_normal.logicBlock_scaling();
 			};
 			me.ggEvent_varchanged_Map_Pin_active_E=function() {
 				me._map_pin_active.logicBlock_scaling();
-			};
-			me.ggEvent_varchanged_map_T_Active=function() {
-				me._map_pin_tt.logicBlock_scaling();
-				me._map_pin_tt.logicBlock_visible();
 			};
 	player.addListener('timer', function() { var hs='';
 if (me._map_pin_active.ggParameter) {
@@ -38826,15 +38585,15 @@ me._map_pin_active.style.transform=hs; });
 		me._wimeberly.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['wimeberly']=true;
-			me._info_ob1.logicBlock_scaling();
-			me._info_cb1.logicBlock_scaling();
+			me._info_ob.logicBlock_scaling();
+			me._info_cb.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._wimeberly.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['wimeberly']=false;
-			me._info_ob1.logicBlock_scaling();
-			me._info_cb1.logicBlock_scaling();
+			me._info_ob.logicBlock_scaling();
+			me._info_cb.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._wimeberly.ggUpdatePosition=function (useTransition) {
@@ -38951,8 +38710,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_1.logicBlock_alpha();
 		me._background_1.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info1=document.createElement('div');
-		els=me._close_info1__text=document.createElement('div');
+		el=me._close_info=document.createElement('div');
+		els=me._close_info__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -38985,7 +38744,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info1.ggUpdateText=function() {
+		me._close_info.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -38994,9 +38753,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info1.ggUpdateText();
+		me._close_info.ggUpdateText();
 		el.appendChild(els);
-		me._close_info1.ggIsActive=function() {
+		me._close_info.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -39008,7 +38767,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info1.logicBlock_visible = function() {
+		me._close_info.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -39031,33 +38790,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info1.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info1.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info1.style.transition='';
-				if (me._close_info1.ggCurrentLogicStateVisible == 0) {
-					me._close_info1.style.visibility="hidden";
-					me._close_info1.ggVisible=false;
+			if (me._close_info.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info.style.transition='';
+				if (me._close_info.ggCurrentLogicStateVisible == 0) {
+					me._close_info.style.visibility="hidden";
+					me._close_info.ggVisible=false;
 				}
-				else if (me._close_info1.ggCurrentLogicStateVisible == 1) {
-					me._close_info1.style.visibility=(Number(me._close_info1.style.opacity)>0||!me._close_info1.style.opacity)?'inherit':'hidden';
-					me._close_info1.ggVisible=true;
+				else if (me._close_info.ggCurrentLogicStateVisible == 1) {
+					me._close_info.style.visibility=(Number(me._close_info.style.opacity)>0||!me._close_info.style.opacity)?'inherit':'hidden';
+					me._close_info.ggVisible=true;
 				}
-				else if (me._close_info1.ggCurrentLogicStateVisible == 2) {
-					me._close_info1.style.visibility="hidden";
-					me._close_info1.ggVisible=false;
+				else if (me._close_info.ggCurrentLogicStateVisible == 2) {
+					me._close_info.style.visibility="hidden";
+					me._close_info.ggVisible=false;
 				}
 				else {
-					me._close_info1.style.visibility=(Number(me._close_info1.style.opacity)>0||!me._close_info1.style.opacity)?'inherit':'hidden';
-					me._close_info1.ggVisible=true;
+					me._close_info.style.visibility=(Number(me._close_info.style.opacity)>0||!me._close_info.style.opacity)?'inherit':'hidden';
+					me._close_info.ggVisible=true;
 				}
 			}
 		}
-		me._close_info1.logicBlock_visible();
-		me._close_info1.ggUpdatePosition=function (useTransition) {
+		me._close_info.logicBlock_visible();
+		me._close_info.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_1.appendChild(me._close_info1);
-		el=me._product_name1=document.createElement('div');
-		els=me._product_name1__text=document.createElement('div');
+		me._background_1.appendChild(me._close_info);
+		el=me._product_name=document.createElement('div');
+		els=me._product_name__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -39070,10 +38829,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -39087,21 +38846,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name1.ggUpdateText=function() {
+		me._product_name.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Visual Comfort\nWimberly", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>VISUAL COMFORT<\/strong><br \/>\nWimberly<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name1.ggUpdateText();
+		me._product_name.ggUpdateText();
 		el.appendChild(els);
-		me._product_name1.ggIsActive=function() {
+		me._product_name.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -39113,13 +38872,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name1.ggUpdatePosition=function (useTransition) {
+		me._product_name.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_1.appendChild(me._product_name1);
-		el=me._product_image1=document.createElement('div');
-		els=me._product_image1__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image1';
-		hs=basePath + 'images/product_image1.png';
+		me._background_1.appendChild(me._product_name);
+		el=me._product_image=document.createElement('div');
+		els=me._product_image__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image';
+		hs=basePath + 'images/product_image.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -39132,22 +38891,22 @@ me._map_pin_active.style.transform=hs; });
 		el.ggSubElement = els;
 		el.ggId="Product image";
 		el.ggDx=0;
-		el.ggDy=0;
+		el.ggDy=15;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_image ";
 		el.ggType='image';
 		hs ='';
-		hs+='height : 170px;';
-		hs+='left : calc(50% - ((170px + 0px) / 2) + 0px);';
+		hs+='height : 190px;';
+		hs+='left : calc(50% - ((190px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((170px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((190px + 0px) / 2) + 15px);';
 		hs+='visibility : inherit;';
-		hs+='width : 170px;';
+		hs+='width : 190px;';
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image1.ggIsActive=function() {
+		me._product_image.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -39159,7 +38918,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image1.logicBlock_size = function() {
+		me._product_image.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -39177,40 +38936,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image1.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image1.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image1.style.transition='width 0s, height 0s';
-				if (me._product_image1.ggCurrentLogicStateSize == 0) {
-					me._product_image1.style.width='300px';
-					me._product_image1.style.height='300px';
-					me._product_image1.style.left = 'calc(50% - (300px / 2))';
-					me._product_image1.style.top = 'calc(50% - (300px / 2))';
-					skin.updateSize(me._product_image1);
+			if (me._product_image.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image.style.transition='width 0s, height 0s';
+				if (me._product_image.ggCurrentLogicStateSize == 0) {
+					me._product_image.style.width='300px';
+					me._product_image.style.height='300px';
+					me._product_image.style.left = 'calc(50% - (300px / 2))';
+					me._product_image.style.top = 'calc(50% - (300px / 2) - (0px / 2) + 15px)';
+					skin.updateSize(me._product_image);
 				}
-				else if (me._product_image1.ggCurrentLogicStateSize == 1) {
-					me._product_image1.style.width='170px';
-					me._product_image1.style.height='170px';
-					me._product_image1.style.left = 'calc(50% - (170px / 2))';
-					me._product_image1.style.top = 'calc(50% - (170px / 2))';
-					skin.updateSize(me._product_image1);
+				else if (me._product_image.ggCurrentLogicStateSize == 1) {
+					me._product_image.style.width='190px';
+					me._product_image.style.height='190px';
+					me._product_image.style.left = 'calc(50% - (190px / 2))';
+					me._product_image.style.top = 'calc(50% - (190px / 2) - (0px / 2) + 15px)';
+					skin.updateSize(me._product_image);
 				}
 				else {
-					me._product_image1.style.width='170px';
-					me._product_image1.style.height='170px';
-					me._product_image1.style.left = 'calc(50% - (170px / 2))';
-					me._product_image1.style.top = 'calc(50% - (170px / 2))';
-					skin.updateSize(me._product_image1);
+					me._product_image.style.width='190px';
+					me._product_image.style.height='190px';
+					me._product_image.style.left = 'calc(50% - (190px / 2))';
+					me._product_image.style.top = 'calc(50% - (190px / 2) - (0px / 2) + 15px)';
+					skin.updateSize(me._product_image);
 				}
 			}
 		}
-		me._product_image1.logicBlock_size();
-		me._product_image1.ggUpdatePosition=function (useTransition) {
+		me._product_image.logicBlock_size();
+		me._product_image.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_1.appendChild(me._product_image1);
+		me._background_1.appendChild(me._product_image);
 		me._wimeberly.appendChild(me._background_1);
-		el=me._info_ob1=document.createElement('div');
-		els=me._info_ob1__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob1';
+		el=me._info_ob=document.createElement('div');
+		els=me._info_ob__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -39252,7 +39011,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob1.ggIsActive=function() {
+		me._info_ob.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -39264,7 +39023,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob1.logicBlock_size = function() {
+		me._info_ob.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -39282,34 +39041,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob1.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob1.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob1.ggCurrentLogicStateSize == 0) {
-					me._info_ob1.style.width='40px';
-					me._info_ob1.style.height='40px';
-					me._info_ob1.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob1.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob1);
+			if (me._info_ob.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob.ggCurrentLogicStateSize == 0) {
+					me._info_ob.style.width='40px';
+					me._info_ob.style.height='40px';
+					me._info_ob.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob);
 				}
-				else if (me._info_ob1.ggCurrentLogicStateSize == 1) {
-					me._info_ob1.style.width='30px';
-					me._info_ob1.style.height='30px';
-					me._info_ob1.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob1.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob1);
+				else if (me._info_ob.ggCurrentLogicStateSize == 1) {
+					me._info_ob.style.width='30px';
+					me._info_ob.style.height='30px';
+					me._info_ob.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob);
 				}
 				else {
-					me._info_ob1.style.width='40px';
-					me._info_ob1.style.height='40px';
-					me._info_ob1.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob1.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob1);
+					me._info_ob.style.width='40px';
+					me._info_ob.style.height='40px';
+					me._info_ob.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob);
 				}
 			}
 		}
-		me._info_ob1.logicBlock_size();
-		me._info_ob1.logicBlock_scaling = function() {
+		me._info_ob.logicBlock_size();
+		me._info_ob.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['wimeberly'] == true))
@@ -39320,25 +39079,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob1.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob1.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob1.ggCurrentLogicStateScaling == 0) {
-					me._info_ob1.ggParameter.sx = 1.3;
-					me._info_ob1.ggParameter.sy = 1.3;
-					me._info_ob1.style.transform=parameterToTransform(me._info_ob1.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob1);}, 850);
+			if (me._info_ob.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob.ggCurrentLogicStateScaling == 0) {
+					me._info_ob.ggParameter.sx = 1.3;
+					me._info_ob.ggParameter.sy = 1.3;
+					me._info_ob.style.transform=parameterToTransform(me._info_ob.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob);}, 850);
 				}
 				else {
-					me._info_ob1.ggParameter.sx = 1;
-					me._info_ob1.ggParameter.sy = 1;
-					me._info_ob1.style.transform=parameterToTransform(me._info_ob1.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob1);}, 850);
+					me._info_ob.ggParameter.sx = 1;
+					me._info_ob.ggParameter.sy = 1;
+					me._info_ob.style.transform=parameterToTransform(me._info_ob.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob);}, 850);
 				}
 			}
 		}
-		me._info_ob1.logicBlock_scaling();
-		me._info_ob1.logicBlock_visible = function() {
+		me._info_ob.logicBlock_scaling();
+		me._info_ob.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("1")))
@@ -39355,25 +39114,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob1.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob1.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob1.ggCurrentLogicStateVisible == 0) {
-					me._info_ob1.style.visibility=(Number(me._info_ob1.style.opacity)>0||!me._info_ob1.style.opacity)?'inherit':'hidden';
-					me._info_ob1.ggVisible=true;
+			if (me._info_ob.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob.ggCurrentLogicStateVisible == 0) {
+					me._info_ob.style.visibility=(Number(me._info_ob.style.opacity)>0||!me._info_ob.style.opacity)?'inherit':'hidden';
+					me._info_ob.ggVisible=true;
 				}
-				else if (me._info_ob1.ggCurrentLogicStateVisible == 1) {
-					me._info_ob1.style.visibility="hidden";
-					me._info_ob1.ggVisible=false;
+				else if (me._info_ob.ggCurrentLogicStateVisible == 1) {
+					me._info_ob.style.visibility="hidden";
+					me._info_ob.ggVisible=false;
 				}
 				else {
-					me._info_ob1.style.visibility=(Number(me._info_ob1.style.opacity)>0||!me._info_ob1.style.opacity)?'inherit':'hidden';
-					me._info_ob1.ggVisible=true;
+					me._info_ob.style.visibility=(Number(me._info_ob.style.opacity)>0||!me._info_ob.style.opacity)?'inherit':'hidden';
+					me._info_ob.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob1.logicBlock_visible();
-		me._info_ob1.onclick=function (e) {
+		me._info_ob.logicBlock_visible();
+		me._info_ob.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_1.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -39461,19 +39220,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("1.00"));
-			me._info_ob1.style.transition='none';
-			me._info_ob1.style.visibility='hidden';
-			me._info_ob1.ggVisible=false;
-			me._info_cb1.style.transition='none';
-			me._info_cb1.style.visibility=(Number(me._info_cb1.style.opacity)>0||!me._info_cb1.style.opacity)?'inherit':'hidden';
-			me._info_cb1.ggVisible=true;
+			me._info_ob.style.transition='none';
+			me._info_ob.style.visibility='hidden';
+			me._info_ob.ggVisible=false;
+			me._info_cb.style.transition='none';
+			me._info_cb.style.visibility=(Number(me._info_cb.style.opacity)>0||!me._info_cb.style.opacity)?'inherit':'hidden';
+			me._info_cb.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob1.ggUpdatePosition=function (useTransition) {
+		me._info_ob.ggUpdatePosition=function (useTransition) {
 		}
-		me._wimeberly.appendChild(me._info_ob1);
-		el=me._info_cb1=document.createElement('div');
-		els=me._info_cb1__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb1';
+		me._wimeberly.appendChild(me._info_ob);
+		el=me._info_cb=document.createElement('div');
+		els=me._info_cb__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -39516,7 +39280,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb1.ggIsActive=function() {
+		me._info_cb.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -39528,7 +39292,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb1.logicBlock_size = function() {
+		me._info_cb.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -39546,34 +39310,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb1.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb1.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb1.ggCurrentLogicStateSize == 0) {
-					me._info_cb1.style.width='40px';
-					me._info_cb1.style.height='40px';
-					me._info_cb1.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb1.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb1);
+			if (me._info_cb.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb.ggCurrentLogicStateSize == 0) {
+					me._info_cb.style.width='40px';
+					me._info_cb.style.height='40px';
+					me._info_cb.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb);
 				}
-				else if (me._info_cb1.ggCurrentLogicStateSize == 1) {
-					me._info_cb1.style.width='30px';
-					me._info_cb1.style.height='30px';
-					me._info_cb1.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb1.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb1);
+				else if (me._info_cb.ggCurrentLogicStateSize == 1) {
+					me._info_cb.style.width='30px';
+					me._info_cb.style.height='30px';
+					me._info_cb.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb);
 				}
 				else {
-					me._info_cb1.style.width='40px';
-					me._info_cb1.style.height='40px';
-					me._info_cb1.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb1.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb1);
+					me._info_cb.style.width='40px';
+					me._info_cb.style.height='40px';
+					me._info_cb.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb);
 				}
 			}
 		}
-		me._info_cb1.logicBlock_size();
-		me._info_cb1.logicBlock_scaling = function() {
+		me._info_cb.logicBlock_size();
+		me._info_cb.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['wimeberly'] == true))
@@ -39584,25 +39348,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb1.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb1.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb1.ggCurrentLogicStateScaling == 0) {
-					me._info_cb1.ggParameter.sx = 1.3;
-					me._info_cb1.ggParameter.sy = 1.3;
-					me._info_cb1.style.transform=parameterToTransform(me._info_cb1.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb1);}, 850);
+			if (me._info_cb.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb.ggCurrentLogicStateScaling == 0) {
+					me._info_cb.ggParameter.sx = 1.3;
+					me._info_cb.ggParameter.sy = 1.3;
+					me._info_cb.style.transform=parameterToTransform(me._info_cb.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb);}, 850);
 				}
 				else {
-					me._info_cb1.ggParameter.sx = 1;
-					me._info_cb1.ggParameter.sy = 1;
-					me._info_cb1.style.transform=parameterToTransform(me._info_cb1.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb1);}, 850);
+					me._info_cb.ggParameter.sx = 1;
+					me._info_cb.ggParameter.sy = 1;
+					me._info_cb.style.transform=parameterToTransform(me._info_cb.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb);}, 850);
 				}
 			}
 		}
-		me._info_cb1.logicBlock_scaling();
-		me._info_cb1.logicBlock_visible = function() {
+		me._info_cb.logicBlock_scaling();
+		me._info_cb.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("1")))
@@ -39619,93 +39383,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb1.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb1.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb1.ggCurrentLogicStateVisible == 0) {
-					me._info_cb1.style.visibility=(Number(me._info_cb1.style.opacity)>0||!me._info_cb1.style.opacity)?'inherit':'hidden';
-					me._info_cb1.ggVisible=true;
+			if (me._info_cb.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb.ggCurrentLogicStateVisible == 0) {
+					me._info_cb.style.visibility=(Number(me._info_cb.style.opacity)>0||!me._info_cb.style.opacity)?'inherit':'hidden';
+					me._info_cb.ggVisible=true;
 				}
-				else if (me._info_cb1.ggCurrentLogicStateVisible == 1) {
-					me._info_cb1.style.visibility="hidden";
-					me._info_cb1.ggVisible=false;
+				else if (me._info_cb.ggCurrentLogicStateVisible == 1) {
+					me._info_cb.style.visibility="hidden";
+					me._info_cb.ggVisible=false;
 				}
 				else {
-					me._info_cb1.style.visibility="hidden";
-					me._info_cb1.ggVisible=false;
+					me._info_cb.style.visibility="hidden";
+					me._info_cb.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb1.logicBlock_visible();
-		me._info_cb1.onclick=function (e) {
+		me._info_cb.logicBlock_visible();
+		me._info_cb.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb1.style.transition='none';
-			me._info_cb1.style.visibility='hidden';
-			me._info_cb1.ggVisible=false;
-			me._info_ob1.style.transition='none';
-			me._info_ob1.style.visibility=(Number(me._info_ob1.style.opacity)>0||!me._info_ob1.style.opacity)?'inherit':'hidden';
-			me._info_ob1.ggVisible=true;
+			me._info_cb.style.transition='none';
+			me._info_cb.style.visibility='hidden';
+			me._info_cb.ggVisible=false;
+			me._info_ob.style.transition='none';
+			me._info_ob.style.visibility=(Number(me._info_ob.style.opacity)>0||!me._info_ob.style.opacity)?'inherit':'hidden';
+			me._info_ob.ggVisible=true;
 		}
-		me._info_cb1.ggUpdatePosition=function (useTransition) {
+		me._info_cb.ggUpdatePosition=function (useTransition) {
 		}
-		me._wimeberly.appendChild(me._info_cb1);
+		me._wimeberly.appendChild(me._info_cb);
 		me._wimeberly.logicBlock_visible();
 		me.elementMouseOver['wimeberly']=false;
 		me._background_1.logicBlock_size();
 		me._background_1.logicBlock_alpha();
-		me._close_info1.logicBlock_visible();
-		me._product_image1.logicBlock_size();
-		me._info_ob1.logicBlock_size();
-		me._info_ob1.logicBlock_scaling();
-		me._info_ob1.logicBlock_visible();
-		me._info_cb1.logicBlock_size();
-		me._info_cb1.logicBlock_scaling();
-		me._info_cb1.logicBlock_visible();
+		me._close_info.logicBlock_visible();
+		me._product_image.logicBlock_size();
+		me._info_ob.logicBlock_size();
+		me._info_ob.logicBlock_scaling();
+		me._info_ob.logicBlock_visible();
+		me._info_cb.logicBlock_size();
+		me._info_cb.logicBlock_scaling();
+		me._info_cb.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._wimeberly.logicBlock_visible();
 				me._background_1.logicBlock_size();
 				me._background_1.logicBlock_alpha();
-				me._close_info1.logicBlock_visible();
-				me._product_image1.logicBlock_size();
-				me._info_ob1.logicBlock_size();
-				me._info_ob1.logicBlock_visible();
-				me._info_cb1.logicBlock_size();
-				me._info_cb1.logicBlock_visible();
+				me._close_info.logicBlock_visible();
+				me._product_image.logicBlock_size();
+				me._info_ob.logicBlock_size();
+				me._info_ob.logicBlock_visible();
+				me._info_cb.logicBlock_size();
+				me._info_cb.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._wimeberly.logicBlock_visible();
 				me._background_1.logicBlock_size();
 				me._background_1.logicBlock_alpha();
-				me._close_info1.logicBlock_visible();
-				me._product_image1.logicBlock_size();
-				me._info_ob1.logicBlock_size();
-				me._info_ob1.logicBlock_visible();
-				me._info_cb1.logicBlock_size();
-				me._info_cb1.logicBlock_visible();
+				me._close_info.logicBlock_visible();
+				me._product_image.logicBlock_size();
+				me._info_ob.logicBlock_size();
+				me._info_ob.logicBlock_visible();
+				me._info_cb.logicBlock_size();
+				me._info_cb.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_1.logicBlock_size();
-				me._close_info1.logicBlock_visible();
-				me._product_image1.logicBlock_size();
-				me._info_ob1.logicBlock_size();
-				me._info_cb1.logicBlock_size();
+				me._close_info.logicBlock_visible();
+				me._product_image.logicBlock_size();
+				me._info_ob.logicBlock_size();
+				me._info_cb.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_1.logicBlock_alpha();
-				me._info_ob1.logicBlock_visible();
-				me._info_cb1.logicBlock_visible();
+				me._info_ob.logicBlock_visible();
+				me._info_cb.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info1.logicBlock_visible();
+				me._close_info.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._wimeberly.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_1.logicBlock_size();
-				me._product_image1.logicBlock_size();
-				me._info_ob1.logicBlock_size();
-				me._info_cb1.logicBlock_size();
+				me._product_image.logicBlock_size();
+				me._info_ob.logicBlock_size();
+				me._info_cb.logicBlock_size();
 			};
 			me.__div = me._wimeberly;
 	};
@@ -39799,15 +39563,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kohler_widespread_bridge.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kohler_widespread_bridge']=true;
-			me._info_cb2.logicBlock_scaling();
-			me._info_ob2.logicBlock_scaling();
+			me._info_cb0.logicBlock_scaling();
+			me._info_ob0.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohler_widespread_bridge.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kohler_widespread_bridge']=false;
-			me._info_cb2.logicBlock_scaling();
-			me._info_ob2.logicBlock_scaling();
+			me._info_cb0.logicBlock_scaling();
+			me._info_ob0.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohler_widespread_bridge.ggUpdatePosition=function (useTransition) {
@@ -39924,8 +39688,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_2.logicBlock_alpha();
 		me._background_2.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info2=document.createElement('div');
-		els=me._close_info2__text=document.createElement('div');
+		el=me._close_info0=document.createElement('div');
+		els=me._close_info0__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -39958,7 +39722,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info2.ggUpdateText=function() {
+		me._close_info0.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -39967,9 +39731,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info2.ggUpdateText();
+		me._close_info0.ggUpdateText();
 		el.appendChild(els);
-		me._close_info2.ggIsActive=function() {
+		me._close_info0.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -39981,7 +39745,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info2.logicBlock_visible = function() {
+		me._close_info0.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -40004,33 +39768,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info2.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info2.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info2.style.transition='';
-				if (me._close_info2.ggCurrentLogicStateVisible == 0) {
-					me._close_info2.style.visibility="hidden";
-					me._close_info2.ggVisible=false;
+			if (me._close_info0.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info0.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info0.style.transition='';
+				if (me._close_info0.ggCurrentLogicStateVisible == 0) {
+					me._close_info0.style.visibility="hidden";
+					me._close_info0.ggVisible=false;
 				}
-				else if (me._close_info2.ggCurrentLogicStateVisible == 1) {
-					me._close_info2.style.visibility=(Number(me._close_info2.style.opacity)>0||!me._close_info2.style.opacity)?'inherit':'hidden';
-					me._close_info2.ggVisible=true;
+				else if (me._close_info0.ggCurrentLogicStateVisible == 1) {
+					me._close_info0.style.visibility=(Number(me._close_info0.style.opacity)>0||!me._close_info0.style.opacity)?'inherit':'hidden';
+					me._close_info0.ggVisible=true;
 				}
-				else if (me._close_info2.ggCurrentLogicStateVisible == 2) {
-					me._close_info2.style.visibility="hidden";
-					me._close_info2.ggVisible=false;
+				else if (me._close_info0.ggCurrentLogicStateVisible == 2) {
+					me._close_info0.style.visibility="hidden";
+					me._close_info0.ggVisible=false;
 				}
 				else {
-					me._close_info2.style.visibility=(Number(me._close_info2.style.opacity)>0||!me._close_info2.style.opacity)?'inherit':'hidden';
-					me._close_info2.ggVisible=true;
+					me._close_info0.style.visibility=(Number(me._close_info0.style.opacity)>0||!me._close_info0.style.opacity)?'inherit':'hidden';
+					me._close_info0.ggVisible=true;
 				}
 			}
 		}
-		me._close_info2.logicBlock_visible();
-		me._close_info2.ggUpdatePosition=function (useTransition) {
+		me._close_info0.logicBlock_visible();
+		me._close_info0.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_2.appendChild(me._close_info2);
-		el=me._product_name2=document.createElement('div');
-		els=me._product_name2__text=document.createElement('div');
+		me._background_2.appendChild(me._close_info0);
+		el=me._product_name0=document.createElement('div');
+		els=me._product_name0__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -40043,10 +39807,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) - 1px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) - 1px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -40060,21 +39824,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name2.ggUpdateText=function() {
+		me._product_name0.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kohler\nwidespread bridge", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nwidespread bridge<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name2.ggUpdateText();
+		me._product_name0.ggUpdateText();
 		el.appendChild(els);
-		me._product_name2.ggIsActive=function() {
+		me._product_name0.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -40086,13 +39850,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name2.ggUpdatePosition=function (useTransition) {
+		me._product_name0.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_2.appendChild(me._product_name2);
-		el=me._product_image2=document.createElement('div');
-		els=me._product_image2__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image2';
-		hs=basePath + 'images/product_image2.png';
+		me._background_2.appendChild(me._product_name0);
+		el=me._product_image0=document.createElement('div');
+		els=me._product_image0__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image0';
+		hs=basePath + 'images/product_image0.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -40120,7 +39884,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image2.ggIsActive=function() {
+		me._product_image0.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -40132,7 +39896,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image2.logicBlock_size = function() {
+		me._product_image0.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -40150,40 +39914,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image2.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image2.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image2.style.transition='width 0s, height 0s';
-				if (me._product_image2.ggCurrentLogicStateSize == 0) {
-					me._product_image2.style.width='420px';
-					me._product_image2.style.height='420px';
-					me._product_image2.style.left = 'calc(50% - (420px / 2))';
-					me._product_image2.style.top = 'calc(50% - (420px / 2))';
-					skin.updateSize(me._product_image2);
+			if (me._product_image0.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image0.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image0.style.transition='width 0s, height 0s';
+				if (me._product_image0.ggCurrentLogicStateSize == 0) {
+					me._product_image0.style.width='420px';
+					me._product_image0.style.height='420px';
+					me._product_image0.style.left = 'calc(50% - (420px / 2))';
+					me._product_image0.style.top = 'calc(50% - (420px / 2))';
+					skin.updateSize(me._product_image0);
 				}
-				else if (me._product_image2.ggCurrentLogicStateSize == 1) {
-					me._product_image2.style.width='280px';
-					me._product_image2.style.height='280px';
-					me._product_image2.style.left = 'calc(50% - (280px / 2))';
-					me._product_image2.style.top = 'calc(50% - (280px / 2))';
-					skin.updateSize(me._product_image2);
+				else if (me._product_image0.ggCurrentLogicStateSize == 1) {
+					me._product_image0.style.width='280px';
+					me._product_image0.style.height='280px';
+					me._product_image0.style.left = 'calc(50% - (280px / 2))';
+					me._product_image0.style.top = 'calc(50% - (280px / 2))';
+					skin.updateSize(me._product_image0);
 				}
 				else {
-					me._product_image2.style.width='280px';
-					me._product_image2.style.height='280px';
-					me._product_image2.style.left = 'calc(50% - (280px / 2))';
-					me._product_image2.style.top = 'calc(50% - (280px / 2))';
-					skin.updateSize(me._product_image2);
+					me._product_image0.style.width='280px';
+					me._product_image0.style.height='280px';
+					me._product_image0.style.left = 'calc(50% - (280px / 2))';
+					me._product_image0.style.top = 'calc(50% - (280px / 2))';
+					skin.updateSize(me._product_image0);
 				}
 			}
 		}
-		me._product_image2.logicBlock_size();
-		me._product_image2.ggUpdatePosition=function (useTransition) {
+		me._product_image0.logicBlock_size();
+		me._product_image0.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_2.appendChild(me._product_image2);
+		me._background_2.appendChild(me._product_image0);
 		me._kohler_widespread_bridge.appendChild(me._background_2);
-		el=me._info_cb2=document.createElement('div');
-		els=me._info_cb2__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb2';
+		el=me._info_cb0=document.createElement('div');
+		els=me._info_cb0__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb0';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -40223,7 +39987,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb2.ggIsActive=function() {
+		me._info_cb0.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -40235,7 +39999,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb2.logicBlock_size = function() {
+		me._info_cb0.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -40253,34 +40017,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb2.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb2.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb2.ggCurrentLogicStateSize == 0) {
-					me._info_cb2.style.width='40px';
-					me._info_cb2.style.height='40px';
-					me._info_cb2.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb2.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb2);
+			if (me._info_cb0.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb0.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb0.ggCurrentLogicStateSize == 0) {
+					me._info_cb0.style.width='40px';
+					me._info_cb0.style.height='40px';
+					me._info_cb0.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb0.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb0);
 				}
-				else if (me._info_cb2.ggCurrentLogicStateSize == 1) {
-					me._info_cb2.style.width='30px';
-					me._info_cb2.style.height='30px';
-					me._info_cb2.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb2.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb2);
+				else if (me._info_cb0.ggCurrentLogicStateSize == 1) {
+					me._info_cb0.style.width='30px';
+					me._info_cb0.style.height='30px';
+					me._info_cb0.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb0.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb0);
 				}
 				else {
-					me._info_cb2.style.width='40px';
-					me._info_cb2.style.height='40px';
-					me._info_cb2.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb2.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb2);
+					me._info_cb0.style.width='40px';
+					me._info_cb0.style.height='40px';
+					me._info_cb0.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb0.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb0);
 				}
 			}
 		}
-		me._info_cb2.logicBlock_size();
-		me._info_cb2.logicBlock_scaling = function() {
+		me._info_cb0.logicBlock_size();
+		me._info_cb0.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohler_widespread_bridge'] == true))
@@ -40291,25 +40055,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb2.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb2.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb2.ggCurrentLogicStateScaling == 0) {
-					me._info_cb2.ggParameter.sx = 1.3;
-					me._info_cb2.ggParameter.sy = 1.3;
-					me._info_cb2.style.transform=parameterToTransform(me._info_cb2.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb2);}, 850);
+			if (me._info_cb0.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb0.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb0.ggCurrentLogicStateScaling == 0) {
+					me._info_cb0.ggParameter.sx = 1.3;
+					me._info_cb0.ggParameter.sy = 1.3;
+					me._info_cb0.style.transform=parameterToTransform(me._info_cb0.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb0);}, 850);
 				}
 				else {
-					me._info_cb2.ggParameter.sx = 1;
-					me._info_cb2.ggParameter.sy = 1;
-					me._info_cb2.style.transform=parameterToTransform(me._info_cb2.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb2);}, 850);
+					me._info_cb0.ggParameter.sx = 1;
+					me._info_cb0.ggParameter.sy = 1;
+					me._info_cb0.style.transform=parameterToTransform(me._info_cb0.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb0);}, 850);
 				}
 			}
 		}
-		me._info_cb2.logicBlock_scaling();
-		me._info_cb2.logicBlock_visible = function() {
+		me._info_cb0.logicBlock_scaling();
+		me._info_cb0.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("2")))
@@ -40326,39 +40090,39 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb2.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb2.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb2.ggCurrentLogicStateVisible == 0) {
-					me._info_cb2.style.visibility=(Number(me._info_cb2.style.opacity)>0||!me._info_cb2.style.opacity)?'inherit':'hidden';
-					me._info_cb2.ggVisible=true;
+			if (me._info_cb0.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb0.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb0.ggCurrentLogicStateVisible == 0) {
+					me._info_cb0.style.visibility=(Number(me._info_cb0.style.opacity)>0||!me._info_cb0.style.opacity)?'inherit':'hidden';
+					me._info_cb0.ggVisible=true;
 				}
-				else if (me._info_cb2.ggCurrentLogicStateVisible == 1) {
-					me._info_cb2.style.visibility="hidden";
-					me._info_cb2.ggVisible=false;
+				else if (me._info_cb0.ggCurrentLogicStateVisible == 1) {
+					me._info_cb0.style.visibility="hidden";
+					me._info_cb0.ggVisible=false;
 				}
 				else {
-					me._info_cb2.style.visibility="hidden";
-					me._info_cb2.ggVisible=false;
+					me._info_cb0.style.visibility="hidden";
+					me._info_cb0.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb2.logicBlock_visible();
-		me._info_cb2.onclick=function (e) {
+		me._info_cb0.logicBlock_visible();
+		me._info_cb0.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_ob2.style.transition='none';
-			me._info_ob2.style.visibility=(Number(me._info_ob2.style.opacity)>0||!me._info_ob2.style.opacity)?'inherit':'hidden';
-			me._info_ob2.ggVisible=true;
-			me._info_cb2.style.transition='none';
-			me._info_cb2.style.visibility='hidden';
-			me._info_cb2.ggVisible=false;
+			me._info_ob0.style.transition='none';
+			me._info_ob0.style.visibility=(Number(me._info_ob0.style.opacity)>0||!me._info_ob0.style.opacity)?'inherit':'hidden';
+			me._info_ob0.ggVisible=true;
+			me._info_cb0.style.transition='none';
+			me._info_cb0.style.visibility='hidden';
+			me._info_cb0.ggVisible=false;
 		}
-		me._info_cb2.ggUpdatePosition=function (useTransition) {
+		me._info_cb0.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohler_widespread_bridge.appendChild(me._info_cb2);
-		el=me._info_ob2=document.createElement('div');
-		els=me._info_ob2__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob2';
+		me._kohler_widespread_bridge.appendChild(me._info_cb0);
+		el=me._info_ob0=document.createElement('div');
+		els=me._info_ob0__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob0';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -40397,7 +40161,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob2.ggIsActive=function() {
+		me._info_ob0.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -40409,7 +40173,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob2.logicBlock_size = function() {
+		me._info_ob0.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -40427,34 +40191,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob2.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob2.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob2.ggCurrentLogicStateSize == 0) {
-					me._info_ob2.style.width='40px';
-					me._info_ob2.style.height='40px';
-					me._info_ob2.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob2.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob2);
+			if (me._info_ob0.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob0.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob0.ggCurrentLogicStateSize == 0) {
+					me._info_ob0.style.width='40px';
+					me._info_ob0.style.height='40px';
+					me._info_ob0.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob0.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob0);
 				}
-				else if (me._info_ob2.ggCurrentLogicStateSize == 1) {
-					me._info_ob2.style.width='30px';
-					me._info_ob2.style.height='30px';
-					me._info_ob2.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob2.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob2);
+				else if (me._info_ob0.ggCurrentLogicStateSize == 1) {
+					me._info_ob0.style.width='30px';
+					me._info_ob0.style.height='30px';
+					me._info_ob0.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob0.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob0);
 				}
 				else {
-					me._info_ob2.style.width='40px';
-					me._info_ob2.style.height='40px';
-					me._info_ob2.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob2.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob2);
+					me._info_ob0.style.width='40px';
+					me._info_ob0.style.height='40px';
+					me._info_ob0.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob0.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob0);
 				}
 			}
 		}
-		me._info_ob2.logicBlock_size();
-		me._info_ob2.logicBlock_scaling = function() {
+		me._info_ob0.logicBlock_size();
+		me._info_ob0.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohler_widespread_bridge'] == true))
@@ -40465,25 +40229,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob2.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob2.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob2.ggCurrentLogicStateScaling == 0) {
-					me._info_ob2.ggParameter.sx = 1.3;
-					me._info_ob2.ggParameter.sy = 1.3;
-					me._info_ob2.style.transform=parameterToTransform(me._info_ob2.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob2);}, 850);
+			if (me._info_ob0.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob0.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob0.ggCurrentLogicStateScaling == 0) {
+					me._info_ob0.ggParameter.sx = 1.3;
+					me._info_ob0.ggParameter.sy = 1.3;
+					me._info_ob0.style.transform=parameterToTransform(me._info_ob0.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob0);}, 850);
 				}
 				else {
-					me._info_ob2.ggParameter.sx = 1;
-					me._info_ob2.ggParameter.sy = 1;
-					me._info_ob2.style.transform=parameterToTransform(me._info_ob2.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob2);}, 850);
+					me._info_ob0.ggParameter.sx = 1;
+					me._info_ob0.ggParameter.sy = 1;
+					me._info_ob0.style.transform=parameterToTransform(me._info_ob0.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob0);}, 850);
 				}
 			}
 		}
-		me._info_ob2.logicBlock_scaling();
-		me._info_ob2.logicBlock_visible = function() {
+		me._info_ob0.logicBlock_scaling();
+		me._info_ob0.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("2")))
@@ -40500,25 +40264,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob2.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob2.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob2.ggCurrentLogicStateVisible == 0) {
-					me._info_ob2.style.visibility=(Number(me._info_ob2.style.opacity)>0||!me._info_ob2.style.opacity)?'inherit':'hidden';
-					me._info_ob2.ggVisible=true;
+			if (me._info_ob0.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob0.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob0.ggCurrentLogicStateVisible == 0) {
+					me._info_ob0.style.visibility=(Number(me._info_ob0.style.opacity)>0||!me._info_ob0.style.opacity)?'inherit':'hidden';
+					me._info_ob0.ggVisible=true;
 				}
-				else if (me._info_ob2.ggCurrentLogicStateVisible == 1) {
-					me._info_ob2.style.visibility="hidden";
-					me._info_ob2.ggVisible=false;
+				else if (me._info_ob0.ggCurrentLogicStateVisible == 1) {
+					me._info_ob0.style.visibility="hidden";
+					me._info_ob0.ggVisible=false;
 				}
 				else {
-					me._info_ob2.style.visibility=(Number(me._info_ob2.style.opacity)>0||!me._info_ob2.style.opacity)?'inherit':'hidden';
-					me._info_ob2.ggVisible=true;
+					me._info_ob0.style.visibility=(Number(me._info_ob0.style.opacity)>0||!me._info_ob0.style.opacity)?'inherit':'hidden';
+					me._info_ob0.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob2.logicBlock_visible();
-		me._info_ob2.onclick=function (e) {
+		me._info_ob0.logicBlock_visible();
+		me._info_ob0.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			if (player.transitionsDisabled) {
 				me._background_2.style.transition='none';
@@ -40605,73 +40369,78 @@ me._map_pin_active.style.transform=hs; });
 			) {
 				player.setVariableValue('ProductNum', Number("2.00"));
 			}
-			me._info_cb2.style.transition='none';
-			me._info_cb2.style.visibility=(Number(me._info_cb2.style.opacity)>0||!me._info_cb2.style.opacity)?'inherit':'hidden';
-			me._info_cb2.ggVisible=true;
-			me._info_ob2.style.transition='none';
-			me._info_ob2.style.visibility='hidden';
-			me._info_ob2.ggVisible=false;
+			me._info_cb0.style.transition='none';
+			me._info_cb0.style.visibility=(Number(me._info_cb0.style.opacity)>0||!me._info_cb0.style.opacity)?'inherit':'hidden';
+			me._info_cb0.ggVisible=true;
+			me._info_ob0.style.transition='none';
+			me._info_ob0.style.visibility='hidden';
+			me._info_ob0.ggVisible=false;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob2.ggUpdatePosition=function (useTransition) {
+		me._info_ob0.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohler_widespread_bridge.appendChild(me._info_ob2);
+		me._kohler_widespread_bridge.appendChild(me._info_ob0);
 		me._kohler_widespread_bridge.logicBlock_visible();
 		me.elementMouseOver['kohler_widespread_bridge']=false;
 		me._background_2.logicBlock_size();
 		me._background_2.logicBlock_alpha();
-		me._close_info2.logicBlock_visible();
-		me._product_image2.logicBlock_size();
-		me._info_cb2.logicBlock_size();
-		me._info_cb2.logicBlock_scaling();
-		me._info_cb2.logicBlock_visible();
-		me._info_ob2.logicBlock_size();
-		me._info_ob2.logicBlock_scaling();
-		me._info_ob2.logicBlock_visible();
+		me._close_info0.logicBlock_visible();
+		me._product_image0.logicBlock_size();
+		me._info_cb0.logicBlock_size();
+		me._info_cb0.logicBlock_scaling();
+		me._info_cb0.logicBlock_visible();
+		me._info_ob0.logicBlock_size();
+		me._info_ob0.logicBlock_scaling();
+		me._info_ob0.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kohler_widespread_bridge.logicBlock_visible();
 				me._background_2.logicBlock_size();
 				me._background_2.logicBlock_alpha();
-				me._close_info2.logicBlock_visible();
-				me._product_image2.logicBlock_size();
-				me._info_cb2.logicBlock_size();
-				me._info_cb2.logicBlock_visible();
-				me._info_ob2.logicBlock_size();
-				me._info_ob2.logicBlock_visible();
+				me._close_info0.logicBlock_visible();
+				me._product_image0.logicBlock_size();
+				me._info_cb0.logicBlock_size();
+				me._info_cb0.logicBlock_visible();
+				me._info_ob0.logicBlock_size();
+				me._info_ob0.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kohler_widespread_bridge.logicBlock_visible();
 				me._background_2.logicBlock_size();
 				me._background_2.logicBlock_alpha();
-				me._close_info2.logicBlock_visible();
-				me._product_image2.logicBlock_size();
-				me._info_cb2.logicBlock_size();
-				me._info_cb2.logicBlock_visible();
-				me._info_ob2.logicBlock_size();
-				me._info_ob2.logicBlock_visible();
+				me._close_info0.logicBlock_visible();
+				me._product_image0.logicBlock_size();
+				me._info_cb0.logicBlock_size();
+				me._info_cb0.logicBlock_visible();
+				me._info_ob0.logicBlock_size();
+				me._info_ob0.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_2.logicBlock_size();
-				me._close_info2.logicBlock_visible();
-				me._product_image2.logicBlock_size();
-				me._info_cb2.logicBlock_size();
-				me._info_ob2.logicBlock_size();
+				me._close_info0.logicBlock_visible();
+				me._product_image0.logicBlock_size();
+				me._info_cb0.logicBlock_size();
+				me._info_ob0.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_2.logicBlock_alpha();
-				me._info_cb2.logicBlock_visible();
-				me._info_ob2.logicBlock_visible();
+				me._info_cb0.logicBlock_visible();
+				me._info_ob0.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info2.logicBlock_visible();
+				me._close_info0.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kohler_widespread_bridge.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_2.logicBlock_size();
-				me._product_image2.logicBlock_size();
-				me._info_cb2.logicBlock_size();
-				me._info_ob2.logicBlock_size();
+				me._product_image0.logicBlock_size();
+				me._info_cb0.logicBlock_size();
+				me._info_ob0.logicBlock_size();
 			};
 			me.__div = me._kohler_widespread_bridge;
 	};
@@ -40765,15 +40534,15 @@ me._map_pin_active.style.transform=hs; });
 		me._visual_comfortlinear_chandelier.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['visual_comfortlinear_chandelier']=true;
-			me._info_cb3.logicBlock_scaling();
-			me._info_ob3.logicBlock_scaling();
+			me._info_cb1.logicBlock_scaling();
+			me._info_ob1.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comfortlinear_chandelier.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['visual_comfortlinear_chandelier']=false;
-			me._info_cb3.logicBlock_scaling();
-			me._info_ob3.logicBlock_scaling();
+			me._info_cb1.logicBlock_scaling();
+			me._info_ob1.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comfortlinear_chandelier.ggUpdatePosition=function (useTransition) {
@@ -40890,8 +40659,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_3.logicBlock_alpha();
 		me._background_3.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info3=document.createElement('div');
-		els=me._close_info3__text=document.createElement('div');
+		el=me._close_info1=document.createElement('div');
+		els=me._close_info1__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -40924,7 +40693,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info3.ggUpdateText=function() {
+		me._close_info1.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -40933,9 +40702,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info3.ggUpdateText();
+		me._close_info1.ggUpdateText();
 		el.appendChild(els);
-		me._close_info3.ggIsActive=function() {
+		me._close_info1.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -40947,7 +40716,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info3.logicBlock_visible = function() {
+		me._close_info1.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -40970,33 +40739,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info3.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info3.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info3.style.transition='';
-				if (me._close_info3.ggCurrentLogicStateVisible == 0) {
-					me._close_info3.style.visibility="hidden";
-					me._close_info3.ggVisible=false;
+			if (me._close_info1.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info1.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info1.style.transition='';
+				if (me._close_info1.ggCurrentLogicStateVisible == 0) {
+					me._close_info1.style.visibility="hidden";
+					me._close_info1.ggVisible=false;
 				}
-				else if (me._close_info3.ggCurrentLogicStateVisible == 1) {
-					me._close_info3.style.visibility=(Number(me._close_info3.style.opacity)>0||!me._close_info3.style.opacity)?'inherit':'hidden';
-					me._close_info3.ggVisible=true;
+				else if (me._close_info1.ggCurrentLogicStateVisible == 1) {
+					me._close_info1.style.visibility=(Number(me._close_info1.style.opacity)>0||!me._close_info1.style.opacity)?'inherit':'hidden';
+					me._close_info1.ggVisible=true;
 				}
-				else if (me._close_info3.ggCurrentLogicStateVisible == 2) {
-					me._close_info3.style.visibility="hidden";
-					me._close_info3.ggVisible=false;
+				else if (me._close_info1.ggCurrentLogicStateVisible == 2) {
+					me._close_info1.style.visibility="hidden";
+					me._close_info1.ggVisible=false;
 				}
 				else {
-					me._close_info3.style.visibility=(Number(me._close_info3.style.opacity)>0||!me._close_info3.style.opacity)?'inherit':'hidden';
-					me._close_info3.ggVisible=true;
+					me._close_info1.style.visibility=(Number(me._close_info1.style.opacity)>0||!me._close_info1.style.opacity)?'inherit':'hidden';
+					me._close_info1.ggVisible=true;
 				}
 			}
 		}
-		me._close_info3.logicBlock_visible();
-		me._close_info3.ggUpdatePosition=function (useTransition) {
+		me._close_info1.logicBlock_visible();
+		me._close_info1.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_3.appendChild(me._close_info3);
-		el=me._product_name3=document.createElement('div');
-		els=me._product_name3__text=document.createElement('div');
+		me._background_3.appendChild(me._close_info1);
+		el=me._product_name1=document.createElement('div');
+		els=me._product_name1__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -41009,10 +40778,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -41026,21 +40795,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name3.ggUpdateText=function() {
+		me._product_name1.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Visual comfort\nLinear chandelier", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>VISUAL COMFORT<\/strong><br \/>\nLinear chandelier<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name3.ggUpdateText();
+		me._product_name1.ggUpdateText();
 		el.appendChild(els);
-		me._product_name3.ggIsActive=function() {
+		me._product_name1.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -41052,13 +40821,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name3.ggUpdatePosition=function (useTransition) {
+		me._product_name1.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_3.appendChild(me._product_name3);
-		el=me._product_image3=document.createElement('div');
-		els=me._product_image3__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image3';
-		hs=basePath + 'images/product_image3.png';
+		me._background_3.appendChild(me._product_name1);
+		el=me._product_image1=document.createElement('div');
+		els=me._product_image1__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image1';
+		hs=basePath + 'images/product_image1.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -41086,7 +40855,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image3.ggIsActive=function() {
+		me._product_image1.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -41098,7 +40867,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image3.logicBlock_size = function() {
+		me._product_image1.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -41116,40 +40885,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image3.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image3.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image3.style.transition='width 0s, height 0s';
-				if (me._product_image3.ggCurrentLogicStateSize == 0) {
-					me._product_image3.style.width='400px';
-					me._product_image3.style.height='400px';
-					me._product_image3.style.left = 'calc(50% - (400px / 2))';
-					me._product_image3.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image3);
+			if (me._product_image1.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image1.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image1.style.transition='width 0s, height 0s';
+				if (me._product_image1.ggCurrentLogicStateSize == 0) {
+					me._product_image1.style.width='400px';
+					me._product_image1.style.height='400px';
+					me._product_image1.style.left = 'calc(50% - (400px / 2))';
+					me._product_image1.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image1);
 				}
-				else if (me._product_image3.ggCurrentLogicStateSize == 1) {
-					me._product_image3.style.width='220px';
-					me._product_image3.style.height='220px';
-					me._product_image3.style.left = 'calc(50% - (220px / 2))';
-					me._product_image3.style.top = 'calc(50% - (220px / 2))';
-					skin.updateSize(me._product_image3);
+				else if (me._product_image1.ggCurrentLogicStateSize == 1) {
+					me._product_image1.style.width='220px';
+					me._product_image1.style.height='220px';
+					me._product_image1.style.left = 'calc(50% - (220px / 2))';
+					me._product_image1.style.top = 'calc(50% - (220px / 2))';
+					skin.updateSize(me._product_image1);
 				}
 				else {
-					me._product_image3.style.width='170px';
-					me._product_image3.style.height='170px';
-					me._product_image3.style.left = 'calc(50% - (170px / 2))';
-					me._product_image3.style.top = 'calc(50% - (170px / 2))';
-					skin.updateSize(me._product_image3);
+					me._product_image1.style.width='170px';
+					me._product_image1.style.height='170px';
+					me._product_image1.style.left = 'calc(50% - (170px / 2))';
+					me._product_image1.style.top = 'calc(50% - (170px / 2))';
+					skin.updateSize(me._product_image1);
 				}
 			}
 		}
-		me._product_image3.logicBlock_size();
-		me._product_image3.ggUpdatePosition=function (useTransition) {
+		me._product_image1.logicBlock_size();
+		me._product_image1.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_3.appendChild(me._product_image3);
+		me._background_3.appendChild(me._product_image1);
 		me._visual_comfortlinear_chandelier.appendChild(me._background_3);
-		el=me._info_cb3=document.createElement('div');
-		els=me._info_cb3__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb3';
+		el=me._info_cb1=document.createElement('div');
+		els=me._info_cb1__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb1';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -41192,7 +40961,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb3.ggIsActive=function() {
+		me._info_cb1.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -41204,7 +40973,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb3.logicBlock_size = function() {
+		me._info_cb1.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -41222,34 +40991,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb3.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb3.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb3.ggCurrentLogicStateSize == 0) {
-					me._info_cb3.style.width='40px';
-					me._info_cb3.style.height='40px';
-					me._info_cb3.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb3.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb3);
+			if (me._info_cb1.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb1.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb1.ggCurrentLogicStateSize == 0) {
+					me._info_cb1.style.width='40px';
+					me._info_cb1.style.height='40px';
+					me._info_cb1.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb1.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb1);
 				}
-				else if (me._info_cb3.ggCurrentLogicStateSize == 1) {
-					me._info_cb3.style.width='30px';
-					me._info_cb3.style.height='30px';
-					me._info_cb3.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb3.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb3);
+				else if (me._info_cb1.ggCurrentLogicStateSize == 1) {
+					me._info_cb1.style.width='30px';
+					me._info_cb1.style.height='30px';
+					me._info_cb1.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb1.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb1);
 				}
 				else {
-					me._info_cb3.style.width='40px';
-					me._info_cb3.style.height='40px';
-					me._info_cb3.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb3.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb3);
+					me._info_cb1.style.width='40px';
+					me._info_cb1.style.height='40px';
+					me._info_cb1.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb1.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb1);
 				}
 			}
 		}
-		me._info_cb3.logicBlock_size();
-		me._info_cb3.logicBlock_scaling = function() {
+		me._info_cb1.logicBlock_size();
+		me._info_cb1.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comfortlinear_chandelier'] == true))
@@ -41260,25 +41029,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb3.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb3.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb3.ggCurrentLogicStateScaling == 0) {
-					me._info_cb3.ggParameter.sx = 1.3;
-					me._info_cb3.ggParameter.sy = 1.3;
-					me._info_cb3.style.transform=parameterToTransform(me._info_cb3.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb3);}, 850);
+			if (me._info_cb1.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb1.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb1.ggCurrentLogicStateScaling == 0) {
+					me._info_cb1.ggParameter.sx = 1.3;
+					me._info_cb1.ggParameter.sy = 1.3;
+					me._info_cb1.style.transform=parameterToTransform(me._info_cb1.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb1);}, 850);
 				}
 				else {
-					me._info_cb3.ggParameter.sx = 1;
-					me._info_cb3.ggParameter.sy = 1;
-					me._info_cb3.style.transform=parameterToTransform(me._info_cb3.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb3);}, 850);
+					me._info_cb1.ggParameter.sx = 1;
+					me._info_cb1.ggParameter.sy = 1;
+					me._info_cb1.style.transform=parameterToTransform(me._info_cb1.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb1);}, 850);
 				}
 			}
 		}
-		me._info_cb3.logicBlock_scaling();
-		me._info_cb3.logicBlock_visible = function() {
+		me._info_cb1.logicBlock_scaling();
+		me._info_cb1.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("3")))
@@ -41295,39 +41064,39 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb3.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb3.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb3.ggCurrentLogicStateVisible == 0) {
-					me._info_cb3.style.visibility=(Number(me._info_cb3.style.opacity)>0||!me._info_cb3.style.opacity)?'inherit':'hidden';
-					me._info_cb3.ggVisible=true;
+			if (me._info_cb1.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb1.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb1.ggCurrentLogicStateVisible == 0) {
+					me._info_cb1.style.visibility=(Number(me._info_cb1.style.opacity)>0||!me._info_cb1.style.opacity)?'inherit':'hidden';
+					me._info_cb1.ggVisible=true;
 				}
-				else if (me._info_cb3.ggCurrentLogicStateVisible == 1) {
-					me._info_cb3.style.visibility="hidden";
-					me._info_cb3.ggVisible=false;
+				else if (me._info_cb1.ggCurrentLogicStateVisible == 1) {
+					me._info_cb1.style.visibility="hidden";
+					me._info_cb1.ggVisible=false;
 				}
 				else {
-					me._info_cb3.style.visibility="hidden";
-					me._info_cb3.ggVisible=false;
+					me._info_cb1.style.visibility="hidden";
+					me._info_cb1.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb3.logicBlock_visible();
-		me._info_cb3.onclick=function (e) {
+		me._info_cb1.logicBlock_visible();
+		me._info_cb1.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb3.style.transition='none';
-			me._info_cb3.style.visibility='hidden';
-			me._info_cb3.ggVisible=false;
-			me._info_ob3.style.transition='none';
-			me._info_ob3.style.visibility=(Number(me._info_ob3.style.opacity)>0||!me._info_ob3.style.opacity)?'inherit':'hidden';
-			me._info_ob3.ggVisible=true;
+			me._info_cb1.style.transition='none';
+			me._info_cb1.style.visibility='hidden';
+			me._info_cb1.ggVisible=false;
+			me._info_ob1.style.transition='none';
+			me._info_ob1.style.visibility=(Number(me._info_ob1.style.opacity)>0||!me._info_ob1.style.opacity)?'inherit':'hidden';
+			me._info_ob1.ggVisible=true;
 		}
-		me._info_cb3.ggUpdatePosition=function (useTransition) {
+		me._info_cb1.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comfortlinear_chandelier.appendChild(me._info_cb3);
-		el=me._info_ob3=document.createElement('div');
-		els=me._info_ob3__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob3';
+		me._visual_comfortlinear_chandelier.appendChild(me._info_cb1);
+		el=me._info_ob1=document.createElement('div');
+		els=me._info_ob1__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob1';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -41369,7 +41138,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob3.ggIsActive=function() {
+		me._info_ob1.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -41381,7 +41150,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob3.logicBlock_size = function() {
+		me._info_ob1.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -41399,34 +41168,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob3.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob3.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob3.ggCurrentLogicStateSize == 0) {
-					me._info_ob3.style.width='40px';
-					me._info_ob3.style.height='40px';
-					me._info_ob3.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob3.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob3);
+			if (me._info_ob1.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob1.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob1.ggCurrentLogicStateSize == 0) {
+					me._info_ob1.style.width='40px';
+					me._info_ob1.style.height='40px';
+					me._info_ob1.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob1.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob1);
 				}
-				else if (me._info_ob3.ggCurrentLogicStateSize == 1) {
-					me._info_ob3.style.width='30px';
-					me._info_ob3.style.height='30px';
-					me._info_ob3.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob3.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob3);
+				else if (me._info_ob1.ggCurrentLogicStateSize == 1) {
+					me._info_ob1.style.width='30px';
+					me._info_ob1.style.height='30px';
+					me._info_ob1.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob1.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob1);
 				}
 				else {
-					me._info_ob3.style.width='40px';
-					me._info_ob3.style.height='40px';
-					me._info_ob3.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob3.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob3);
+					me._info_ob1.style.width='40px';
+					me._info_ob1.style.height='40px';
+					me._info_ob1.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob1.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob1);
 				}
 			}
 		}
-		me._info_ob3.logicBlock_size();
-		me._info_ob3.logicBlock_scaling = function() {
+		me._info_ob1.logicBlock_size();
+		me._info_ob1.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comfortlinear_chandelier'] == true))
@@ -41437,25 +41206,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob3.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob3.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob3.ggCurrentLogicStateScaling == 0) {
-					me._info_ob3.ggParameter.sx = 1.3;
-					me._info_ob3.ggParameter.sy = 1.3;
-					me._info_ob3.style.transform=parameterToTransform(me._info_ob3.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob3);}, 850);
+			if (me._info_ob1.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob1.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob1.ggCurrentLogicStateScaling == 0) {
+					me._info_ob1.ggParameter.sx = 1.3;
+					me._info_ob1.ggParameter.sy = 1.3;
+					me._info_ob1.style.transform=parameterToTransform(me._info_ob1.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob1);}, 850);
 				}
 				else {
-					me._info_ob3.ggParameter.sx = 1;
-					me._info_ob3.ggParameter.sy = 1;
-					me._info_ob3.style.transform=parameterToTransform(me._info_ob3.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob3);}, 850);
+					me._info_ob1.ggParameter.sx = 1;
+					me._info_ob1.ggParameter.sy = 1;
+					me._info_ob1.style.transform=parameterToTransform(me._info_ob1.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob1);}, 850);
 				}
 			}
 		}
-		me._info_ob3.logicBlock_scaling();
-		me._info_ob3.logicBlock_visible = function() {
+		me._info_ob1.logicBlock_scaling();
+		me._info_ob1.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("3")))
@@ -41472,25 +41241,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob3.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob3.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob3.ggCurrentLogicStateVisible == 0) {
-					me._info_ob3.style.visibility=(Number(me._info_ob3.style.opacity)>0||!me._info_ob3.style.opacity)?'inherit':'hidden';
-					me._info_ob3.ggVisible=true;
+			if (me._info_ob1.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob1.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob1.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob1.ggCurrentLogicStateVisible == 0) {
+					me._info_ob1.style.visibility=(Number(me._info_ob1.style.opacity)>0||!me._info_ob1.style.opacity)?'inherit':'hidden';
+					me._info_ob1.ggVisible=true;
 				}
-				else if (me._info_ob3.ggCurrentLogicStateVisible == 1) {
-					me._info_ob3.style.visibility="hidden";
-					me._info_ob3.ggVisible=false;
+				else if (me._info_ob1.ggCurrentLogicStateVisible == 1) {
+					me._info_ob1.style.visibility="hidden";
+					me._info_ob1.ggVisible=false;
 				}
 				else {
-					me._info_ob3.style.visibility=(Number(me._info_ob3.style.opacity)>0||!me._info_ob3.style.opacity)?'inherit':'hidden';
-					me._info_ob3.ggVisible=true;
+					me._info_ob1.style.visibility=(Number(me._info_ob1.style.opacity)>0||!me._info_ob1.style.opacity)?'inherit':'hidden';
+					me._info_ob1.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob3.logicBlock_visible();
-		me._info_ob3.onclick=function (e) {
+		me._info_ob1.logicBlock_visible();
+		me._info_ob1.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_3.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -41578,73 +41347,78 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("3.00"));
-			me._info_ob3.style.transition='none';
-			me._info_ob3.style.visibility='hidden';
-			me._info_ob3.ggVisible=false;
-			me._info_cb3.style.transition='none';
-			me._info_cb3.style.visibility=(Number(me._info_cb3.style.opacity)>0||!me._info_cb3.style.opacity)?'inherit':'hidden';
-			me._info_cb3.ggVisible=true;
+			me._info_ob1.style.transition='none';
+			me._info_ob1.style.visibility='hidden';
+			me._info_ob1.ggVisible=false;
+			me._info_cb1.style.transition='none';
+			me._info_cb1.style.visibility=(Number(me._info_cb1.style.opacity)>0||!me._info_cb1.style.opacity)?'inherit':'hidden';
+			me._info_cb1.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob3.ggUpdatePosition=function (useTransition) {
+		me._info_ob1.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comfortlinear_chandelier.appendChild(me._info_ob3);
+		me._visual_comfortlinear_chandelier.appendChild(me._info_ob1);
 		me._visual_comfortlinear_chandelier.logicBlock_visible();
 		me.elementMouseOver['visual_comfortlinear_chandelier']=false;
 		me._background_3.logicBlock_size();
 		me._background_3.logicBlock_alpha();
-		me._close_info3.logicBlock_visible();
-		me._product_image3.logicBlock_size();
-		me._info_cb3.logicBlock_size();
-		me._info_cb3.logicBlock_scaling();
-		me._info_cb3.logicBlock_visible();
-		me._info_ob3.logicBlock_size();
-		me._info_ob3.logicBlock_scaling();
-		me._info_ob3.logicBlock_visible();
+		me._close_info1.logicBlock_visible();
+		me._product_image1.logicBlock_size();
+		me._info_cb1.logicBlock_size();
+		me._info_cb1.logicBlock_scaling();
+		me._info_cb1.logicBlock_visible();
+		me._info_ob1.logicBlock_size();
+		me._info_ob1.logicBlock_scaling();
+		me._info_ob1.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._visual_comfortlinear_chandelier.logicBlock_visible();
 				me._background_3.logicBlock_size();
 				me._background_3.logicBlock_alpha();
-				me._close_info3.logicBlock_visible();
-				me._product_image3.logicBlock_size();
-				me._info_cb3.logicBlock_size();
-				me._info_cb3.logicBlock_visible();
-				me._info_ob3.logicBlock_size();
-				me._info_ob3.logicBlock_visible();
+				me._close_info1.logicBlock_visible();
+				me._product_image1.logicBlock_size();
+				me._info_cb1.logicBlock_size();
+				me._info_cb1.logicBlock_visible();
+				me._info_ob1.logicBlock_size();
+				me._info_ob1.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._visual_comfortlinear_chandelier.logicBlock_visible();
 				me._background_3.logicBlock_size();
 				me._background_3.logicBlock_alpha();
-				me._close_info3.logicBlock_visible();
-				me._product_image3.logicBlock_size();
-				me._info_cb3.logicBlock_size();
-				me._info_cb3.logicBlock_visible();
-				me._info_ob3.logicBlock_size();
-				me._info_ob3.logicBlock_visible();
+				me._close_info1.logicBlock_visible();
+				me._product_image1.logicBlock_size();
+				me._info_cb1.logicBlock_size();
+				me._info_cb1.logicBlock_visible();
+				me._info_ob1.logicBlock_size();
+				me._info_ob1.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_3.logicBlock_size();
-				me._close_info3.logicBlock_visible();
-				me._product_image3.logicBlock_size();
-				me._info_cb3.logicBlock_size();
-				me._info_ob3.logicBlock_size();
+				me._close_info1.logicBlock_visible();
+				me._product_image1.logicBlock_size();
+				me._info_cb1.logicBlock_size();
+				me._info_ob1.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_3.logicBlock_alpha();
-				me._info_cb3.logicBlock_visible();
-				me._info_ob3.logicBlock_visible();
+				me._info_cb1.logicBlock_visible();
+				me._info_ob1.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info3.logicBlock_visible();
+				me._close_info1.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._visual_comfortlinear_chandelier.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_3.logicBlock_size();
-				me._product_image3.logicBlock_size();
-				me._info_cb3.logicBlock_size();
-				me._info_ob3.logicBlock_size();
+				me._product_image1.logicBlock_size();
+				me._info_cb1.logicBlock_size();
+				me._info_ob1.logicBlock_size();
 			};
 			me.__div = me._visual_comfortlinear_chandelier;
 	};
@@ -41738,15 +41512,15 @@ me._map_pin_active.style.transform=hs; });
 		me._hudson_valleysconce.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['hudson_valleysconce']=true;
-			me._info_cb4.logicBlock_scaling();
-			me._info_ob4.logicBlock_scaling();
+			me._info_cb2.logicBlock_scaling();
+			me._info_ob2.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._hudson_valleysconce.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['hudson_valleysconce']=false;
-			me._info_cb4.logicBlock_scaling();
-			me._info_ob4.logicBlock_scaling();
+			me._info_cb2.logicBlock_scaling();
+			me._info_ob2.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._hudson_valleysconce.ggUpdatePosition=function (useTransition) {
@@ -41863,8 +41637,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_4.logicBlock_alpha();
 		me._background_4.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info4=document.createElement('div');
-		els=me._close_info4__text=document.createElement('div');
+		el=me._close_info2=document.createElement('div');
+		els=me._close_info2__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -41897,7 +41671,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info4.ggUpdateText=function() {
+		me._close_info2.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -41906,9 +41680,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info4.ggUpdateText();
+		me._close_info2.ggUpdateText();
 		el.appendChild(els);
-		me._close_info4.ggIsActive=function() {
+		me._close_info2.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -41920,7 +41694,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info4.logicBlock_visible = function() {
+		me._close_info2.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -41943,33 +41717,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info4.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info4.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info4.style.transition='';
-				if (me._close_info4.ggCurrentLogicStateVisible == 0) {
-					me._close_info4.style.visibility="hidden";
-					me._close_info4.ggVisible=false;
+			if (me._close_info2.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info2.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info2.style.transition='';
+				if (me._close_info2.ggCurrentLogicStateVisible == 0) {
+					me._close_info2.style.visibility="hidden";
+					me._close_info2.ggVisible=false;
 				}
-				else if (me._close_info4.ggCurrentLogicStateVisible == 1) {
-					me._close_info4.style.visibility=(Number(me._close_info4.style.opacity)>0||!me._close_info4.style.opacity)?'inherit':'hidden';
-					me._close_info4.ggVisible=true;
+				else if (me._close_info2.ggCurrentLogicStateVisible == 1) {
+					me._close_info2.style.visibility=(Number(me._close_info2.style.opacity)>0||!me._close_info2.style.opacity)?'inherit':'hidden';
+					me._close_info2.ggVisible=true;
 				}
-				else if (me._close_info4.ggCurrentLogicStateVisible == 2) {
-					me._close_info4.style.visibility="hidden";
-					me._close_info4.ggVisible=false;
+				else if (me._close_info2.ggCurrentLogicStateVisible == 2) {
+					me._close_info2.style.visibility="hidden";
+					me._close_info2.ggVisible=false;
 				}
 				else {
-					me._close_info4.style.visibility=(Number(me._close_info4.style.opacity)>0||!me._close_info4.style.opacity)?'inherit':'hidden';
-					me._close_info4.ggVisible=true;
+					me._close_info2.style.visibility=(Number(me._close_info2.style.opacity)>0||!me._close_info2.style.opacity)?'inherit':'hidden';
+					me._close_info2.ggVisible=true;
 				}
 			}
 		}
-		me._close_info4.logicBlock_visible();
-		me._close_info4.ggUpdatePosition=function (useTransition) {
+		me._close_info2.logicBlock_visible();
+		me._close_info2.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_4.appendChild(me._close_info4);
-		el=me._product_name4=document.createElement('div');
-		els=me._product_name4__text=document.createElement('div');
+		me._background_4.appendChild(me._close_info2);
+		el=me._product_name2=document.createElement('div');
+		els=me._product_name2__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -41982,10 +41756,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -41999,21 +41773,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name4.ggUpdateText=function() {
+		me._product_name2.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Hudson valley\nSconce", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>HUDSON VALLEY<\/strong><br \/>\nSconce<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name4.ggUpdateText();
+		me._product_name2.ggUpdateText();
 		el.appendChild(els);
-		me._product_name4.ggIsActive=function() {
+		me._product_name2.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -42025,13 +41799,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name4.ggUpdatePosition=function (useTransition) {
+		me._product_name2.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_4.appendChild(me._product_name4);
-		el=me._product_image4=document.createElement('div');
-		els=me._product_image4__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image4';
-		hs=basePath + 'images/product_image4.png';
+		me._background_4.appendChild(me._product_name2);
+		el=me._product_image2=document.createElement('div');
+		els=me._product_image2__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image2';
+		hs=basePath + 'images/product_image2.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -42059,7 +41833,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image4.ggIsActive=function() {
+		me._product_image2.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -42071,7 +41845,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image4.logicBlock_size = function() {
+		me._product_image2.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -42094,47 +41868,47 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image4.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image4.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image4.style.transition='width 0s, height 0s';
-				if (me._product_image4.ggCurrentLogicStateSize == 0) {
-					me._product_image4.style.width='350px';
-					me._product_image4.style.height='350px';
-					me._product_image4.style.left = 'calc(50% - (350px / 2))';
-					me._product_image4.style.top = 'calc(50% - (350px / 2))';
-					skin.updateSize(me._product_image4);
+			if (me._product_image2.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image2.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image2.style.transition='width 0s, height 0s';
+				if (me._product_image2.ggCurrentLogicStateSize == 0) {
+					me._product_image2.style.width='350px';
+					me._product_image2.style.height='350px';
+					me._product_image2.style.left = 'calc(50% - (350px / 2))';
+					me._product_image2.style.top = 'calc(50% - (350px / 2))';
+					skin.updateSize(me._product_image2);
 				}
-				else if (me._product_image4.ggCurrentLogicStateSize == 1) {
-					me._product_image4.style.width='200px';
-					me._product_image4.style.height='200px';
-					me._product_image4.style.left = 'calc(50% - (200px / 2))';
-					me._product_image4.style.top = 'calc(50% - (200px / 2))';
-					skin.updateSize(me._product_image4);
+				else if (me._product_image2.ggCurrentLogicStateSize == 1) {
+					me._product_image2.style.width='200px';
+					me._product_image2.style.height='200px';
+					me._product_image2.style.left = 'calc(50% - (200px / 2))';
+					me._product_image2.style.top = 'calc(50% - (200px / 2))';
+					skin.updateSize(me._product_image2);
 				}
-				else if (me._product_image4.ggCurrentLogicStateSize == 2) {
-					me._product_image4.style.width='200px';
-					me._product_image4.style.height='200px';
-					me._product_image4.style.left = 'calc(50% - (200px / 2))';
-					me._product_image4.style.top = 'calc(50% - (200px / 2))';
-					skin.updateSize(me._product_image4);
+				else if (me._product_image2.ggCurrentLogicStateSize == 2) {
+					me._product_image2.style.width='200px';
+					me._product_image2.style.height='200px';
+					me._product_image2.style.left = 'calc(50% - (200px / 2))';
+					me._product_image2.style.top = 'calc(50% - (200px / 2))';
+					skin.updateSize(me._product_image2);
 				}
 				else {
-					me._product_image4.style.width='200px';
-					me._product_image4.style.height='200px';
-					me._product_image4.style.left = 'calc(50% - (200px / 2))';
-					me._product_image4.style.top = 'calc(50% - (200px / 2))';
-					skin.updateSize(me._product_image4);
+					me._product_image2.style.width='200px';
+					me._product_image2.style.height='200px';
+					me._product_image2.style.left = 'calc(50% - (200px / 2))';
+					me._product_image2.style.top = 'calc(50% - (200px / 2))';
+					skin.updateSize(me._product_image2);
 				}
 			}
 		}
-		me._product_image4.logicBlock_size();
-		me._product_image4.ggUpdatePosition=function (useTransition) {
+		me._product_image2.logicBlock_size();
+		me._product_image2.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_4.appendChild(me._product_image4);
+		me._background_4.appendChild(me._product_image2);
 		me._hudson_valleysconce.appendChild(me._background_4);
-		el=me._info_cb4=document.createElement('div');
-		els=me._info_cb4__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb4';
+		el=me._info_cb2=document.createElement('div');
+		els=me._info_cb2__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb2';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -42177,7 +41951,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb4.ggIsActive=function() {
+		me._info_cb2.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -42189,7 +41963,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb4.logicBlock_size = function() {
+		me._info_cb2.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -42207,34 +41981,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb4.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb4.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb4.ggCurrentLogicStateSize == 0) {
-					me._info_cb4.style.width='40px';
-					me._info_cb4.style.height='40px';
-					me._info_cb4.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb4.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb4);
+			if (me._info_cb2.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb2.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb2.ggCurrentLogicStateSize == 0) {
+					me._info_cb2.style.width='40px';
+					me._info_cb2.style.height='40px';
+					me._info_cb2.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb2.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb2);
 				}
-				else if (me._info_cb4.ggCurrentLogicStateSize == 1) {
-					me._info_cb4.style.width='30px';
-					me._info_cb4.style.height='30px';
-					me._info_cb4.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb4.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb4);
+				else if (me._info_cb2.ggCurrentLogicStateSize == 1) {
+					me._info_cb2.style.width='30px';
+					me._info_cb2.style.height='30px';
+					me._info_cb2.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb2.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb2);
 				}
 				else {
-					me._info_cb4.style.width='40px';
-					me._info_cb4.style.height='40px';
-					me._info_cb4.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb4.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb4);
+					me._info_cb2.style.width='40px';
+					me._info_cb2.style.height='40px';
+					me._info_cb2.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb2.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb2);
 				}
 			}
 		}
-		me._info_cb4.logicBlock_size();
-		me._info_cb4.logicBlock_scaling = function() {
+		me._info_cb2.logicBlock_size();
+		me._info_cb2.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['hudson_valleysconce'] == true))
@@ -42245,25 +42019,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb4.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb4.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb4.ggCurrentLogicStateScaling == 0) {
-					me._info_cb4.ggParameter.sx = 1.3;
-					me._info_cb4.ggParameter.sy = 1.3;
-					me._info_cb4.style.transform=parameterToTransform(me._info_cb4.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb4);}, 850);
+			if (me._info_cb2.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb2.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb2.ggCurrentLogicStateScaling == 0) {
+					me._info_cb2.ggParameter.sx = 1.3;
+					me._info_cb2.ggParameter.sy = 1.3;
+					me._info_cb2.style.transform=parameterToTransform(me._info_cb2.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb2);}, 850);
 				}
 				else {
-					me._info_cb4.ggParameter.sx = 1;
-					me._info_cb4.ggParameter.sy = 1;
-					me._info_cb4.style.transform=parameterToTransform(me._info_cb4.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb4);}, 850);
+					me._info_cb2.ggParameter.sx = 1;
+					me._info_cb2.ggParameter.sy = 1;
+					me._info_cb2.style.transform=parameterToTransform(me._info_cb2.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb2);}, 850);
 				}
 			}
 		}
-		me._info_cb4.logicBlock_scaling();
-		me._info_cb4.logicBlock_visible = function() {
+		me._info_cb2.logicBlock_scaling();
+		me._info_cb2.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("4")))
@@ -42280,39 +42054,39 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb4.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb4.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb4.ggCurrentLogicStateVisible == 0) {
-					me._info_cb4.style.visibility=(Number(me._info_cb4.style.opacity)>0||!me._info_cb4.style.opacity)?'inherit':'hidden';
-					me._info_cb4.ggVisible=true;
+			if (me._info_cb2.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb2.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb2.ggCurrentLogicStateVisible == 0) {
+					me._info_cb2.style.visibility=(Number(me._info_cb2.style.opacity)>0||!me._info_cb2.style.opacity)?'inherit':'hidden';
+					me._info_cb2.ggVisible=true;
 				}
-				else if (me._info_cb4.ggCurrentLogicStateVisible == 1) {
-					me._info_cb4.style.visibility="hidden";
-					me._info_cb4.ggVisible=false;
+				else if (me._info_cb2.ggCurrentLogicStateVisible == 1) {
+					me._info_cb2.style.visibility="hidden";
+					me._info_cb2.ggVisible=false;
 				}
 				else {
-					me._info_cb4.style.visibility="hidden";
-					me._info_cb4.ggVisible=false;
+					me._info_cb2.style.visibility="hidden";
+					me._info_cb2.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb4.logicBlock_visible();
-		me._info_cb4.onclick=function (e) {
+		me._info_cb2.logicBlock_visible();
+		me._info_cb2.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb4.style.transition='none';
-			me._info_cb4.style.visibility='hidden';
-			me._info_cb4.ggVisible=false;
-			me._info_ob4.style.transition='none';
-			me._info_ob4.style.visibility=(Number(me._info_ob4.style.opacity)>0||!me._info_ob4.style.opacity)?'inherit':'hidden';
-			me._info_ob4.ggVisible=true;
+			me._info_cb2.style.transition='none';
+			me._info_cb2.style.visibility='hidden';
+			me._info_cb2.ggVisible=false;
+			me._info_ob2.style.transition='none';
+			me._info_ob2.style.visibility=(Number(me._info_ob2.style.opacity)>0||!me._info_ob2.style.opacity)?'inherit':'hidden';
+			me._info_ob2.ggVisible=true;
 		}
-		me._info_cb4.ggUpdatePosition=function (useTransition) {
+		me._info_cb2.ggUpdatePosition=function (useTransition) {
 		}
-		me._hudson_valleysconce.appendChild(me._info_cb4);
-		el=me._info_ob4=document.createElement('div');
-		els=me._info_ob4__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob4';
+		me._hudson_valleysconce.appendChild(me._info_cb2);
+		el=me._info_ob2=document.createElement('div');
+		els=me._info_ob2__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob2';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -42354,7 +42128,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob4.ggIsActive=function() {
+		me._info_ob2.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -42366,7 +42140,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob4.logicBlock_size = function() {
+		me._info_ob2.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -42384,34 +42158,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob4.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob4.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob4.ggCurrentLogicStateSize == 0) {
-					me._info_ob4.style.width='40px';
-					me._info_ob4.style.height='40px';
-					me._info_ob4.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob4.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob4);
+			if (me._info_ob2.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob2.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob2.ggCurrentLogicStateSize == 0) {
+					me._info_ob2.style.width='40px';
+					me._info_ob2.style.height='40px';
+					me._info_ob2.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob2.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob2);
 				}
-				else if (me._info_ob4.ggCurrentLogicStateSize == 1) {
-					me._info_ob4.style.width='30px';
-					me._info_ob4.style.height='30px';
-					me._info_ob4.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob4.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob4);
+				else if (me._info_ob2.ggCurrentLogicStateSize == 1) {
+					me._info_ob2.style.width='30px';
+					me._info_ob2.style.height='30px';
+					me._info_ob2.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob2.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob2);
 				}
 				else {
-					me._info_ob4.style.width='40px';
-					me._info_ob4.style.height='40px';
-					me._info_ob4.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob4.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob4);
+					me._info_ob2.style.width='40px';
+					me._info_ob2.style.height='40px';
+					me._info_ob2.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob2.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob2);
 				}
 			}
 		}
-		me._info_ob4.logicBlock_size();
-		me._info_ob4.logicBlock_scaling = function() {
+		me._info_ob2.logicBlock_size();
+		me._info_ob2.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['hudson_valleysconce'] == true))
@@ -42422,25 +42196,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob4.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob4.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob4.ggCurrentLogicStateScaling == 0) {
-					me._info_ob4.ggParameter.sx = 1.3;
-					me._info_ob4.ggParameter.sy = 1.3;
-					me._info_ob4.style.transform=parameterToTransform(me._info_ob4.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob4);}, 850);
+			if (me._info_ob2.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob2.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob2.ggCurrentLogicStateScaling == 0) {
+					me._info_ob2.ggParameter.sx = 1.3;
+					me._info_ob2.ggParameter.sy = 1.3;
+					me._info_ob2.style.transform=parameterToTransform(me._info_ob2.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob2);}, 850);
 				}
 				else {
-					me._info_ob4.ggParameter.sx = 1;
-					me._info_ob4.ggParameter.sy = 1;
-					me._info_ob4.style.transform=parameterToTransform(me._info_ob4.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob4);}, 850);
+					me._info_ob2.ggParameter.sx = 1;
+					me._info_ob2.ggParameter.sy = 1;
+					me._info_ob2.style.transform=parameterToTransform(me._info_ob2.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob2);}, 850);
 				}
 			}
 		}
-		me._info_ob4.logicBlock_scaling();
-		me._info_ob4.logicBlock_visible = function() {
+		me._info_ob2.logicBlock_scaling();
+		me._info_ob2.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("4")))
@@ -42457,25 +42231,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob4.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob4.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob4.ggCurrentLogicStateVisible == 0) {
-					me._info_ob4.style.visibility=(Number(me._info_ob4.style.opacity)>0||!me._info_ob4.style.opacity)?'inherit':'hidden';
-					me._info_ob4.ggVisible=true;
+			if (me._info_ob2.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob2.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob2.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob2.ggCurrentLogicStateVisible == 0) {
+					me._info_ob2.style.visibility=(Number(me._info_ob2.style.opacity)>0||!me._info_ob2.style.opacity)?'inherit':'hidden';
+					me._info_ob2.ggVisible=true;
 				}
-				else if (me._info_ob4.ggCurrentLogicStateVisible == 1) {
-					me._info_ob4.style.visibility="hidden";
-					me._info_ob4.ggVisible=false;
+				else if (me._info_ob2.ggCurrentLogicStateVisible == 1) {
+					me._info_ob2.style.visibility="hidden";
+					me._info_ob2.ggVisible=false;
 				}
 				else {
-					me._info_ob4.style.visibility=(Number(me._info_ob4.style.opacity)>0||!me._info_ob4.style.opacity)?'inherit':'hidden';
-					me._info_ob4.ggVisible=true;
+					me._info_ob2.style.visibility=(Number(me._info_ob2.style.opacity)>0||!me._info_ob2.style.opacity)?'inherit':'hidden';
+					me._info_ob2.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob4.logicBlock_visible();
-		me._info_ob4.onclick=function (e) {
+		me._info_ob2.logicBlock_visible();
+		me._info_ob2.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_4.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -42563,73 +42337,78 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("4.00"));
-			me._info_ob4.style.transition='none';
-			me._info_ob4.style.visibility='hidden';
-			me._info_ob4.ggVisible=false;
-			me._info_cb4.style.transition='none';
-			me._info_cb4.style.visibility=(Number(me._info_cb4.style.opacity)>0||!me._info_cb4.style.opacity)?'inherit':'hidden';
-			me._info_cb4.ggVisible=true;
+			me._info_ob2.style.transition='none';
+			me._info_ob2.style.visibility='hidden';
+			me._info_ob2.ggVisible=false;
+			me._info_cb2.style.transition='none';
+			me._info_cb2.style.visibility=(Number(me._info_cb2.style.opacity)>0||!me._info_cb2.style.opacity)?'inherit':'hidden';
+			me._info_cb2.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob4.ggUpdatePosition=function (useTransition) {
+		me._info_ob2.ggUpdatePosition=function (useTransition) {
 		}
-		me._hudson_valleysconce.appendChild(me._info_ob4);
+		me._hudson_valleysconce.appendChild(me._info_ob2);
 		me._hudson_valleysconce.logicBlock_visible();
 		me.elementMouseOver['hudson_valleysconce']=false;
 		me._background_4.logicBlock_size();
 		me._background_4.logicBlock_alpha();
-		me._close_info4.logicBlock_visible();
-		me._product_image4.logicBlock_size();
-		me._info_cb4.logicBlock_size();
-		me._info_cb4.logicBlock_scaling();
-		me._info_cb4.logicBlock_visible();
-		me._info_ob4.logicBlock_size();
-		me._info_ob4.logicBlock_scaling();
-		me._info_ob4.logicBlock_visible();
+		me._close_info2.logicBlock_visible();
+		me._product_image2.logicBlock_size();
+		me._info_cb2.logicBlock_size();
+		me._info_cb2.logicBlock_scaling();
+		me._info_cb2.logicBlock_visible();
+		me._info_ob2.logicBlock_size();
+		me._info_ob2.logicBlock_scaling();
+		me._info_ob2.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._hudson_valleysconce.logicBlock_visible();
 				me._background_4.logicBlock_size();
 				me._background_4.logicBlock_alpha();
-				me._close_info4.logicBlock_visible();
-				me._product_image4.logicBlock_size();
-				me._info_cb4.logicBlock_size();
-				me._info_cb4.logicBlock_visible();
-				me._info_ob4.logicBlock_size();
-				me._info_ob4.logicBlock_visible();
+				me._close_info2.logicBlock_visible();
+				me._product_image2.logicBlock_size();
+				me._info_cb2.logicBlock_size();
+				me._info_cb2.logicBlock_visible();
+				me._info_ob2.logicBlock_size();
+				me._info_ob2.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._hudson_valleysconce.logicBlock_visible();
 				me._background_4.logicBlock_size();
 				me._background_4.logicBlock_alpha();
-				me._close_info4.logicBlock_visible();
-				me._product_image4.logicBlock_size();
-				me._info_cb4.logicBlock_size();
-				me._info_cb4.logicBlock_visible();
-				me._info_ob4.logicBlock_size();
-				me._info_ob4.logicBlock_visible();
+				me._close_info2.logicBlock_visible();
+				me._product_image2.logicBlock_size();
+				me._info_cb2.logicBlock_size();
+				me._info_cb2.logicBlock_visible();
+				me._info_ob2.logicBlock_size();
+				me._info_ob2.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_4.logicBlock_size();
-				me._close_info4.logicBlock_visible();
-				me._product_image4.logicBlock_size();
-				me._info_cb4.logicBlock_size();
-				me._info_ob4.logicBlock_size();
+				me._close_info2.logicBlock_visible();
+				me._product_image2.logicBlock_size();
+				me._info_cb2.logicBlock_size();
+				me._info_ob2.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_4.logicBlock_alpha();
-				me._info_cb4.logicBlock_visible();
-				me._info_ob4.logicBlock_visible();
+				me._info_cb2.logicBlock_visible();
+				me._info_ob2.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info4.logicBlock_visible();
+				me._close_info2.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._hudson_valleysconce.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_4.logicBlock_size();
-				me._product_image4.logicBlock_size();
-				me._info_cb4.logicBlock_size();
-				me._info_ob4.logicBlock_size();
+				me._product_image2.logicBlock_size();
+				me._info_cb2.logicBlock_size();
+				me._info_ob2.logicBlock_size();
 			};
 			me.__div = me._hudson_valleysconce;
 	};
@@ -42723,15 +42502,15 @@ me._map_pin_active.style.transform=hs; });
 		me._hudson_valleyhanging_light.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['hudson_valleyhanging_light']=true;
-			me._info_cb5.logicBlock_scaling();
-			me._info_ob5.logicBlock_scaling();
+			me._info_cb3.logicBlock_scaling();
+			me._info_ob3.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._hudson_valleyhanging_light.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['hudson_valleyhanging_light']=false;
-			me._info_cb5.logicBlock_scaling();
-			me._info_ob5.logicBlock_scaling();
+			me._info_cb3.logicBlock_scaling();
+			me._info_ob3.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._hudson_valleyhanging_light.ggUpdatePosition=function (useTransition) {
@@ -42848,8 +42627,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_5.logicBlock_alpha();
 		me._background_5.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info5=document.createElement('div');
-		els=me._close_info5__text=document.createElement('div');
+		el=me._close_info3=document.createElement('div');
+		els=me._close_info3__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -42882,7 +42661,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info5.ggUpdateText=function() {
+		me._close_info3.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -42891,9 +42670,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info5.ggUpdateText();
+		me._close_info3.ggUpdateText();
 		el.appendChild(els);
-		me._close_info5.ggIsActive=function() {
+		me._close_info3.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -42905,7 +42684,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info5.logicBlock_visible = function() {
+		me._close_info3.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -42928,33 +42707,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info5.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info5.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info5.style.transition='';
-				if (me._close_info5.ggCurrentLogicStateVisible == 0) {
-					me._close_info5.style.visibility="hidden";
-					me._close_info5.ggVisible=false;
+			if (me._close_info3.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info3.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info3.style.transition='';
+				if (me._close_info3.ggCurrentLogicStateVisible == 0) {
+					me._close_info3.style.visibility="hidden";
+					me._close_info3.ggVisible=false;
 				}
-				else if (me._close_info5.ggCurrentLogicStateVisible == 1) {
-					me._close_info5.style.visibility=(Number(me._close_info5.style.opacity)>0||!me._close_info5.style.opacity)?'inherit':'hidden';
-					me._close_info5.ggVisible=true;
+				else if (me._close_info3.ggCurrentLogicStateVisible == 1) {
+					me._close_info3.style.visibility=(Number(me._close_info3.style.opacity)>0||!me._close_info3.style.opacity)?'inherit':'hidden';
+					me._close_info3.ggVisible=true;
 				}
-				else if (me._close_info5.ggCurrentLogicStateVisible == 2) {
-					me._close_info5.style.visibility="hidden";
-					me._close_info5.ggVisible=false;
+				else if (me._close_info3.ggCurrentLogicStateVisible == 2) {
+					me._close_info3.style.visibility="hidden";
+					me._close_info3.ggVisible=false;
 				}
 				else {
-					me._close_info5.style.visibility=(Number(me._close_info5.style.opacity)>0||!me._close_info5.style.opacity)?'inherit':'hidden';
-					me._close_info5.ggVisible=true;
+					me._close_info3.style.visibility=(Number(me._close_info3.style.opacity)>0||!me._close_info3.style.opacity)?'inherit':'hidden';
+					me._close_info3.ggVisible=true;
 				}
 			}
 		}
-		me._close_info5.logicBlock_visible();
-		me._close_info5.ggUpdatePosition=function (useTransition) {
+		me._close_info3.logicBlock_visible();
+		me._close_info3.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_5.appendChild(me._close_info5);
-		el=me._product_name5=document.createElement('div');
-		els=me._product_name5__text=document.createElement('div');
+		me._background_5.appendChild(me._close_info3);
+		el=me._product_name3=document.createElement('div');
+		els=me._product_name3__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -42967,10 +42746,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -42984,21 +42763,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name5.ggUpdateText=function() {
+		me._product_name3.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Hudson Valley\nHanging light", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>HUDSON VALLEY<\/strong><br \/>\nHanging light<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name5.ggUpdateText();
+		me._product_name3.ggUpdateText();
 		el.appendChild(els);
-		me._product_name5.ggIsActive=function() {
+		me._product_name3.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -43010,13 +42789,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name5.ggUpdatePosition=function (useTransition) {
+		me._product_name3.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_5.appendChild(me._product_name5);
-		el=me._product_image5=document.createElement('div');
-		els=me._product_image5__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image5';
-		hs=basePath + 'images/product_image5.png';
+		me._background_5.appendChild(me._product_name3);
+		el=me._product_image3=document.createElement('div');
+		els=me._product_image3__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image3';
+		hs=basePath + 'images/product_image3.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -43044,7 +42823,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image5.ggIsActive=function() {
+		me._product_image3.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -43056,7 +42835,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image5.logicBlock_size = function() {
+		me._product_image3.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -43074,40 +42853,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image5.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image5.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image5.style.transition='width 0s, height 0s';
-				if (me._product_image5.ggCurrentLogicStateSize == 0) {
-					me._product_image5.style.width='350px';
-					me._product_image5.style.height='350px';
-					me._product_image5.style.left = 'calc(50% - (350px / 2))';
-					me._product_image5.style.top = 'calc(50% - (350px / 2))';
-					skin.updateSize(me._product_image5);
+			if (me._product_image3.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image3.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image3.style.transition='width 0s, height 0s';
+				if (me._product_image3.ggCurrentLogicStateSize == 0) {
+					me._product_image3.style.width='350px';
+					me._product_image3.style.height='350px';
+					me._product_image3.style.left = 'calc(50% - (350px / 2))';
+					me._product_image3.style.top = 'calc(50% - (350px / 2))';
+					skin.updateSize(me._product_image3);
 				}
-				else if (me._product_image5.ggCurrentLogicStateSize == 1) {
-					me._product_image5.style.width='200px';
-					me._product_image5.style.height='200px';
-					me._product_image5.style.left = 'calc(50% - (200px / 2))';
-					me._product_image5.style.top = 'calc(50% - (200px / 2))';
-					skin.updateSize(me._product_image5);
+				else if (me._product_image3.ggCurrentLogicStateSize == 1) {
+					me._product_image3.style.width='200px';
+					me._product_image3.style.height='200px';
+					me._product_image3.style.left = 'calc(50% - (200px / 2))';
+					me._product_image3.style.top = 'calc(50% - (200px / 2))';
+					skin.updateSize(me._product_image3);
 				}
 				else {
-					me._product_image5.style.width='350px';
-					me._product_image5.style.height='350px';
-					me._product_image5.style.left = 'calc(50% - (350px / 2))';
-					me._product_image5.style.top = 'calc(50% - (350px / 2))';
-					skin.updateSize(me._product_image5);
+					me._product_image3.style.width='350px';
+					me._product_image3.style.height='350px';
+					me._product_image3.style.left = 'calc(50% - (350px / 2))';
+					me._product_image3.style.top = 'calc(50% - (350px / 2))';
+					skin.updateSize(me._product_image3);
 				}
 			}
 		}
-		me._product_image5.logicBlock_size();
-		me._product_image5.ggUpdatePosition=function (useTransition) {
+		me._product_image3.logicBlock_size();
+		me._product_image3.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_5.appendChild(me._product_image5);
+		me._background_5.appendChild(me._product_image3);
 		me._hudson_valleyhanging_light.appendChild(me._background_5);
-		el=me._info_cb5=document.createElement('div');
-		els=me._info_cb5__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb5';
+		el=me._info_cb3=document.createElement('div');
+		els=me._info_cb3__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb3';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -43150,7 +42929,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb5.ggIsActive=function() {
+		me._info_cb3.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -43162,7 +42941,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb5.logicBlock_size = function() {
+		me._info_cb3.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -43180,34 +42959,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb5.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb5.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb5.ggCurrentLogicStateSize == 0) {
-					me._info_cb5.style.width='40px';
-					me._info_cb5.style.height='40px';
-					me._info_cb5.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb5.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb5);
+			if (me._info_cb3.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb3.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb3.ggCurrentLogicStateSize == 0) {
+					me._info_cb3.style.width='40px';
+					me._info_cb3.style.height='40px';
+					me._info_cb3.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb3.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb3);
 				}
-				else if (me._info_cb5.ggCurrentLogicStateSize == 1) {
-					me._info_cb5.style.width='30px';
-					me._info_cb5.style.height='30px';
-					me._info_cb5.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb5.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb5);
+				else if (me._info_cb3.ggCurrentLogicStateSize == 1) {
+					me._info_cb3.style.width='30px';
+					me._info_cb3.style.height='30px';
+					me._info_cb3.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb3.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb3);
 				}
 				else {
-					me._info_cb5.style.width='40px';
-					me._info_cb5.style.height='40px';
-					me._info_cb5.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb5.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb5);
+					me._info_cb3.style.width='40px';
+					me._info_cb3.style.height='40px';
+					me._info_cb3.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb3.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb3);
 				}
 			}
 		}
-		me._info_cb5.logicBlock_size();
-		me._info_cb5.logicBlock_scaling = function() {
+		me._info_cb3.logicBlock_size();
+		me._info_cb3.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['hudson_valleyhanging_light'] == true))
@@ -43218,25 +42997,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb5.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb5.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb5.ggCurrentLogicStateScaling == 0) {
-					me._info_cb5.ggParameter.sx = 1.3;
-					me._info_cb5.ggParameter.sy = 1.3;
-					me._info_cb5.style.transform=parameterToTransform(me._info_cb5.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb5);}, 850);
+			if (me._info_cb3.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb3.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb3.ggCurrentLogicStateScaling == 0) {
+					me._info_cb3.ggParameter.sx = 1.3;
+					me._info_cb3.ggParameter.sy = 1.3;
+					me._info_cb3.style.transform=parameterToTransform(me._info_cb3.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb3);}, 850);
 				}
 				else {
-					me._info_cb5.ggParameter.sx = 1;
-					me._info_cb5.ggParameter.sy = 1;
-					me._info_cb5.style.transform=parameterToTransform(me._info_cb5.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb5);}, 850);
+					me._info_cb3.ggParameter.sx = 1;
+					me._info_cb3.ggParameter.sy = 1;
+					me._info_cb3.style.transform=parameterToTransform(me._info_cb3.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb3);}, 850);
 				}
 			}
 		}
-		me._info_cb5.logicBlock_scaling();
-		me._info_cb5.logicBlock_visible = function() {
+		me._info_cb3.logicBlock_scaling();
+		me._info_cb3.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("5")))
@@ -43253,39 +43032,39 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb5.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb5.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb5.ggCurrentLogicStateVisible == 0) {
-					me._info_cb5.style.visibility=(Number(me._info_cb5.style.opacity)>0||!me._info_cb5.style.opacity)?'inherit':'hidden';
-					me._info_cb5.ggVisible=true;
+			if (me._info_cb3.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb3.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb3.ggCurrentLogicStateVisible == 0) {
+					me._info_cb3.style.visibility=(Number(me._info_cb3.style.opacity)>0||!me._info_cb3.style.opacity)?'inherit':'hidden';
+					me._info_cb3.ggVisible=true;
 				}
-				else if (me._info_cb5.ggCurrentLogicStateVisible == 1) {
-					me._info_cb5.style.visibility="hidden";
-					me._info_cb5.ggVisible=false;
+				else if (me._info_cb3.ggCurrentLogicStateVisible == 1) {
+					me._info_cb3.style.visibility="hidden";
+					me._info_cb3.ggVisible=false;
 				}
 				else {
-					me._info_cb5.style.visibility="hidden";
-					me._info_cb5.ggVisible=false;
+					me._info_cb3.style.visibility="hidden";
+					me._info_cb3.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb5.logicBlock_visible();
-		me._info_cb5.onclick=function (e) {
+		me._info_cb3.logicBlock_visible();
+		me._info_cb3.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb5.style.transition='none';
-			me._info_cb5.style.visibility='hidden';
-			me._info_cb5.ggVisible=false;
-			me._info_ob5.style.transition='none';
-			me._info_ob5.style.visibility=(Number(me._info_ob5.style.opacity)>0||!me._info_ob5.style.opacity)?'inherit':'hidden';
-			me._info_ob5.ggVisible=true;
+			me._info_cb3.style.transition='none';
+			me._info_cb3.style.visibility='hidden';
+			me._info_cb3.ggVisible=false;
+			me._info_ob3.style.transition='none';
+			me._info_ob3.style.visibility=(Number(me._info_ob3.style.opacity)>0||!me._info_ob3.style.opacity)?'inherit':'hidden';
+			me._info_ob3.ggVisible=true;
 		}
-		me._info_cb5.ggUpdatePosition=function (useTransition) {
+		me._info_cb3.ggUpdatePosition=function (useTransition) {
 		}
-		me._hudson_valleyhanging_light.appendChild(me._info_cb5);
-		el=me._info_ob5=document.createElement('div');
-		els=me._info_ob5__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob5';
+		me._hudson_valleyhanging_light.appendChild(me._info_cb3);
+		el=me._info_ob3=document.createElement('div');
+		els=me._info_ob3__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob3';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -43327,7 +43106,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob5.ggIsActive=function() {
+		me._info_ob3.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -43339,7 +43118,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob5.logicBlock_size = function() {
+		me._info_ob3.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -43357,34 +43136,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob5.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob5.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob5.ggCurrentLogicStateSize == 0) {
-					me._info_ob5.style.width='40px';
-					me._info_ob5.style.height='40px';
-					me._info_ob5.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob5.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob5);
+			if (me._info_ob3.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob3.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob3.ggCurrentLogicStateSize == 0) {
+					me._info_ob3.style.width='40px';
+					me._info_ob3.style.height='40px';
+					me._info_ob3.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob3.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob3);
 				}
-				else if (me._info_ob5.ggCurrentLogicStateSize == 1) {
-					me._info_ob5.style.width='30px';
-					me._info_ob5.style.height='30px';
-					me._info_ob5.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob5.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob5);
+				else if (me._info_ob3.ggCurrentLogicStateSize == 1) {
+					me._info_ob3.style.width='30px';
+					me._info_ob3.style.height='30px';
+					me._info_ob3.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob3.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob3);
 				}
 				else {
-					me._info_ob5.style.width='40px';
-					me._info_ob5.style.height='40px';
-					me._info_ob5.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob5.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob5);
+					me._info_ob3.style.width='40px';
+					me._info_ob3.style.height='40px';
+					me._info_ob3.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob3.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob3);
 				}
 			}
 		}
-		me._info_ob5.logicBlock_size();
-		me._info_ob5.logicBlock_scaling = function() {
+		me._info_ob3.logicBlock_size();
+		me._info_ob3.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['hudson_valleyhanging_light'] == true))
@@ -43395,25 +43174,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob5.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob5.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob5.ggCurrentLogicStateScaling == 0) {
-					me._info_ob5.ggParameter.sx = 1.3;
-					me._info_ob5.ggParameter.sy = 1.3;
-					me._info_ob5.style.transform=parameterToTransform(me._info_ob5.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob5);}, 850);
+			if (me._info_ob3.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob3.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob3.ggCurrentLogicStateScaling == 0) {
+					me._info_ob3.ggParameter.sx = 1.3;
+					me._info_ob3.ggParameter.sy = 1.3;
+					me._info_ob3.style.transform=parameterToTransform(me._info_ob3.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob3);}, 850);
 				}
 				else {
-					me._info_ob5.ggParameter.sx = 1;
-					me._info_ob5.ggParameter.sy = 1;
-					me._info_ob5.style.transform=parameterToTransform(me._info_ob5.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob5);}, 850);
+					me._info_ob3.ggParameter.sx = 1;
+					me._info_ob3.ggParameter.sy = 1;
+					me._info_ob3.style.transform=parameterToTransform(me._info_ob3.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob3);}, 850);
 				}
 			}
 		}
-		me._info_ob5.logicBlock_scaling();
-		me._info_ob5.logicBlock_visible = function() {
+		me._info_ob3.logicBlock_scaling();
+		me._info_ob3.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("5")))
@@ -43430,25 +43209,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob5.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob5.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob5.ggCurrentLogicStateVisible == 0) {
-					me._info_ob5.style.visibility=(Number(me._info_ob5.style.opacity)>0||!me._info_ob5.style.opacity)?'inherit':'hidden';
-					me._info_ob5.ggVisible=true;
+			if (me._info_ob3.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob3.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob3.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob3.ggCurrentLogicStateVisible == 0) {
+					me._info_ob3.style.visibility=(Number(me._info_ob3.style.opacity)>0||!me._info_ob3.style.opacity)?'inherit':'hidden';
+					me._info_ob3.ggVisible=true;
 				}
-				else if (me._info_ob5.ggCurrentLogicStateVisible == 1) {
-					me._info_ob5.style.visibility="hidden";
-					me._info_ob5.ggVisible=false;
+				else if (me._info_ob3.ggCurrentLogicStateVisible == 1) {
+					me._info_ob3.style.visibility="hidden";
+					me._info_ob3.ggVisible=false;
 				}
 				else {
-					me._info_ob5.style.visibility=(Number(me._info_ob5.style.opacity)>0||!me._info_ob5.style.opacity)?'inherit':'hidden';
-					me._info_ob5.ggVisible=true;
+					me._info_ob3.style.visibility=(Number(me._info_ob3.style.opacity)>0||!me._info_ob3.style.opacity)?'inherit':'hidden';
+					me._info_ob3.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob5.logicBlock_visible();
-		me._info_ob5.onclick=function (e) {
+		me._info_ob3.logicBlock_visible();
+		me._info_ob3.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_5.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -43536,73 +43315,78 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("5.00"));
-			me._info_ob5.style.transition='none';
-			me._info_ob5.style.visibility='hidden';
-			me._info_ob5.ggVisible=false;
-			me._info_cb5.style.transition='none';
-			me._info_cb5.style.visibility=(Number(me._info_cb5.style.opacity)>0||!me._info_cb5.style.opacity)?'inherit':'hidden';
-			me._info_cb5.ggVisible=true;
+			me._info_ob3.style.transition='none';
+			me._info_ob3.style.visibility='hidden';
+			me._info_ob3.ggVisible=false;
+			me._info_cb3.style.transition='none';
+			me._info_cb3.style.visibility=(Number(me._info_cb3.style.opacity)>0||!me._info_cb3.style.opacity)?'inherit':'hidden';
+			me._info_cb3.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob5.ggUpdatePosition=function (useTransition) {
+		me._info_ob3.ggUpdatePosition=function (useTransition) {
 		}
-		me._hudson_valleyhanging_light.appendChild(me._info_ob5);
+		me._hudson_valleyhanging_light.appendChild(me._info_ob3);
 		me._hudson_valleyhanging_light.logicBlock_visible();
 		me.elementMouseOver['hudson_valleyhanging_light']=false;
 		me._background_5.logicBlock_size();
 		me._background_5.logicBlock_alpha();
-		me._close_info5.logicBlock_visible();
-		me._product_image5.logicBlock_size();
-		me._info_cb5.logicBlock_size();
-		me._info_cb5.logicBlock_scaling();
-		me._info_cb5.logicBlock_visible();
-		me._info_ob5.logicBlock_size();
-		me._info_ob5.logicBlock_scaling();
-		me._info_ob5.logicBlock_visible();
+		me._close_info3.logicBlock_visible();
+		me._product_image3.logicBlock_size();
+		me._info_cb3.logicBlock_size();
+		me._info_cb3.logicBlock_scaling();
+		me._info_cb3.logicBlock_visible();
+		me._info_ob3.logicBlock_size();
+		me._info_ob3.logicBlock_scaling();
+		me._info_ob3.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._hudson_valleyhanging_light.logicBlock_visible();
 				me._background_5.logicBlock_size();
 				me._background_5.logicBlock_alpha();
-				me._close_info5.logicBlock_visible();
-				me._product_image5.logicBlock_size();
-				me._info_cb5.logicBlock_size();
-				me._info_cb5.logicBlock_visible();
-				me._info_ob5.logicBlock_size();
-				me._info_ob5.logicBlock_visible();
+				me._close_info3.logicBlock_visible();
+				me._product_image3.logicBlock_size();
+				me._info_cb3.logicBlock_size();
+				me._info_cb3.logicBlock_visible();
+				me._info_ob3.logicBlock_size();
+				me._info_ob3.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._hudson_valleyhanging_light.logicBlock_visible();
 				me._background_5.logicBlock_size();
 				me._background_5.logicBlock_alpha();
-				me._close_info5.logicBlock_visible();
-				me._product_image5.logicBlock_size();
-				me._info_cb5.logicBlock_size();
-				me._info_cb5.logicBlock_visible();
-				me._info_ob5.logicBlock_size();
-				me._info_ob5.logicBlock_visible();
+				me._close_info3.logicBlock_visible();
+				me._product_image3.logicBlock_size();
+				me._info_cb3.logicBlock_size();
+				me._info_cb3.logicBlock_visible();
+				me._info_ob3.logicBlock_size();
+				me._info_ob3.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_5.logicBlock_size();
-				me._close_info5.logicBlock_visible();
-				me._product_image5.logicBlock_size();
-				me._info_cb5.logicBlock_size();
-				me._info_ob5.logicBlock_size();
+				me._close_info3.logicBlock_visible();
+				me._product_image3.logicBlock_size();
+				me._info_cb3.logicBlock_size();
+				me._info_ob3.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_5.logicBlock_alpha();
-				me._info_cb5.logicBlock_visible();
-				me._info_ob5.logicBlock_visible();
+				me._info_cb3.logicBlock_visible();
+				me._info_ob3.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info5.logicBlock_visible();
+				me._close_info3.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._hudson_valleyhanging_light.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_5.logicBlock_size();
-				me._product_image5.logicBlock_size();
-				me._info_cb5.logicBlock_size();
-				me._info_ob5.logicBlock_size();
+				me._product_image3.logicBlock_size();
+				me._info_cb3.logicBlock_size();
+				me._info_ob3.logicBlock_size();
 			};
 			me.__div = me._hudson_valleyhanging_light;
 	};
@@ -43696,15 +43480,15 @@ me._map_pin_active.style.transform=hs; });
 		me._visual_comfort_maverick_ceiling_fan.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['visual_comfort_maverick_ceiling_fan']=true;
-			me._info_cb6.logicBlock_scaling();
-			me._info_ob6.logicBlock_scaling();
+			me._info_cb4.logicBlock_scaling();
+			me._info_ob4.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comfort_maverick_ceiling_fan.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['visual_comfort_maverick_ceiling_fan']=false;
-			me._info_cb6.logicBlock_scaling();
-			me._info_ob6.logicBlock_scaling();
+			me._info_cb4.logicBlock_scaling();
+			me._info_ob4.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comfort_maverick_ceiling_fan.ggUpdatePosition=function (useTransition) {
@@ -43821,8 +43605,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_6.logicBlock_alpha();
 		me._background_6.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info6=document.createElement('div');
-		els=me._close_info6__text=document.createElement('div');
+		el=me._close_info4=document.createElement('div');
+		els=me._close_info4__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -43855,7 +43639,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info6.ggUpdateText=function() {
+		me._close_info4.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -43864,9 +43648,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info6.ggUpdateText();
+		me._close_info4.ggUpdateText();
 		el.appendChild(els);
-		me._close_info6.ggIsActive=function() {
+		me._close_info4.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -43878,7 +43662,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info6.logicBlock_visible = function() {
+		me._close_info4.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -43901,33 +43685,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info6.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info6.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info6.style.transition='';
-				if (me._close_info6.ggCurrentLogicStateVisible == 0) {
-					me._close_info6.style.visibility="hidden";
-					me._close_info6.ggVisible=false;
+			if (me._close_info4.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info4.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info4.style.transition='';
+				if (me._close_info4.ggCurrentLogicStateVisible == 0) {
+					me._close_info4.style.visibility="hidden";
+					me._close_info4.ggVisible=false;
 				}
-				else if (me._close_info6.ggCurrentLogicStateVisible == 1) {
-					me._close_info6.style.visibility=(Number(me._close_info6.style.opacity)>0||!me._close_info6.style.opacity)?'inherit':'hidden';
-					me._close_info6.ggVisible=true;
+				else if (me._close_info4.ggCurrentLogicStateVisible == 1) {
+					me._close_info4.style.visibility=(Number(me._close_info4.style.opacity)>0||!me._close_info4.style.opacity)?'inherit':'hidden';
+					me._close_info4.ggVisible=true;
 				}
-				else if (me._close_info6.ggCurrentLogicStateVisible == 2) {
-					me._close_info6.style.visibility="hidden";
-					me._close_info6.ggVisible=false;
+				else if (me._close_info4.ggCurrentLogicStateVisible == 2) {
+					me._close_info4.style.visibility="hidden";
+					me._close_info4.ggVisible=false;
 				}
 				else {
-					me._close_info6.style.visibility=(Number(me._close_info6.style.opacity)>0||!me._close_info6.style.opacity)?'inherit':'hidden';
-					me._close_info6.ggVisible=true;
+					me._close_info4.style.visibility=(Number(me._close_info4.style.opacity)>0||!me._close_info4.style.opacity)?'inherit':'hidden';
+					me._close_info4.ggVisible=true;
 				}
 			}
 		}
-		me._close_info6.logicBlock_visible();
-		me._close_info6.ggUpdatePosition=function (useTransition) {
+		me._close_info4.logicBlock_visible();
+		me._close_info4.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_6.appendChild(me._close_info6);
-		el=me._product_name6=document.createElement('div');
-		els=me._product_name6__text=document.createElement('div');
+		me._background_6.appendChild(me._close_info4);
+		el=me._product_name4=document.createElement('div');
+		els=me._product_name4__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -43940,10 +43724,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -43957,21 +43741,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name6.ggUpdateText=function() {
+		me._product_name4.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Visual comfort \nMaverick ceiling fan", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>VISUAL COMFORT<\/strong><br \/>\nMaverick ceiling fan<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name6.ggUpdateText();
+		me._product_name4.ggUpdateText();
 		el.appendChild(els);
-		me._product_name6.ggIsActive=function() {
+		me._product_name4.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -43983,13 +43767,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name6.ggUpdatePosition=function (useTransition) {
+		me._product_name4.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_6.appendChild(me._product_name6);
-		el=me._product_image6=document.createElement('div');
-		els=me._product_image6__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image6';
-		hs=basePath + 'images/product_image6.png';
+		me._background_6.appendChild(me._product_name4);
+		el=me._product_image4=document.createElement('div');
+		els=me._product_image4__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image4';
+		hs=basePath + 'images/product_image4.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -44017,7 +43801,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image6.ggIsActive=function() {
+		me._product_image4.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -44029,7 +43813,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image6.logicBlock_size = function() {
+		me._product_image4.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -44047,40 +43831,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image6.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image6.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image6.style.transition='width 0s, height 0s';
-				if (me._product_image6.ggCurrentLogicStateSize == 0) {
-					me._product_image6.style.width='360px';
-					me._product_image6.style.height='360px';
-					me._product_image6.style.left = 'calc(50% - (360px / 2))';
-					me._product_image6.style.top = 'calc(50% - (360px / 2))';
-					skin.updateSize(me._product_image6);
+			if (me._product_image4.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image4.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image4.style.transition='width 0s, height 0s';
+				if (me._product_image4.ggCurrentLogicStateSize == 0) {
+					me._product_image4.style.width='360px';
+					me._product_image4.style.height='360px';
+					me._product_image4.style.left = 'calc(50% - (360px / 2))';
+					me._product_image4.style.top = 'calc(50% - (360px / 2))';
+					skin.updateSize(me._product_image4);
 				}
-				else if (me._product_image6.ggCurrentLogicStateSize == 1) {
-					me._product_image6.style.width='220px';
-					me._product_image6.style.height='220px';
-					me._product_image6.style.left = 'calc(50% - (220px / 2))';
-					me._product_image6.style.top = 'calc(50% - (220px / 2))';
-					skin.updateSize(me._product_image6);
+				else if (me._product_image4.ggCurrentLogicStateSize == 1) {
+					me._product_image4.style.width='220px';
+					me._product_image4.style.height='220px';
+					me._product_image4.style.left = 'calc(50% - (220px / 2))';
+					me._product_image4.style.top = 'calc(50% - (220px / 2))';
+					skin.updateSize(me._product_image4);
 				}
 				else {
-					me._product_image6.style.width='220px';
-					me._product_image6.style.height='220px';
-					me._product_image6.style.left = 'calc(50% - (220px / 2))';
-					me._product_image6.style.top = 'calc(50% - (220px / 2))';
-					skin.updateSize(me._product_image6);
+					me._product_image4.style.width='220px';
+					me._product_image4.style.height='220px';
+					me._product_image4.style.left = 'calc(50% - (220px / 2))';
+					me._product_image4.style.top = 'calc(50% - (220px / 2))';
+					skin.updateSize(me._product_image4);
 				}
 			}
 		}
-		me._product_image6.logicBlock_size();
-		me._product_image6.ggUpdatePosition=function (useTransition) {
+		me._product_image4.logicBlock_size();
+		me._product_image4.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_6.appendChild(me._product_image6);
+		me._background_6.appendChild(me._product_image4);
 		me._visual_comfort_maverick_ceiling_fan.appendChild(me._background_6);
-		el=me._info_cb6=document.createElement('div');
-		els=me._info_cb6__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb6';
+		el=me._info_cb4=document.createElement('div');
+		els=me._info_cb4__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb4';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -44123,7 +43907,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb6.ggIsActive=function() {
+		me._info_cb4.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -44135,7 +43919,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb6.logicBlock_size = function() {
+		me._info_cb4.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -44153,34 +43937,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb6.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb6.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb6.ggCurrentLogicStateSize == 0) {
-					me._info_cb6.style.width='40px';
-					me._info_cb6.style.height='40px';
-					me._info_cb6.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb6.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb6);
+			if (me._info_cb4.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb4.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb4.ggCurrentLogicStateSize == 0) {
+					me._info_cb4.style.width='40px';
+					me._info_cb4.style.height='40px';
+					me._info_cb4.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb4.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb4);
 				}
-				else if (me._info_cb6.ggCurrentLogicStateSize == 1) {
-					me._info_cb6.style.width='30px';
-					me._info_cb6.style.height='30px';
-					me._info_cb6.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb6.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb6);
+				else if (me._info_cb4.ggCurrentLogicStateSize == 1) {
+					me._info_cb4.style.width='30px';
+					me._info_cb4.style.height='30px';
+					me._info_cb4.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb4.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb4);
 				}
 				else {
-					me._info_cb6.style.width='40px';
-					me._info_cb6.style.height='40px';
-					me._info_cb6.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb6.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb6);
+					me._info_cb4.style.width='40px';
+					me._info_cb4.style.height='40px';
+					me._info_cb4.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb4.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb4);
 				}
 			}
 		}
-		me._info_cb6.logicBlock_size();
-		me._info_cb6.logicBlock_scaling = function() {
+		me._info_cb4.logicBlock_size();
+		me._info_cb4.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comfort_maverick_ceiling_fan'] == true))
@@ -44191,25 +43975,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb6.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb6.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb6.ggCurrentLogicStateScaling == 0) {
-					me._info_cb6.ggParameter.sx = 1.3;
-					me._info_cb6.ggParameter.sy = 1.3;
-					me._info_cb6.style.transform=parameterToTransform(me._info_cb6.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb6);}, 850);
+			if (me._info_cb4.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb4.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb4.ggCurrentLogicStateScaling == 0) {
+					me._info_cb4.ggParameter.sx = 1.3;
+					me._info_cb4.ggParameter.sy = 1.3;
+					me._info_cb4.style.transform=parameterToTransform(me._info_cb4.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb4);}, 850);
 				}
 				else {
-					me._info_cb6.ggParameter.sx = 1;
-					me._info_cb6.ggParameter.sy = 1;
-					me._info_cb6.style.transform=parameterToTransform(me._info_cb6.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb6);}, 850);
+					me._info_cb4.ggParameter.sx = 1;
+					me._info_cb4.ggParameter.sy = 1;
+					me._info_cb4.style.transform=parameterToTransform(me._info_cb4.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb4);}, 850);
 				}
 			}
 		}
-		me._info_cb6.logicBlock_scaling();
-		me._info_cb6.logicBlock_visible = function() {
+		me._info_cb4.logicBlock_scaling();
+		me._info_cb4.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("6")))
@@ -44226,39 +44010,39 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb6.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb6.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb6.ggCurrentLogicStateVisible == 0) {
-					me._info_cb6.style.visibility=(Number(me._info_cb6.style.opacity)>0||!me._info_cb6.style.opacity)?'inherit':'hidden';
-					me._info_cb6.ggVisible=true;
+			if (me._info_cb4.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb4.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb4.ggCurrentLogicStateVisible == 0) {
+					me._info_cb4.style.visibility=(Number(me._info_cb4.style.opacity)>0||!me._info_cb4.style.opacity)?'inherit':'hidden';
+					me._info_cb4.ggVisible=true;
 				}
-				else if (me._info_cb6.ggCurrentLogicStateVisible == 1) {
-					me._info_cb6.style.visibility="hidden";
-					me._info_cb6.ggVisible=false;
+				else if (me._info_cb4.ggCurrentLogicStateVisible == 1) {
+					me._info_cb4.style.visibility="hidden";
+					me._info_cb4.ggVisible=false;
 				}
 				else {
-					me._info_cb6.style.visibility="hidden";
-					me._info_cb6.ggVisible=false;
+					me._info_cb4.style.visibility="hidden";
+					me._info_cb4.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb6.logicBlock_visible();
-		me._info_cb6.onclick=function (e) {
+		me._info_cb4.logicBlock_visible();
+		me._info_cb4.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb6.style.transition='none';
-			me._info_cb6.style.visibility='hidden';
-			me._info_cb6.ggVisible=false;
-			me._info_ob6.style.transition='none';
-			me._info_ob6.style.visibility=(Number(me._info_ob6.style.opacity)>0||!me._info_ob6.style.opacity)?'inherit':'hidden';
-			me._info_ob6.ggVisible=true;
+			me._info_cb4.style.transition='none';
+			me._info_cb4.style.visibility='hidden';
+			me._info_cb4.ggVisible=false;
+			me._info_ob4.style.transition='none';
+			me._info_ob4.style.visibility=(Number(me._info_ob4.style.opacity)>0||!me._info_ob4.style.opacity)?'inherit':'hidden';
+			me._info_ob4.ggVisible=true;
 		}
-		me._info_cb6.ggUpdatePosition=function (useTransition) {
+		me._info_cb4.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comfort_maverick_ceiling_fan.appendChild(me._info_cb6);
-		el=me._info_ob6=document.createElement('div');
-		els=me._info_ob6__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob6';
+		me._visual_comfort_maverick_ceiling_fan.appendChild(me._info_cb4);
+		el=me._info_ob4=document.createElement('div');
+		els=me._info_ob4__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob4';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -44300,7 +44084,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob6.ggIsActive=function() {
+		me._info_ob4.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -44312,7 +44096,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob6.logicBlock_size = function() {
+		me._info_ob4.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -44330,34 +44114,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob6.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob6.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob6.ggCurrentLogicStateSize == 0) {
-					me._info_ob6.style.width='40px';
-					me._info_ob6.style.height='40px';
-					me._info_ob6.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob6.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob6);
+			if (me._info_ob4.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob4.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob4.ggCurrentLogicStateSize == 0) {
+					me._info_ob4.style.width='40px';
+					me._info_ob4.style.height='40px';
+					me._info_ob4.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob4.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob4);
 				}
-				else if (me._info_ob6.ggCurrentLogicStateSize == 1) {
-					me._info_ob6.style.width='30px';
-					me._info_ob6.style.height='30px';
-					me._info_ob6.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob6.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob6);
+				else if (me._info_ob4.ggCurrentLogicStateSize == 1) {
+					me._info_ob4.style.width='30px';
+					me._info_ob4.style.height='30px';
+					me._info_ob4.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob4.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob4);
 				}
 				else {
-					me._info_ob6.style.width='40px';
-					me._info_ob6.style.height='40px';
-					me._info_ob6.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob6.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob6);
+					me._info_ob4.style.width='40px';
+					me._info_ob4.style.height='40px';
+					me._info_ob4.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob4.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob4);
 				}
 			}
 		}
-		me._info_ob6.logicBlock_size();
-		me._info_ob6.logicBlock_scaling = function() {
+		me._info_ob4.logicBlock_size();
+		me._info_ob4.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comfort_maverick_ceiling_fan'] == true))
@@ -44368,25 +44152,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob6.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob6.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob6.ggCurrentLogicStateScaling == 0) {
-					me._info_ob6.ggParameter.sx = 1.3;
-					me._info_ob6.ggParameter.sy = 1.3;
-					me._info_ob6.style.transform=parameterToTransform(me._info_ob6.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob6);}, 850);
+			if (me._info_ob4.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob4.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob4.ggCurrentLogicStateScaling == 0) {
+					me._info_ob4.ggParameter.sx = 1.3;
+					me._info_ob4.ggParameter.sy = 1.3;
+					me._info_ob4.style.transform=parameterToTransform(me._info_ob4.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob4);}, 850);
 				}
 				else {
-					me._info_ob6.ggParameter.sx = 1;
-					me._info_ob6.ggParameter.sy = 1;
-					me._info_ob6.style.transform=parameterToTransform(me._info_ob6.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob6);}, 850);
+					me._info_ob4.ggParameter.sx = 1;
+					me._info_ob4.ggParameter.sy = 1;
+					me._info_ob4.style.transform=parameterToTransform(me._info_ob4.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob4);}, 850);
 				}
 			}
 		}
-		me._info_ob6.logicBlock_scaling();
-		me._info_ob6.logicBlock_visible = function() {
+		me._info_ob4.logicBlock_scaling();
+		me._info_ob4.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("6")))
@@ -44403,25 +44187,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob6.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob6.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob6.ggCurrentLogicStateVisible == 0) {
-					me._info_ob6.style.visibility=(Number(me._info_ob6.style.opacity)>0||!me._info_ob6.style.opacity)?'inherit':'hidden';
-					me._info_ob6.ggVisible=true;
+			if (me._info_ob4.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob4.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob4.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob4.ggCurrentLogicStateVisible == 0) {
+					me._info_ob4.style.visibility=(Number(me._info_ob4.style.opacity)>0||!me._info_ob4.style.opacity)?'inherit':'hidden';
+					me._info_ob4.ggVisible=true;
 				}
-				else if (me._info_ob6.ggCurrentLogicStateVisible == 1) {
-					me._info_ob6.style.visibility="hidden";
-					me._info_ob6.ggVisible=false;
+				else if (me._info_ob4.ggCurrentLogicStateVisible == 1) {
+					me._info_ob4.style.visibility="hidden";
+					me._info_ob4.ggVisible=false;
 				}
 				else {
-					me._info_ob6.style.visibility=(Number(me._info_ob6.style.opacity)>0||!me._info_ob6.style.opacity)?'inherit':'hidden';
-					me._info_ob6.ggVisible=true;
+					me._info_ob4.style.visibility=(Number(me._info_ob4.style.opacity)>0||!me._info_ob4.style.opacity)?'inherit':'hidden';
+					me._info_ob4.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob6.logicBlock_visible();
-		me._info_ob6.onclick=function (e) {
+		me._info_ob4.logicBlock_visible();
+		me._info_ob4.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_6.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -44509,73 +44293,78 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("6.00"));
-			me._info_ob6.style.transition='none';
-			me._info_ob6.style.visibility='hidden';
-			me._info_ob6.ggVisible=false;
-			me._info_cb6.style.transition='none';
-			me._info_cb6.style.visibility=(Number(me._info_cb6.style.opacity)>0||!me._info_cb6.style.opacity)?'inherit':'hidden';
-			me._info_cb6.ggVisible=true;
+			me._info_ob4.style.transition='none';
+			me._info_ob4.style.visibility='hidden';
+			me._info_ob4.ggVisible=false;
+			me._info_cb4.style.transition='none';
+			me._info_cb4.style.visibility=(Number(me._info_cb4.style.opacity)>0||!me._info_cb4.style.opacity)?'inherit':'hidden';
+			me._info_cb4.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob6.ggUpdatePosition=function (useTransition) {
+		me._info_ob4.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comfort_maverick_ceiling_fan.appendChild(me._info_ob6);
+		me._visual_comfort_maverick_ceiling_fan.appendChild(me._info_ob4);
 		me._visual_comfort_maverick_ceiling_fan.logicBlock_visible();
 		me.elementMouseOver['visual_comfort_maverick_ceiling_fan']=false;
 		me._background_6.logicBlock_size();
 		me._background_6.logicBlock_alpha();
-		me._close_info6.logicBlock_visible();
-		me._product_image6.logicBlock_size();
-		me._info_cb6.logicBlock_size();
-		me._info_cb6.logicBlock_scaling();
-		me._info_cb6.logicBlock_visible();
-		me._info_ob6.logicBlock_size();
-		me._info_ob6.logicBlock_scaling();
-		me._info_ob6.logicBlock_visible();
+		me._close_info4.logicBlock_visible();
+		me._product_image4.logicBlock_size();
+		me._info_cb4.logicBlock_size();
+		me._info_cb4.logicBlock_scaling();
+		me._info_cb4.logicBlock_visible();
+		me._info_ob4.logicBlock_size();
+		me._info_ob4.logicBlock_scaling();
+		me._info_ob4.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._visual_comfort_maverick_ceiling_fan.logicBlock_visible();
 				me._background_6.logicBlock_size();
 				me._background_6.logicBlock_alpha();
-				me._close_info6.logicBlock_visible();
-				me._product_image6.logicBlock_size();
-				me._info_cb6.logicBlock_size();
-				me._info_cb6.logicBlock_visible();
-				me._info_ob6.logicBlock_size();
-				me._info_ob6.logicBlock_visible();
+				me._close_info4.logicBlock_visible();
+				me._product_image4.logicBlock_size();
+				me._info_cb4.logicBlock_size();
+				me._info_cb4.logicBlock_visible();
+				me._info_ob4.logicBlock_size();
+				me._info_ob4.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._visual_comfort_maverick_ceiling_fan.logicBlock_visible();
 				me._background_6.logicBlock_size();
 				me._background_6.logicBlock_alpha();
-				me._close_info6.logicBlock_visible();
-				me._product_image6.logicBlock_size();
-				me._info_cb6.logicBlock_size();
-				me._info_cb6.logicBlock_visible();
-				me._info_ob6.logicBlock_size();
-				me._info_ob6.logicBlock_visible();
+				me._close_info4.logicBlock_visible();
+				me._product_image4.logicBlock_size();
+				me._info_cb4.logicBlock_size();
+				me._info_cb4.logicBlock_visible();
+				me._info_ob4.logicBlock_size();
+				me._info_ob4.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_6.logicBlock_size();
-				me._close_info6.logicBlock_visible();
-				me._product_image6.logicBlock_size();
-				me._info_cb6.logicBlock_size();
-				me._info_ob6.logicBlock_size();
+				me._close_info4.logicBlock_visible();
+				me._product_image4.logicBlock_size();
+				me._info_cb4.logicBlock_size();
+				me._info_ob4.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_6.logicBlock_alpha();
-				me._info_cb6.logicBlock_visible();
-				me._info_ob6.logicBlock_visible();
+				me._info_cb4.logicBlock_visible();
+				me._info_ob4.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info6.logicBlock_visible();
+				me._close_info4.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._visual_comfort_maverick_ceiling_fan.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_6.logicBlock_size();
-				me._product_image6.logicBlock_size();
-				me._info_cb6.logicBlock_size();
-				me._info_ob6.logicBlock_size();
+				me._product_image4.logicBlock_size();
+				me._info_cb4.logicBlock_size();
+				me._info_ob4.logicBlock_size();
 			};
 			me.__div = me._visual_comfort_maverick_ceiling_fan;
 	};
@@ -44669,15 +44458,15 @@ me._map_pin_active.style.transform=hs; });
 		me._captial_lightingtara_wall_sconce.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['captial_lightingtara_wall_sconce']=true;
-			me._info_ob7.logicBlock_scaling();
-			me._info_cb7.logicBlock_scaling();
+			me._info_ob5.logicBlock_scaling();
+			me._info_cb5.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._captial_lightingtara_wall_sconce.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['captial_lightingtara_wall_sconce']=false;
-			me._info_ob7.logicBlock_scaling();
-			me._info_cb7.logicBlock_scaling();
+			me._info_ob5.logicBlock_scaling();
+			me._info_cb5.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._captial_lightingtara_wall_sconce.ggUpdatePosition=function (useTransition) {
@@ -44794,8 +44583,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_7.logicBlock_alpha();
 		me._background_7.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info7=document.createElement('div');
-		els=me._close_info7__text=document.createElement('div');
+		el=me._close_info5=document.createElement('div');
+		els=me._close_info5__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -44828,7 +44617,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info7.ggUpdateText=function() {
+		me._close_info5.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -44837,9 +44626,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info7.ggUpdateText();
+		me._close_info5.ggUpdateText();
 		el.appendChild(els);
-		me._close_info7.ggIsActive=function() {
+		me._close_info5.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -44851,7 +44640,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info7.logicBlock_visible = function() {
+		me._close_info5.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -44874,33 +44663,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info7.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info7.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info7.style.transition='';
-				if (me._close_info7.ggCurrentLogicStateVisible == 0) {
-					me._close_info7.style.visibility="hidden";
-					me._close_info7.ggVisible=false;
+			if (me._close_info5.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info5.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info5.style.transition='';
+				if (me._close_info5.ggCurrentLogicStateVisible == 0) {
+					me._close_info5.style.visibility="hidden";
+					me._close_info5.ggVisible=false;
 				}
-				else if (me._close_info7.ggCurrentLogicStateVisible == 1) {
-					me._close_info7.style.visibility=(Number(me._close_info7.style.opacity)>0||!me._close_info7.style.opacity)?'inherit':'hidden';
-					me._close_info7.ggVisible=true;
+				else if (me._close_info5.ggCurrentLogicStateVisible == 1) {
+					me._close_info5.style.visibility=(Number(me._close_info5.style.opacity)>0||!me._close_info5.style.opacity)?'inherit':'hidden';
+					me._close_info5.ggVisible=true;
 				}
-				else if (me._close_info7.ggCurrentLogicStateVisible == 2) {
-					me._close_info7.style.visibility="hidden";
-					me._close_info7.ggVisible=false;
+				else if (me._close_info5.ggCurrentLogicStateVisible == 2) {
+					me._close_info5.style.visibility="hidden";
+					me._close_info5.ggVisible=false;
 				}
 				else {
-					me._close_info7.style.visibility=(Number(me._close_info7.style.opacity)>0||!me._close_info7.style.opacity)?'inherit':'hidden';
-					me._close_info7.ggVisible=true;
+					me._close_info5.style.visibility=(Number(me._close_info5.style.opacity)>0||!me._close_info5.style.opacity)?'inherit':'hidden';
+					me._close_info5.ggVisible=true;
 				}
 			}
 		}
-		me._close_info7.logicBlock_visible();
-		me._close_info7.ggUpdatePosition=function (useTransition) {
+		me._close_info5.logicBlock_visible();
+		me._close_info5.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_7.appendChild(me._close_info7);
-		el=me._product_name7=document.createElement('div');
-		els=me._product_name7__text=document.createElement('div');
+		me._background_7.appendChild(me._close_info5);
+		el=me._product_name5=document.createElement('div');
+		els=me._product_name5__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -44913,10 +44702,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -44930,21 +44719,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name7.ggUpdateText=function() {
+		me._product_name5.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Captial lighting\nTara wall sconce", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>Captial lighting<\/strong><br \/>\nTara wall sconce<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name7.ggUpdateText();
+		me._product_name5.ggUpdateText();
 		el.appendChild(els);
-		me._product_name7.ggIsActive=function() {
+		me._product_name5.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -44956,13 +44745,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name7.ggUpdatePosition=function (useTransition) {
+		me._product_name5.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_7.appendChild(me._product_name7);
-		el=me._product_image7=document.createElement('div');
-		els=me._product_image7__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image7';
-		hs=basePath + 'images/product_image7.png';
+		me._background_7.appendChild(me._product_name5);
+		el=me._product_image5=document.createElement('div');
+		els=me._product_image5__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image5';
+		hs=basePath + 'images/product_image5.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -44990,7 +44779,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image7.ggIsActive=function() {
+		me._product_image5.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -45002,7 +44791,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image7.logicBlock_size = function() {
+		me._product_image5.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -45020,40 +44809,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image7.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image7.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image7.style.transition='width 0s, height 0s';
-				if (me._product_image7.ggCurrentLogicStateSize == 0) {
-					me._product_image7.style.width='350px';
-					me._product_image7.style.height='350px';
-					me._product_image7.style.left = 'calc(50% - (350px / 2))';
-					me._product_image7.style.top = 'calc(50% - (350px / 2))';
-					skin.updateSize(me._product_image7);
+			if (me._product_image5.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image5.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image5.style.transition='width 0s, height 0s';
+				if (me._product_image5.ggCurrentLogicStateSize == 0) {
+					me._product_image5.style.width='350px';
+					me._product_image5.style.height='350px';
+					me._product_image5.style.left = 'calc(50% - (350px / 2))';
+					me._product_image5.style.top = 'calc(50% - (350px / 2))';
+					skin.updateSize(me._product_image5);
 				}
-				else if (me._product_image7.ggCurrentLogicStateSize == 1) {
-					me._product_image7.style.width='200px';
-					me._product_image7.style.height='200px';
-					me._product_image7.style.left = 'calc(50% - (200px / 2))';
-					me._product_image7.style.top = 'calc(50% - (200px / 2))';
-					skin.updateSize(me._product_image7);
+				else if (me._product_image5.ggCurrentLogicStateSize == 1) {
+					me._product_image5.style.width='200px';
+					me._product_image5.style.height='200px';
+					me._product_image5.style.left = 'calc(50% - (200px / 2))';
+					me._product_image5.style.top = 'calc(50% - (200px / 2))';
+					skin.updateSize(me._product_image5);
 				}
 				else {
-					me._product_image7.style.width='350px';
-					me._product_image7.style.height='350px';
-					me._product_image7.style.left = 'calc(50% - (350px / 2))';
-					me._product_image7.style.top = 'calc(50% - (350px / 2))';
-					skin.updateSize(me._product_image7);
+					me._product_image5.style.width='350px';
+					me._product_image5.style.height='350px';
+					me._product_image5.style.left = 'calc(50% - (350px / 2))';
+					me._product_image5.style.top = 'calc(50% - (350px / 2))';
+					skin.updateSize(me._product_image5);
 				}
 			}
 		}
-		me._product_image7.logicBlock_size();
-		me._product_image7.ggUpdatePosition=function (useTransition) {
+		me._product_image5.logicBlock_size();
+		me._product_image5.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_7.appendChild(me._product_image7);
+		me._background_7.appendChild(me._product_image5);
 		me._captial_lightingtara_wall_sconce.appendChild(me._background_7);
-		el=me._info_ob7=document.createElement('div');
-		els=me._info_ob7__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob7';
+		el=me._info_ob5=document.createElement('div');
+		els=me._info_ob5__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob5';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -45095,7 +44884,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob7.ggIsActive=function() {
+		me._info_ob5.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -45107,7 +44896,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob7.logicBlock_size = function() {
+		me._info_ob5.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -45125,34 +44914,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob7.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob7.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob7.ggCurrentLogicStateSize == 0) {
-					me._info_ob7.style.width='40px';
-					me._info_ob7.style.height='40px';
-					me._info_ob7.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob7.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob7);
+			if (me._info_ob5.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob5.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob5.ggCurrentLogicStateSize == 0) {
+					me._info_ob5.style.width='40px';
+					me._info_ob5.style.height='40px';
+					me._info_ob5.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob5.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob5);
 				}
-				else if (me._info_ob7.ggCurrentLogicStateSize == 1) {
-					me._info_ob7.style.width='30px';
-					me._info_ob7.style.height='30px';
-					me._info_ob7.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob7.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob7);
+				else if (me._info_ob5.ggCurrentLogicStateSize == 1) {
+					me._info_ob5.style.width='30px';
+					me._info_ob5.style.height='30px';
+					me._info_ob5.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob5.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob5);
 				}
 				else {
-					me._info_ob7.style.width='40px';
-					me._info_ob7.style.height='40px';
-					me._info_ob7.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob7.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob7);
+					me._info_ob5.style.width='40px';
+					me._info_ob5.style.height='40px';
+					me._info_ob5.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob5.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob5);
 				}
 			}
 		}
-		me._info_ob7.logicBlock_size();
-		me._info_ob7.logicBlock_scaling = function() {
+		me._info_ob5.logicBlock_size();
+		me._info_ob5.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['captial_lightingtara_wall_sconce'] == true))
@@ -45163,25 +44952,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob7.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob7.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob7.ggCurrentLogicStateScaling == 0) {
-					me._info_ob7.ggParameter.sx = 1.3;
-					me._info_ob7.ggParameter.sy = 1.3;
-					me._info_ob7.style.transform=parameterToTransform(me._info_ob7.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob7);}, 850);
+			if (me._info_ob5.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob5.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob5.ggCurrentLogicStateScaling == 0) {
+					me._info_ob5.ggParameter.sx = 1.3;
+					me._info_ob5.ggParameter.sy = 1.3;
+					me._info_ob5.style.transform=parameterToTransform(me._info_ob5.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob5);}, 850);
 				}
 				else {
-					me._info_ob7.ggParameter.sx = 1;
-					me._info_ob7.ggParameter.sy = 1;
-					me._info_ob7.style.transform=parameterToTransform(me._info_ob7.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob7);}, 850);
+					me._info_ob5.ggParameter.sx = 1;
+					me._info_ob5.ggParameter.sy = 1;
+					me._info_ob5.style.transform=parameterToTransform(me._info_ob5.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob5);}, 850);
 				}
 			}
 		}
-		me._info_ob7.logicBlock_scaling();
-		me._info_ob7.logicBlock_visible = function() {
+		me._info_ob5.logicBlock_scaling();
+		me._info_ob5.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("5")))
@@ -45198,25 +44987,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob7.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob7.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob7.ggCurrentLogicStateVisible == 0) {
-					me._info_ob7.style.visibility=(Number(me._info_ob7.style.opacity)>0||!me._info_ob7.style.opacity)?'inherit':'hidden';
-					me._info_ob7.ggVisible=true;
+			if (me._info_ob5.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob5.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob5.ggCurrentLogicStateVisible == 0) {
+					me._info_ob5.style.visibility=(Number(me._info_ob5.style.opacity)>0||!me._info_ob5.style.opacity)?'inherit':'hidden';
+					me._info_ob5.ggVisible=true;
 				}
-				else if (me._info_ob7.ggCurrentLogicStateVisible == 1) {
-					me._info_ob7.style.visibility="hidden";
-					me._info_ob7.ggVisible=false;
+				else if (me._info_ob5.ggCurrentLogicStateVisible == 1) {
+					me._info_ob5.style.visibility="hidden";
+					me._info_ob5.ggVisible=false;
 				}
 				else {
-					me._info_ob7.style.visibility=(Number(me._info_ob7.style.opacity)>0||!me._info_ob7.style.opacity)?'inherit':'hidden';
-					me._info_ob7.ggVisible=true;
+					me._info_ob5.style.visibility=(Number(me._info_ob5.style.opacity)>0||!me._info_ob5.style.opacity)?'inherit':'hidden';
+					me._info_ob5.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob7.logicBlock_visible();
-		me._info_ob7.onclick=function (e) {
+		me._info_ob5.logicBlock_visible();
+		me._info_ob5.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_7.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -45304,19 +45093,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("7.00"));
-			me._info_ob7.style.transition='none';
-			me._info_ob7.style.visibility='hidden';
-			me._info_ob7.ggVisible=false;
-			me._info_cb7.style.transition='none';
-			me._info_cb7.style.visibility=(Number(me._info_cb7.style.opacity)>0||!me._info_cb7.style.opacity)?'inherit':'hidden';
-			me._info_cb7.ggVisible=true;
+			me._info_ob5.style.transition='none';
+			me._info_ob5.style.visibility='hidden';
+			me._info_ob5.ggVisible=false;
+			me._info_cb5.style.transition='none';
+			me._info_cb5.style.visibility=(Number(me._info_cb5.style.opacity)>0||!me._info_cb5.style.opacity)?'inherit':'hidden';
+			me._info_cb5.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob7.ggUpdatePosition=function (useTransition) {
+		me._info_ob5.ggUpdatePosition=function (useTransition) {
 		}
-		me._captial_lightingtara_wall_sconce.appendChild(me._info_ob7);
-		el=me._info_cb7=document.createElement('div');
-		els=me._info_cb7__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb7';
+		me._captial_lightingtara_wall_sconce.appendChild(me._info_ob5);
+		el=me._info_cb5=document.createElement('div');
+		els=me._info_cb5__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb5';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -45359,7 +45153,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb7.ggIsActive=function() {
+		me._info_cb5.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -45371,7 +45165,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb7.logicBlock_size = function() {
+		me._info_cb5.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -45389,34 +45183,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb7.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb7.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb7.ggCurrentLogicStateSize == 0) {
-					me._info_cb7.style.width='40px';
-					me._info_cb7.style.height='40px';
-					me._info_cb7.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb7.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb7);
+			if (me._info_cb5.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb5.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb5.ggCurrentLogicStateSize == 0) {
+					me._info_cb5.style.width='40px';
+					me._info_cb5.style.height='40px';
+					me._info_cb5.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb5.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb5);
 				}
-				else if (me._info_cb7.ggCurrentLogicStateSize == 1) {
-					me._info_cb7.style.width='30px';
-					me._info_cb7.style.height='30px';
-					me._info_cb7.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb7.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb7);
+				else if (me._info_cb5.ggCurrentLogicStateSize == 1) {
+					me._info_cb5.style.width='30px';
+					me._info_cb5.style.height='30px';
+					me._info_cb5.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb5.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb5);
 				}
 				else {
-					me._info_cb7.style.width='40px';
-					me._info_cb7.style.height='40px';
-					me._info_cb7.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb7.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb7);
+					me._info_cb5.style.width='40px';
+					me._info_cb5.style.height='40px';
+					me._info_cb5.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb5.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb5);
 				}
 			}
 		}
-		me._info_cb7.logicBlock_size();
-		me._info_cb7.logicBlock_scaling = function() {
+		me._info_cb5.logicBlock_size();
+		me._info_cb5.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['captial_lightingtara_wall_sconce'] == true))
@@ -45427,25 +45221,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb7.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb7.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb7.ggCurrentLogicStateScaling == 0) {
-					me._info_cb7.ggParameter.sx = 1.3;
-					me._info_cb7.ggParameter.sy = 1.3;
-					me._info_cb7.style.transform=parameterToTransform(me._info_cb7.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb7);}, 850);
+			if (me._info_cb5.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb5.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb5.ggCurrentLogicStateScaling == 0) {
+					me._info_cb5.ggParameter.sx = 1.3;
+					me._info_cb5.ggParameter.sy = 1.3;
+					me._info_cb5.style.transform=parameterToTransform(me._info_cb5.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb5);}, 850);
 				}
 				else {
-					me._info_cb7.ggParameter.sx = 1;
-					me._info_cb7.ggParameter.sy = 1;
-					me._info_cb7.style.transform=parameterToTransform(me._info_cb7.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb7);}, 850);
+					me._info_cb5.ggParameter.sx = 1;
+					me._info_cb5.ggParameter.sy = 1;
+					me._info_cb5.style.transform=parameterToTransform(me._info_cb5.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb5);}, 850);
 				}
 			}
 		}
-		me._info_cb7.logicBlock_scaling();
-		me._info_cb7.logicBlock_visible = function() {
+		me._info_cb5.logicBlock_scaling();
+		me._info_cb5.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("5")))
@@ -45462,93 +45256,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb7.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb7.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb7.ggCurrentLogicStateVisible == 0) {
-					me._info_cb7.style.visibility=(Number(me._info_cb7.style.opacity)>0||!me._info_cb7.style.opacity)?'inherit':'hidden';
-					me._info_cb7.ggVisible=true;
+			if (me._info_cb5.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb5.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb5.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb5.ggCurrentLogicStateVisible == 0) {
+					me._info_cb5.style.visibility=(Number(me._info_cb5.style.opacity)>0||!me._info_cb5.style.opacity)?'inherit':'hidden';
+					me._info_cb5.ggVisible=true;
 				}
-				else if (me._info_cb7.ggCurrentLogicStateVisible == 1) {
-					me._info_cb7.style.visibility="hidden";
-					me._info_cb7.ggVisible=false;
+				else if (me._info_cb5.ggCurrentLogicStateVisible == 1) {
+					me._info_cb5.style.visibility="hidden";
+					me._info_cb5.ggVisible=false;
 				}
 				else {
-					me._info_cb7.style.visibility="hidden";
-					me._info_cb7.ggVisible=false;
+					me._info_cb5.style.visibility="hidden";
+					me._info_cb5.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb7.logicBlock_visible();
-		me._info_cb7.onclick=function (e) {
+		me._info_cb5.logicBlock_visible();
+		me._info_cb5.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb7.style.transition='none';
-			me._info_cb7.style.visibility='hidden';
-			me._info_cb7.ggVisible=false;
-			me._info_ob7.style.transition='none';
-			me._info_ob7.style.visibility=(Number(me._info_ob7.style.opacity)>0||!me._info_ob7.style.opacity)?'inherit':'hidden';
-			me._info_ob7.ggVisible=true;
+			me._info_cb5.style.transition='none';
+			me._info_cb5.style.visibility='hidden';
+			me._info_cb5.ggVisible=false;
+			me._info_ob5.style.transition='none';
+			me._info_ob5.style.visibility=(Number(me._info_ob5.style.opacity)>0||!me._info_ob5.style.opacity)?'inherit':'hidden';
+			me._info_ob5.ggVisible=true;
 		}
-		me._info_cb7.ggUpdatePosition=function (useTransition) {
+		me._info_cb5.ggUpdatePosition=function (useTransition) {
 		}
-		me._captial_lightingtara_wall_sconce.appendChild(me._info_cb7);
+		me._captial_lightingtara_wall_sconce.appendChild(me._info_cb5);
 		me._captial_lightingtara_wall_sconce.logicBlock_visible();
 		me.elementMouseOver['captial_lightingtara_wall_sconce']=false;
 		me._background_7.logicBlock_size();
 		me._background_7.logicBlock_alpha();
-		me._close_info7.logicBlock_visible();
-		me._product_image7.logicBlock_size();
-		me._info_ob7.logicBlock_size();
-		me._info_ob7.logicBlock_scaling();
-		me._info_ob7.logicBlock_visible();
-		me._info_cb7.logicBlock_size();
-		me._info_cb7.logicBlock_scaling();
-		me._info_cb7.logicBlock_visible();
+		me._close_info5.logicBlock_visible();
+		me._product_image5.logicBlock_size();
+		me._info_ob5.logicBlock_size();
+		me._info_ob5.logicBlock_scaling();
+		me._info_ob5.logicBlock_visible();
+		me._info_cb5.logicBlock_size();
+		me._info_cb5.logicBlock_scaling();
+		me._info_cb5.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._captial_lightingtara_wall_sconce.logicBlock_visible();
 				me._background_7.logicBlock_size();
 				me._background_7.logicBlock_alpha();
-				me._close_info7.logicBlock_visible();
-				me._product_image7.logicBlock_size();
-				me._info_ob7.logicBlock_size();
-				me._info_ob7.logicBlock_visible();
-				me._info_cb7.logicBlock_size();
-				me._info_cb7.logicBlock_visible();
+				me._close_info5.logicBlock_visible();
+				me._product_image5.logicBlock_size();
+				me._info_ob5.logicBlock_size();
+				me._info_ob5.logicBlock_visible();
+				me._info_cb5.logicBlock_size();
+				me._info_cb5.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._captial_lightingtara_wall_sconce.logicBlock_visible();
 				me._background_7.logicBlock_size();
 				me._background_7.logicBlock_alpha();
-				me._close_info7.logicBlock_visible();
-				me._product_image7.logicBlock_size();
-				me._info_ob7.logicBlock_size();
-				me._info_ob7.logicBlock_visible();
-				me._info_cb7.logicBlock_size();
-				me._info_cb7.logicBlock_visible();
+				me._close_info5.logicBlock_visible();
+				me._product_image5.logicBlock_size();
+				me._info_ob5.logicBlock_size();
+				me._info_ob5.logicBlock_visible();
+				me._info_cb5.logicBlock_size();
+				me._info_cb5.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_7.logicBlock_size();
-				me._close_info7.logicBlock_visible();
-				me._product_image7.logicBlock_size();
-				me._info_ob7.logicBlock_size();
-				me._info_cb7.logicBlock_size();
+				me._close_info5.logicBlock_visible();
+				me._product_image5.logicBlock_size();
+				me._info_ob5.logicBlock_size();
+				me._info_cb5.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_7.logicBlock_alpha();
-				me._info_ob7.logicBlock_visible();
-				me._info_cb7.logicBlock_visible();
+				me._info_ob5.logicBlock_visible();
+				me._info_cb5.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info7.logicBlock_visible();
+				me._close_info5.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._captial_lightingtara_wall_sconce.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_7.logicBlock_size();
-				me._product_image7.logicBlock_size();
-				me._info_ob7.logicBlock_size();
-				me._info_cb7.logicBlock_size();
+				me._product_image5.logicBlock_size();
+				me._info_ob5.logicBlock_size();
+				me._info_cb5.logicBlock_size();
 			};
 			me.__div = me._captial_lightingtara_wall_sconce;
 	};
@@ -45642,15 +45436,15 @@ me._map_pin_active.style.transform=hs; });
 		me._visual_comfort_vendome_wall_sconce.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['visual_comfort_vendome_wall_sconce']=true;
-			me._info_ob8.logicBlock_scaling();
-			me._info_cb8.logicBlock_scaling();
+			me._info_ob6.logicBlock_scaling();
+			me._info_cb6.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comfort_vendome_wall_sconce.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['visual_comfort_vendome_wall_sconce']=false;
-			me._info_ob8.logicBlock_scaling();
-			me._info_cb8.logicBlock_scaling();
+			me._info_ob6.logicBlock_scaling();
+			me._info_cb6.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comfort_vendome_wall_sconce.ggUpdatePosition=function (useTransition) {
@@ -45767,8 +45561,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_8.logicBlock_alpha();
 		me._background_8.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info8=document.createElement('div');
-		els=me._close_info8__text=document.createElement('div');
+		el=me._close_info6=document.createElement('div');
+		els=me._close_info6__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -45801,7 +45595,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info8.ggUpdateText=function() {
+		me._close_info6.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -45810,9 +45604,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info8.ggUpdateText();
+		me._close_info6.ggUpdateText();
 		el.appendChild(els);
-		me._close_info8.ggIsActive=function() {
+		me._close_info6.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -45824,7 +45618,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info8.logicBlock_visible = function() {
+		me._close_info6.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -45847,33 +45641,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info8.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info8.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info8.style.transition='';
-				if (me._close_info8.ggCurrentLogicStateVisible == 0) {
-					me._close_info8.style.visibility="hidden";
-					me._close_info8.ggVisible=false;
+			if (me._close_info6.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info6.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info6.style.transition='';
+				if (me._close_info6.ggCurrentLogicStateVisible == 0) {
+					me._close_info6.style.visibility="hidden";
+					me._close_info6.ggVisible=false;
 				}
-				else if (me._close_info8.ggCurrentLogicStateVisible == 1) {
-					me._close_info8.style.visibility=(Number(me._close_info8.style.opacity)>0||!me._close_info8.style.opacity)?'inherit':'hidden';
-					me._close_info8.ggVisible=true;
+				else if (me._close_info6.ggCurrentLogicStateVisible == 1) {
+					me._close_info6.style.visibility=(Number(me._close_info6.style.opacity)>0||!me._close_info6.style.opacity)?'inherit':'hidden';
+					me._close_info6.ggVisible=true;
 				}
-				else if (me._close_info8.ggCurrentLogicStateVisible == 2) {
-					me._close_info8.style.visibility="hidden";
-					me._close_info8.ggVisible=false;
+				else if (me._close_info6.ggCurrentLogicStateVisible == 2) {
+					me._close_info6.style.visibility="hidden";
+					me._close_info6.ggVisible=false;
 				}
 				else {
-					me._close_info8.style.visibility=(Number(me._close_info8.style.opacity)>0||!me._close_info8.style.opacity)?'inherit':'hidden';
-					me._close_info8.ggVisible=true;
+					me._close_info6.style.visibility=(Number(me._close_info6.style.opacity)>0||!me._close_info6.style.opacity)?'inherit':'hidden';
+					me._close_info6.ggVisible=true;
 				}
 			}
 		}
-		me._close_info8.logicBlock_visible();
-		me._close_info8.ggUpdatePosition=function (useTransition) {
+		me._close_info6.logicBlock_visible();
+		me._close_info6.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_8.appendChild(me._close_info8);
-		el=me._product_name8=document.createElement('div');
-		els=me._product_name8__text=document.createElement('div');
+		me._background_8.appendChild(me._close_info6);
+		el=me._product_name6=document.createElement('div');
+		els=me._product_name6__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -45886,10 +45680,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -45903,21 +45697,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name8.ggUpdateText=function() {
+		me._product_name6.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Visual comfort \nVendome wall Sconce", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>VISUAL COMFORT<\/strong><br \/>\nVendome wall Sconce<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name8.ggUpdateText();
+		me._product_name6.ggUpdateText();
 		el.appendChild(els);
-		me._product_name8.ggIsActive=function() {
+		me._product_name6.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -45929,13 +45723,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name8.ggUpdatePosition=function (useTransition) {
+		me._product_name6.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_8.appendChild(me._product_name8);
-		el=me._product_image8=document.createElement('div');
-		els=me._product_image8__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image8';
-		hs=basePath + 'images/product_image8.png';
+		me._background_8.appendChild(me._product_name6);
+		el=me._product_image6=document.createElement('div');
+		els=me._product_image6__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image6';
+		hs=basePath + 'images/product_image6.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -45963,7 +45757,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image8.ggIsActive=function() {
+		me._product_image6.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -45975,7 +45769,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image8.logicBlock_size = function() {
+		me._product_image6.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -45993,40 +45787,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image8.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image8.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image8.style.transition='width 0s, height 0s';
-				if (me._product_image8.ggCurrentLogicStateSize == 0) {
-					me._product_image8.style.width='320px';
-					me._product_image8.style.height='320px';
-					me._product_image8.style.left = 'calc(50% - (320px / 2))';
-					me._product_image8.style.top = 'calc(50% - (320px / 2))';
-					skin.updateSize(me._product_image8);
+			if (me._product_image6.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image6.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image6.style.transition='width 0s, height 0s';
+				if (me._product_image6.ggCurrentLogicStateSize == 0) {
+					me._product_image6.style.width='320px';
+					me._product_image6.style.height='320px';
+					me._product_image6.style.left = 'calc(50% - (320px / 2))';
+					me._product_image6.style.top = 'calc(50% - (320px / 2))';
+					skin.updateSize(me._product_image6);
 				}
-				else if (me._product_image8.ggCurrentLogicStateSize == 1) {
-					me._product_image8.style.width='190px';
-					me._product_image8.style.height='190px';
-					me._product_image8.style.left = 'calc(50% - (190px / 2))';
-					me._product_image8.style.top = 'calc(50% - (190px / 2))';
-					skin.updateSize(me._product_image8);
+				else if (me._product_image6.ggCurrentLogicStateSize == 1) {
+					me._product_image6.style.width='190px';
+					me._product_image6.style.height='190px';
+					me._product_image6.style.left = 'calc(50% - (190px / 2))';
+					me._product_image6.style.top = 'calc(50% - (190px / 2))';
+					skin.updateSize(me._product_image6);
 				}
 				else {
-					me._product_image8.style.width='320px';
-					me._product_image8.style.height='320px';
-					me._product_image8.style.left = 'calc(50% - (320px / 2))';
-					me._product_image8.style.top = 'calc(50% - (320px / 2))';
-					skin.updateSize(me._product_image8);
+					me._product_image6.style.width='320px';
+					me._product_image6.style.height='320px';
+					me._product_image6.style.left = 'calc(50% - (320px / 2))';
+					me._product_image6.style.top = 'calc(50% - (320px / 2))';
+					skin.updateSize(me._product_image6);
 				}
 			}
 		}
-		me._product_image8.logicBlock_size();
-		me._product_image8.ggUpdatePosition=function (useTransition) {
+		me._product_image6.logicBlock_size();
+		me._product_image6.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_8.appendChild(me._product_image8);
+		me._background_8.appendChild(me._product_image6);
 		me._visual_comfort_vendome_wall_sconce.appendChild(me._background_8);
-		el=me._info_ob8=document.createElement('div');
-		els=me._info_ob8__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob8';
+		el=me._info_ob6=document.createElement('div');
+		els=me._info_ob6__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob6';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -46068,7 +45862,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob8.ggIsActive=function() {
+		me._info_ob6.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -46080,7 +45874,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob8.logicBlock_size = function() {
+		me._info_ob6.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -46098,34 +45892,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob8.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob8.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob8.ggCurrentLogicStateSize == 0) {
-					me._info_ob8.style.width='40px';
-					me._info_ob8.style.height='40px';
-					me._info_ob8.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob8.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob8);
+			if (me._info_ob6.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob6.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob6.ggCurrentLogicStateSize == 0) {
+					me._info_ob6.style.width='40px';
+					me._info_ob6.style.height='40px';
+					me._info_ob6.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob6.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob6);
 				}
-				else if (me._info_ob8.ggCurrentLogicStateSize == 1) {
-					me._info_ob8.style.width='30px';
-					me._info_ob8.style.height='30px';
-					me._info_ob8.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob8.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob8);
+				else if (me._info_ob6.ggCurrentLogicStateSize == 1) {
+					me._info_ob6.style.width='30px';
+					me._info_ob6.style.height='30px';
+					me._info_ob6.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob6.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob6);
 				}
 				else {
-					me._info_ob8.style.width='40px';
-					me._info_ob8.style.height='40px';
-					me._info_ob8.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob8.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob8);
+					me._info_ob6.style.width='40px';
+					me._info_ob6.style.height='40px';
+					me._info_ob6.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob6.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob6);
 				}
 			}
 		}
-		me._info_ob8.logicBlock_size();
-		me._info_ob8.logicBlock_scaling = function() {
+		me._info_ob6.logicBlock_size();
+		me._info_ob6.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comfort_vendome_wall_sconce'] == true))
@@ -46136,25 +45930,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob8.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob8.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob8.ggCurrentLogicStateScaling == 0) {
-					me._info_ob8.ggParameter.sx = 1.3;
-					me._info_ob8.ggParameter.sy = 1.3;
-					me._info_ob8.style.transform=parameterToTransform(me._info_ob8.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob8);}, 850);
+			if (me._info_ob6.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob6.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob6.ggCurrentLogicStateScaling == 0) {
+					me._info_ob6.ggParameter.sx = 1.3;
+					me._info_ob6.ggParameter.sy = 1.3;
+					me._info_ob6.style.transform=parameterToTransform(me._info_ob6.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob6);}, 850);
 				}
 				else {
-					me._info_ob8.ggParameter.sx = 1;
-					me._info_ob8.ggParameter.sy = 1;
-					me._info_ob8.style.transform=parameterToTransform(me._info_ob8.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob8);}, 850);
+					me._info_ob6.ggParameter.sx = 1;
+					me._info_ob6.ggParameter.sy = 1;
+					me._info_ob6.style.transform=parameterToTransform(me._info_ob6.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob6);}, 850);
 				}
 			}
 		}
-		me._info_ob8.logicBlock_scaling();
-		me._info_ob8.logicBlock_visible = function() {
+		me._info_ob6.logicBlock_scaling();
+		me._info_ob6.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("8")))
@@ -46171,25 +45965,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob8.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob8.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob8.ggCurrentLogicStateVisible == 0) {
-					me._info_ob8.style.visibility=(Number(me._info_ob8.style.opacity)>0||!me._info_ob8.style.opacity)?'inherit':'hidden';
-					me._info_ob8.ggVisible=true;
+			if (me._info_ob6.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob6.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob6.ggCurrentLogicStateVisible == 0) {
+					me._info_ob6.style.visibility=(Number(me._info_ob6.style.opacity)>0||!me._info_ob6.style.opacity)?'inherit':'hidden';
+					me._info_ob6.ggVisible=true;
 				}
-				else if (me._info_ob8.ggCurrentLogicStateVisible == 1) {
-					me._info_ob8.style.visibility="hidden";
-					me._info_ob8.ggVisible=false;
+				else if (me._info_ob6.ggCurrentLogicStateVisible == 1) {
+					me._info_ob6.style.visibility="hidden";
+					me._info_ob6.ggVisible=false;
 				}
 				else {
-					me._info_ob8.style.visibility=(Number(me._info_ob8.style.opacity)>0||!me._info_ob8.style.opacity)?'inherit':'hidden';
-					me._info_ob8.ggVisible=true;
+					me._info_ob6.style.visibility=(Number(me._info_ob6.style.opacity)>0||!me._info_ob6.style.opacity)?'inherit':'hidden';
+					me._info_ob6.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob8.logicBlock_visible();
-		me._info_ob8.onclick=function (e) {
+		me._info_ob6.logicBlock_visible();
+		me._info_ob6.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_8.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -46277,19 +46071,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("8.00"));
-			me._info_ob8.style.transition='none';
-			me._info_ob8.style.visibility='hidden';
-			me._info_ob8.ggVisible=false;
-			me._info_cb8.style.transition='none';
-			me._info_cb8.style.visibility=(Number(me._info_cb8.style.opacity)>0||!me._info_cb8.style.opacity)?'inherit':'hidden';
-			me._info_cb8.ggVisible=true;
+			me._info_ob6.style.transition='none';
+			me._info_ob6.style.visibility='hidden';
+			me._info_ob6.ggVisible=false;
+			me._info_cb6.style.transition='none';
+			me._info_cb6.style.visibility=(Number(me._info_cb6.style.opacity)>0||!me._info_cb6.style.opacity)?'inherit':'hidden';
+			me._info_cb6.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob8.ggUpdatePosition=function (useTransition) {
+		me._info_ob6.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comfort_vendome_wall_sconce.appendChild(me._info_ob8);
-		el=me._info_cb8=document.createElement('div');
-		els=me._info_cb8__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb8';
+		me._visual_comfort_vendome_wall_sconce.appendChild(me._info_ob6);
+		el=me._info_cb6=document.createElement('div');
+		els=me._info_cb6__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb6';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -46332,7 +46131,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb8.ggIsActive=function() {
+		me._info_cb6.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -46344,7 +46143,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb8.logicBlock_size = function() {
+		me._info_cb6.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -46362,34 +46161,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb8.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb8.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb8.ggCurrentLogicStateSize == 0) {
-					me._info_cb8.style.width='40px';
-					me._info_cb8.style.height='40px';
-					me._info_cb8.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb8.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb8);
+			if (me._info_cb6.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb6.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb6.ggCurrentLogicStateSize == 0) {
+					me._info_cb6.style.width='40px';
+					me._info_cb6.style.height='40px';
+					me._info_cb6.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb6.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb6);
 				}
-				else if (me._info_cb8.ggCurrentLogicStateSize == 1) {
-					me._info_cb8.style.width='30px';
-					me._info_cb8.style.height='30px';
-					me._info_cb8.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb8.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb8);
+				else if (me._info_cb6.ggCurrentLogicStateSize == 1) {
+					me._info_cb6.style.width='30px';
+					me._info_cb6.style.height='30px';
+					me._info_cb6.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb6.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb6);
 				}
 				else {
-					me._info_cb8.style.width='40px';
-					me._info_cb8.style.height='40px';
-					me._info_cb8.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb8.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb8);
+					me._info_cb6.style.width='40px';
+					me._info_cb6.style.height='40px';
+					me._info_cb6.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb6.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb6);
 				}
 			}
 		}
-		me._info_cb8.logicBlock_size();
-		me._info_cb8.logicBlock_scaling = function() {
+		me._info_cb6.logicBlock_size();
+		me._info_cb6.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comfort_vendome_wall_sconce'] == true))
@@ -46400,25 +46199,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb8.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb8.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb8.ggCurrentLogicStateScaling == 0) {
-					me._info_cb8.ggParameter.sx = 1.3;
-					me._info_cb8.ggParameter.sy = 1.3;
-					me._info_cb8.style.transform=parameterToTransform(me._info_cb8.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb8);}, 850);
+			if (me._info_cb6.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb6.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb6.ggCurrentLogicStateScaling == 0) {
+					me._info_cb6.ggParameter.sx = 1.3;
+					me._info_cb6.ggParameter.sy = 1.3;
+					me._info_cb6.style.transform=parameterToTransform(me._info_cb6.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb6);}, 850);
 				}
 				else {
-					me._info_cb8.ggParameter.sx = 1;
-					me._info_cb8.ggParameter.sy = 1;
-					me._info_cb8.style.transform=parameterToTransform(me._info_cb8.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb8);}, 850);
+					me._info_cb6.ggParameter.sx = 1;
+					me._info_cb6.ggParameter.sy = 1;
+					me._info_cb6.style.transform=parameterToTransform(me._info_cb6.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb6);}, 850);
 				}
 			}
 		}
-		me._info_cb8.logicBlock_scaling();
-		me._info_cb8.logicBlock_visible = function() {
+		me._info_cb6.logicBlock_scaling();
+		me._info_cb6.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("8")))
@@ -46435,93 +46234,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb8.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb8.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb8.ggCurrentLogicStateVisible == 0) {
-					me._info_cb8.style.visibility=(Number(me._info_cb8.style.opacity)>0||!me._info_cb8.style.opacity)?'inherit':'hidden';
-					me._info_cb8.ggVisible=true;
+			if (me._info_cb6.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb6.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb6.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb6.ggCurrentLogicStateVisible == 0) {
+					me._info_cb6.style.visibility=(Number(me._info_cb6.style.opacity)>0||!me._info_cb6.style.opacity)?'inherit':'hidden';
+					me._info_cb6.ggVisible=true;
 				}
-				else if (me._info_cb8.ggCurrentLogicStateVisible == 1) {
-					me._info_cb8.style.visibility="hidden";
-					me._info_cb8.ggVisible=false;
+				else if (me._info_cb6.ggCurrentLogicStateVisible == 1) {
+					me._info_cb6.style.visibility="hidden";
+					me._info_cb6.ggVisible=false;
 				}
 				else {
-					me._info_cb8.style.visibility="hidden";
-					me._info_cb8.ggVisible=false;
+					me._info_cb6.style.visibility="hidden";
+					me._info_cb6.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb8.logicBlock_visible();
-		me._info_cb8.onclick=function (e) {
+		me._info_cb6.logicBlock_visible();
+		me._info_cb6.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb8.style.transition='none';
-			me._info_cb8.style.visibility='hidden';
-			me._info_cb8.ggVisible=false;
-			me._info_ob8.style.transition='none';
-			me._info_ob8.style.visibility=(Number(me._info_ob8.style.opacity)>0||!me._info_ob8.style.opacity)?'inherit':'hidden';
-			me._info_ob8.ggVisible=true;
+			me._info_cb6.style.transition='none';
+			me._info_cb6.style.visibility='hidden';
+			me._info_cb6.ggVisible=false;
+			me._info_ob6.style.transition='none';
+			me._info_ob6.style.visibility=(Number(me._info_ob6.style.opacity)>0||!me._info_ob6.style.opacity)?'inherit':'hidden';
+			me._info_ob6.ggVisible=true;
 		}
-		me._info_cb8.ggUpdatePosition=function (useTransition) {
+		me._info_cb6.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comfort_vendome_wall_sconce.appendChild(me._info_cb8);
+		me._visual_comfort_vendome_wall_sconce.appendChild(me._info_cb6);
 		me._visual_comfort_vendome_wall_sconce.logicBlock_visible();
 		me.elementMouseOver['visual_comfort_vendome_wall_sconce']=false;
 		me._background_8.logicBlock_size();
 		me._background_8.logicBlock_alpha();
-		me._close_info8.logicBlock_visible();
-		me._product_image8.logicBlock_size();
-		me._info_ob8.logicBlock_size();
-		me._info_ob8.logicBlock_scaling();
-		me._info_ob8.logicBlock_visible();
-		me._info_cb8.logicBlock_size();
-		me._info_cb8.logicBlock_scaling();
-		me._info_cb8.logicBlock_visible();
+		me._close_info6.logicBlock_visible();
+		me._product_image6.logicBlock_size();
+		me._info_ob6.logicBlock_size();
+		me._info_ob6.logicBlock_scaling();
+		me._info_ob6.logicBlock_visible();
+		me._info_cb6.logicBlock_size();
+		me._info_cb6.logicBlock_scaling();
+		me._info_cb6.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._visual_comfort_vendome_wall_sconce.logicBlock_visible();
 				me._background_8.logicBlock_size();
 				me._background_8.logicBlock_alpha();
-				me._close_info8.logicBlock_visible();
-				me._product_image8.logicBlock_size();
-				me._info_ob8.logicBlock_size();
-				me._info_ob8.logicBlock_visible();
-				me._info_cb8.logicBlock_size();
-				me._info_cb8.logicBlock_visible();
+				me._close_info6.logicBlock_visible();
+				me._product_image6.logicBlock_size();
+				me._info_ob6.logicBlock_size();
+				me._info_ob6.logicBlock_visible();
+				me._info_cb6.logicBlock_size();
+				me._info_cb6.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._visual_comfort_vendome_wall_sconce.logicBlock_visible();
 				me._background_8.logicBlock_size();
 				me._background_8.logicBlock_alpha();
-				me._close_info8.logicBlock_visible();
-				me._product_image8.logicBlock_size();
-				me._info_ob8.logicBlock_size();
-				me._info_ob8.logicBlock_visible();
-				me._info_cb8.logicBlock_size();
-				me._info_cb8.logicBlock_visible();
+				me._close_info6.logicBlock_visible();
+				me._product_image6.logicBlock_size();
+				me._info_ob6.logicBlock_size();
+				me._info_ob6.logicBlock_visible();
+				me._info_cb6.logicBlock_size();
+				me._info_cb6.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_8.logicBlock_size();
-				me._close_info8.logicBlock_visible();
-				me._product_image8.logicBlock_size();
-				me._info_ob8.logicBlock_size();
-				me._info_cb8.logicBlock_size();
+				me._close_info6.logicBlock_visible();
+				me._product_image6.logicBlock_size();
+				me._info_ob6.logicBlock_size();
+				me._info_cb6.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_8.logicBlock_alpha();
-				me._info_ob8.logicBlock_visible();
-				me._info_cb8.logicBlock_visible();
+				me._info_ob6.logicBlock_visible();
+				me._info_cb6.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info8.logicBlock_visible();
+				me._close_info6.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._visual_comfort_vendome_wall_sconce.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_8.logicBlock_size();
-				me._product_image8.logicBlock_size();
-				me._info_ob8.logicBlock_size();
-				me._info_cb8.logicBlock_size();
+				me._product_image6.logicBlock_size();
+				me._info_ob6.logicBlock_size();
+				me._info_cb6.logicBlock_size();
 			};
 			me.__div = me._visual_comfort_vendome_wall_sconce;
 	};
@@ -46615,15 +46414,15 @@ me._map_pin_active.style.transform=hs; });
 		me._hudson_valleywall_sconce.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['hudson_valleywall_sconce']=true;
-			me._info_ob9.logicBlock_scaling();
-			me._info_cb9.logicBlock_scaling();
+			me._info_ob7.logicBlock_scaling();
+			me._info_cb7.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._hudson_valleywall_sconce.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['hudson_valleywall_sconce']=false;
-			me._info_ob9.logicBlock_scaling();
-			me._info_cb9.logicBlock_scaling();
+			me._info_ob7.logicBlock_scaling();
+			me._info_cb7.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._hudson_valleywall_sconce.ggUpdatePosition=function (useTransition) {
@@ -46740,8 +46539,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_9.logicBlock_alpha();
 		me._background_9.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info9=document.createElement('div');
-		els=me._close_info9__text=document.createElement('div');
+		el=me._close_info7=document.createElement('div');
+		els=me._close_info7__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -46774,7 +46573,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info9.ggUpdateText=function() {
+		me._close_info7.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -46783,9 +46582,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info9.ggUpdateText();
+		me._close_info7.ggUpdateText();
 		el.appendChild(els);
-		me._close_info9.ggIsActive=function() {
+		me._close_info7.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -46797,7 +46596,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info9.logicBlock_visible = function() {
+		me._close_info7.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -46820,33 +46619,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info9.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info9.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info9.style.transition='';
-				if (me._close_info9.ggCurrentLogicStateVisible == 0) {
-					me._close_info9.style.visibility="hidden";
-					me._close_info9.ggVisible=false;
+			if (me._close_info7.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info7.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info7.style.transition='';
+				if (me._close_info7.ggCurrentLogicStateVisible == 0) {
+					me._close_info7.style.visibility="hidden";
+					me._close_info7.ggVisible=false;
 				}
-				else if (me._close_info9.ggCurrentLogicStateVisible == 1) {
-					me._close_info9.style.visibility=(Number(me._close_info9.style.opacity)>0||!me._close_info9.style.opacity)?'inherit':'hidden';
-					me._close_info9.ggVisible=true;
+				else if (me._close_info7.ggCurrentLogicStateVisible == 1) {
+					me._close_info7.style.visibility=(Number(me._close_info7.style.opacity)>0||!me._close_info7.style.opacity)?'inherit':'hidden';
+					me._close_info7.ggVisible=true;
 				}
-				else if (me._close_info9.ggCurrentLogicStateVisible == 2) {
-					me._close_info9.style.visibility="hidden";
-					me._close_info9.ggVisible=false;
+				else if (me._close_info7.ggCurrentLogicStateVisible == 2) {
+					me._close_info7.style.visibility="hidden";
+					me._close_info7.ggVisible=false;
 				}
 				else {
-					me._close_info9.style.visibility=(Number(me._close_info9.style.opacity)>0||!me._close_info9.style.opacity)?'inherit':'hidden';
-					me._close_info9.ggVisible=true;
+					me._close_info7.style.visibility=(Number(me._close_info7.style.opacity)>0||!me._close_info7.style.opacity)?'inherit':'hidden';
+					me._close_info7.ggVisible=true;
 				}
 			}
 		}
-		me._close_info9.logicBlock_visible();
-		me._close_info9.ggUpdatePosition=function (useTransition) {
+		me._close_info7.logicBlock_visible();
+		me._close_info7.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_9.appendChild(me._close_info9);
-		el=me._product_name9=document.createElement('div');
-		els=me._product_name9__text=document.createElement('div');
+		me._background_9.appendChild(me._close_info7);
+		el=me._product_name7=document.createElement('div');
+		els=me._product_name7__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -46859,10 +46658,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -46876,21 +46675,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name9.ggUpdateText=function() {
+		me._product_name7.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Hudson Valley\nwall sconce", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>HUDSON VALLEY<\/strong><br \/>\nwall sconce<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name9.ggUpdateText();
+		me._product_name7.ggUpdateText();
 		el.appendChild(els);
-		me._product_name9.ggIsActive=function() {
+		me._product_name7.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -46902,13 +46701,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name9.ggUpdatePosition=function (useTransition) {
+		me._product_name7.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_9.appendChild(me._product_name9);
-		el=me._product_image9=document.createElement('div');
-		els=me._product_image9__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image9';
-		hs=basePath + 'images/product_image9.png';
+		me._background_9.appendChild(me._product_name7);
+		el=me._product_image7=document.createElement('div');
+		els=me._product_image7__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image7';
+		hs=basePath + 'images/product_image7.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -46936,7 +46735,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image9.ggIsActive=function() {
+		me._product_image7.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -46948,7 +46747,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image9.logicBlock_size = function() {
+		me._product_image7.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -46966,40 +46765,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image9.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image9.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image9.style.transition='width 0s, height 0s';
-				if (me._product_image9.ggCurrentLogicStateSize == 0) {
-					me._product_image9.style.width='370px';
-					me._product_image9.style.height='370px';
-					me._product_image9.style.left = 'calc(50% - (370px / 2))';
-					me._product_image9.style.top = 'calc(50% - (370px / 2) - (0px / 2) + 2px)';
-					skin.updateSize(me._product_image9);
+			if (me._product_image7.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image7.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image7.style.transition='width 0s, height 0s';
+				if (me._product_image7.ggCurrentLogicStateSize == 0) {
+					me._product_image7.style.width='370px';
+					me._product_image7.style.height='370px';
+					me._product_image7.style.left = 'calc(50% - (370px / 2))';
+					me._product_image7.style.top = 'calc(50% - (370px / 2) - (0px / 2) + 2px)';
+					skin.updateSize(me._product_image7);
 				}
-				else if (me._product_image9.ggCurrentLogicStateSize == 1) {
-					me._product_image9.style.width='210px';
-					me._product_image9.style.height='210px';
-					me._product_image9.style.left = 'calc(50% - (210px / 2))';
-					me._product_image9.style.top = 'calc(50% - (210px / 2) - (0px / 2) + 2px)';
-					skin.updateSize(me._product_image9);
+				else if (me._product_image7.ggCurrentLogicStateSize == 1) {
+					me._product_image7.style.width='210px';
+					me._product_image7.style.height='210px';
+					me._product_image7.style.left = 'calc(50% - (210px / 2))';
+					me._product_image7.style.top = 'calc(50% - (210px / 2) - (0px / 2) + 2px)';
+					skin.updateSize(me._product_image7);
 				}
 				else {
-					me._product_image9.style.width='370px';
-					me._product_image9.style.height='370px';
-					me._product_image9.style.left = 'calc(50% - (370px / 2))';
-					me._product_image9.style.top = 'calc(50% - (370px / 2) - (0px / 2) + 2px)';
-					skin.updateSize(me._product_image9);
+					me._product_image7.style.width='370px';
+					me._product_image7.style.height='370px';
+					me._product_image7.style.left = 'calc(50% - (370px / 2))';
+					me._product_image7.style.top = 'calc(50% - (370px / 2) - (0px / 2) + 2px)';
+					skin.updateSize(me._product_image7);
 				}
 			}
 		}
-		me._product_image9.logicBlock_size();
-		me._product_image9.ggUpdatePosition=function (useTransition) {
+		me._product_image7.logicBlock_size();
+		me._product_image7.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_9.appendChild(me._product_image9);
+		me._background_9.appendChild(me._product_image7);
 		me._hudson_valleywall_sconce.appendChild(me._background_9);
-		el=me._info_ob9=document.createElement('div');
-		els=me._info_ob9__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob9';
+		el=me._info_ob7=document.createElement('div');
+		els=me._info_ob7__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob7';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -47041,7 +46840,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob9.ggIsActive=function() {
+		me._info_ob7.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -47053,7 +46852,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob9.logicBlock_size = function() {
+		me._info_ob7.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -47071,34 +46870,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob9.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob9.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob9.ggCurrentLogicStateSize == 0) {
-					me._info_ob9.style.width='40px';
-					me._info_ob9.style.height='40px';
-					me._info_ob9.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob9.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob9);
+			if (me._info_ob7.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob7.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob7.ggCurrentLogicStateSize == 0) {
+					me._info_ob7.style.width='40px';
+					me._info_ob7.style.height='40px';
+					me._info_ob7.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob7.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob7);
 				}
-				else if (me._info_ob9.ggCurrentLogicStateSize == 1) {
-					me._info_ob9.style.width='30px';
-					me._info_ob9.style.height='30px';
-					me._info_ob9.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob9.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob9);
+				else if (me._info_ob7.ggCurrentLogicStateSize == 1) {
+					me._info_ob7.style.width='30px';
+					me._info_ob7.style.height='30px';
+					me._info_ob7.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob7.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob7);
 				}
 				else {
-					me._info_ob9.style.width='40px';
-					me._info_ob9.style.height='40px';
-					me._info_ob9.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob9.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob9);
+					me._info_ob7.style.width='40px';
+					me._info_ob7.style.height='40px';
+					me._info_ob7.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob7.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob7);
 				}
 			}
 		}
-		me._info_ob9.logicBlock_size();
-		me._info_ob9.logicBlock_scaling = function() {
+		me._info_ob7.logicBlock_size();
+		me._info_ob7.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['hudson_valleywall_sconce'] == true))
@@ -47109,25 +46908,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob9.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob9.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob9.ggCurrentLogicStateScaling == 0) {
-					me._info_ob9.ggParameter.sx = 1.3;
-					me._info_ob9.ggParameter.sy = 1.3;
-					me._info_ob9.style.transform=parameterToTransform(me._info_ob9.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob9);}, 850);
+			if (me._info_ob7.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob7.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob7.ggCurrentLogicStateScaling == 0) {
+					me._info_ob7.ggParameter.sx = 1.3;
+					me._info_ob7.ggParameter.sy = 1.3;
+					me._info_ob7.style.transform=parameterToTransform(me._info_ob7.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob7);}, 850);
 				}
 				else {
-					me._info_ob9.ggParameter.sx = 1;
-					me._info_ob9.ggParameter.sy = 1;
-					me._info_ob9.style.transform=parameterToTransform(me._info_ob9.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob9);}, 850);
+					me._info_ob7.ggParameter.sx = 1;
+					me._info_ob7.ggParameter.sy = 1;
+					me._info_ob7.style.transform=parameterToTransform(me._info_ob7.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob7);}, 850);
 				}
 			}
 		}
-		me._info_ob9.logicBlock_scaling();
-		me._info_ob9.logicBlock_visible = function() {
+		me._info_ob7.logicBlock_scaling();
+		me._info_ob7.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("9")))
@@ -47144,25 +46943,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob9.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob9.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob9.ggCurrentLogicStateVisible == 0) {
-					me._info_ob9.style.visibility=(Number(me._info_ob9.style.opacity)>0||!me._info_ob9.style.opacity)?'inherit':'hidden';
-					me._info_ob9.ggVisible=true;
+			if (me._info_ob7.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob7.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob7.ggCurrentLogicStateVisible == 0) {
+					me._info_ob7.style.visibility=(Number(me._info_ob7.style.opacity)>0||!me._info_ob7.style.opacity)?'inherit':'hidden';
+					me._info_ob7.ggVisible=true;
 				}
-				else if (me._info_ob9.ggCurrentLogicStateVisible == 1) {
-					me._info_ob9.style.visibility="hidden";
-					me._info_ob9.ggVisible=false;
+				else if (me._info_ob7.ggCurrentLogicStateVisible == 1) {
+					me._info_ob7.style.visibility="hidden";
+					me._info_ob7.ggVisible=false;
 				}
 				else {
-					me._info_ob9.style.visibility=(Number(me._info_ob9.style.opacity)>0||!me._info_ob9.style.opacity)?'inherit':'hidden';
-					me._info_ob9.ggVisible=true;
+					me._info_ob7.style.visibility=(Number(me._info_ob7.style.opacity)>0||!me._info_ob7.style.opacity)?'inherit':'hidden';
+					me._info_ob7.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob9.logicBlock_visible();
-		me._info_ob9.onclick=function (e) {
+		me._info_ob7.logicBlock_visible();
+		me._info_ob7.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_9.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -47250,19 +47049,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("9.00"));
-			me._info_ob9.style.transition='none';
-			me._info_ob9.style.visibility='hidden';
-			me._info_ob9.ggVisible=false;
-			me._info_cb9.style.transition='none';
-			me._info_cb9.style.visibility=(Number(me._info_cb9.style.opacity)>0||!me._info_cb9.style.opacity)?'inherit':'hidden';
-			me._info_cb9.ggVisible=true;
+			me._info_ob7.style.transition='none';
+			me._info_ob7.style.visibility='hidden';
+			me._info_ob7.ggVisible=false;
+			me._info_cb7.style.transition='none';
+			me._info_cb7.style.visibility=(Number(me._info_cb7.style.opacity)>0||!me._info_cb7.style.opacity)?'inherit':'hidden';
+			me._info_cb7.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob9.ggUpdatePosition=function (useTransition) {
+		me._info_ob7.ggUpdatePosition=function (useTransition) {
 		}
-		me._hudson_valleywall_sconce.appendChild(me._info_ob9);
-		el=me._info_cb9=document.createElement('div');
-		els=me._info_cb9__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb9';
+		me._hudson_valleywall_sconce.appendChild(me._info_ob7);
+		el=me._info_cb7=document.createElement('div');
+		els=me._info_cb7__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb7';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -47305,7 +47109,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb9.ggIsActive=function() {
+		me._info_cb7.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -47317,7 +47121,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb9.logicBlock_size = function() {
+		me._info_cb7.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -47335,34 +47139,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb9.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb9.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb9.ggCurrentLogicStateSize == 0) {
-					me._info_cb9.style.width='40px';
-					me._info_cb9.style.height='40px';
-					me._info_cb9.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb9.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb9);
+			if (me._info_cb7.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb7.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb7.ggCurrentLogicStateSize == 0) {
+					me._info_cb7.style.width='40px';
+					me._info_cb7.style.height='40px';
+					me._info_cb7.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb7.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb7);
 				}
-				else if (me._info_cb9.ggCurrentLogicStateSize == 1) {
-					me._info_cb9.style.width='30px';
-					me._info_cb9.style.height='30px';
-					me._info_cb9.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb9.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb9);
+				else if (me._info_cb7.ggCurrentLogicStateSize == 1) {
+					me._info_cb7.style.width='30px';
+					me._info_cb7.style.height='30px';
+					me._info_cb7.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb7.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb7);
 				}
 				else {
-					me._info_cb9.style.width='40px';
-					me._info_cb9.style.height='40px';
-					me._info_cb9.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb9.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb9);
+					me._info_cb7.style.width='40px';
+					me._info_cb7.style.height='40px';
+					me._info_cb7.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb7.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb7);
 				}
 			}
 		}
-		me._info_cb9.logicBlock_size();
-		me._info_cb9.logicBlock_scaling = function() {
+		me._info_cb7.logicBlock_size();
+		me._info_cb7.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['hudson_valleywall_sconce'] == true))
@@ -47373,25 +47177,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb9.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb9.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb9.ggCurrentLogicStateScaling == 0) {
-					me._info_cb9.ggParameter.sx = 1.3;
-					me._info_cb9.ggParameter.sy = 1.3;
-					me._info_cb9.style.transform=parameterToTransform(me._info_cb9.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb9);}, 850);
+			if (me._info_cb7.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb7.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb7.ggCurrentLogicStateScaling == 0) {
+					me._info_cb7.ggParameter.sx = 1.3;
+					me._info_cb7.ggParameter.sy = 1.3;
+					me._info_cb7.style.transform=parameterToTransform(me._info_cb7.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb7);}, 850);
 				}
 				else {
-					me._info_cb9.ggParameter.sx = 1;
-					me._info_cb9.ggParameter.sy = 1;
-					me._info_cb9.style.transform=parameterToTransform(me._info_cb9.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb9);}, 850);
+					me._info_cb7.ggParameter.sx = 1;
+					me._info_cb7.ggParameter.sy = 1;
+					me._info_cb7.style.transform=parameterToTransform(me._info_cb7.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb7);}, 850);
 				}
 			}
 		}
-		me._info_cb9.logicBlock_scaling();
-		me._info_cb9.logicBlock_visible = function() {
+		me._info_cb7.logicBlock_scaling();
+		me._info_cb7.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("9")))
@@ -47408,93 +47212,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb9.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb9.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb9.ggCurrentLogicStateVisible == 0) {
-					me._info_cb9.style.visibility=(Number(me._info_cb9.style.opacity)>0||!me._info_cb9.style.opacity)?'inherit':'hidden';
-					me._info_cb9.ggVisible=true;
+			if (me._info_cb7.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb7.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb7.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb7.ggCurrentLogicStateVisible == 0) {
+					me._info_cb7.style.visibility=(Number(me._info_cb7.style.opacity)>0||!me._info_cb7.style.opacity)?'inherit':'hidden';
+					me._info_cb7.ggVisible=true;
 				}
-				else if (me._info_cb9.ggCurrentLogicStateVisible == 1) {
-					me._info_cb9.style.visibility="hidden";
-					me._info_cb9.ggVisible=false;
+				else if (me._info_cb7.ggCurrentLogicStateVisible == 1) {
+					me._info_cb7.style.visibility="hidden";
+					me._info_cb7.ggVisible=false;
 				}
 				else {
-					me._info_cb9.style.visibility="hidden";
-					me._info_cb9.ggVisible=false;
+					me._info_cb7.style.visibility="hidden";
+					me._info_cb7.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb9.logicBlock_visible();
-		me._info_cb9.onclick=function (e) {
+		me._info_cb7.logicBlock_visible();
+		me._info_cb7.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb9.style.transition='none';
-			me._info_cb9.style.visibility='hidden';
-			me._info_cb9.ggVisible=false;
-			me._info_ob9.style.transition='none';
-			me._info_ob9.style.visibility=(Number(me._info_ob9.style.opacity)>0||!me._info_ob9.style.opacity)?'inherit':'hidden';
-			me._info_ob9.ggVisible=true;
+			me._info_cb7.style.transition='none';
+			me._info_cb7.style.visibility='hidden';
+			me._info_cb7.ggVisible=false;
+			me._info_ob7.style.transition='none';
+			me._info_ob7.style.visibility=(Number(me._info_ob7.style.opacity)>0||!me._info_ob7.style.opacity)?'inherit':'hidden';
+			me._info_ob7.ggVisible=true;
 		}
-		me._info_cb9.ggUpdatePosition=function (useTransition) {
+		me._info_cb7.ggUpdatePosition=function (useTransition) {
 		}
-		me._hudson_valleywall_sconce.appendChild(me._info_cb9);
+		me._hudson_valleywall_sconce.appendChild(me._info_cb7);
 		me._hudson_valleywall_sconce.logicBlock_visible();
 		me.elementMouseOver['hudson_valleywall_sconce']=false;
 		me._background_9.logicBlock_size();
 		me._background_9.logicBlock_alpha();
-		me._close_info9.logicBlock_visible();
-		me._product_image9.logicBlock_size();
-		me._info_ob9.logicBlock_size();
-		me._info_ob9.logicBlock_scaling();
-		me._info_ob9.logicBlock_visible();
-		me._info_cb9.logicBlock_size();
-		me._info_cb9.logicBlock_scaling();
-		me._info_cb9.logicBlock_visible();
+		me._close_info7.logicBlock_visible();
+		me._product_image7.logicBlock_size();
+		me._info_ob7.logicBlock_size();
+		me._info_ob7.logicBlock_scaling();
+		me._info_ob7.logicBlock_visible();
+		me._info_cb7.logicBlock_size();
+		me._info_cb7.logicBlock_scaling();
+		me._info_cb7.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._hudson_valleywall_sconce.logicBlock_visible();
 				me._background_9.logicBlock_size();
 				me._background_9.logicBlock_alpha();
-				me._close_info9.logicBlock_visible();
-				me._product_image9.logicBlock_size();
-				me._info_ob9.logicBlock_size();
-				me._info_ob9.logicBlock_visible();
-				me._info_cb9.logicBlock_size();
-				me._info_cb9.logicBlock_visible();
+				me._close_info7.logicBlock_visible();
+				me._product_image7.logicBlock_size();
+				me._info_ob7.logicBlock_size();
+				me._info_ob7.logicBlock_visible();
+				me._info_cb7.logicBlock_size();
+				me._info_cb7.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._hudson_valleywall_sconce.logicBlock_visible();
 				me._background_9.logicBlock_size();
 				me._background_9.logicBlock_alpha();
-				me._close_info9.logicBlock_visible();
-				me._product_image9.logicBlock_size();
-				me._info_ob9.logicBlock_size();
-				me._info_ob9.logicBlock_visible();
-				me._info_cb9.logicBlock_size();
-				me._info_cb9.logicBlock_visible();
+				me._close_info7.logicBlock_visible();
+				me._product_image7.logicBlock_size();
+				me._info_ob7.logicBlock_size();
+				me._info_ob7.logicBlock_visible();
+				me._info_cb7.logicBlock_size();
+				me._info_cb7.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_9.logicBlock_size();
-				me._close_info9.logicBlock_visible();
-				me._product_image9.logicBlock_size();
-				me._info_ob9.logicBlock_size();
-				me._info_cb9.logicBlock_size();
+				me._close_info7.logicBlock_visible();
+				me._product_image7.logicBlock_size();
+				me._info_ob7.logicBlock_size();
+				me._info_cb7.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_9.logicBlock_alpha();
-				me._info_ob9.logicBlock_visible();
-				me._info_cb9.logicBlock_visible();
+				me._info_ob7.logicBlock_visible();
+				me._info_cb7.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info9.logicBlock_visible();
+				me._close_info7.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._hudson_valleywall_sconce.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_9.logicBlock_size();
-				me._product_image9.logicBlock_size();
-				me._info_ob9.logicBlock_size();
-				me._info_cb9.logicBlock_size();
+				me._product_image7.logicBlock_size();
+				me._info_ob7.logicBlock_size();
+				me._info_cb7.logicBlock_size();
 			};
 			me.__div = me._hudson_valleywall_sconce;
 	};
@@ -47588,15 +47392,15 @@ me._map_pin_active.style.transform=hs; });
 		me._visual_comforthanging_light.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['visual_comforthanging_light']=true;
-			me._info_ob10.logicBlock_scaling();
-			me._info_cb10.logicBlock_scaling();
+			me._info_ob8.logicBlock_scaling();
+			me._info_cb8.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comforthanging_light.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['visual_comforthanging_light']=false;
-			me._info_ob10.logicBlock_scaling();
-			me._info_cb10.logicBlock_scaling();
+			me._info_ob8.logicBlock_scaling();
+			me._info_cb8.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._visual_comforthanging_light.ggUpdatePosition=function (useTransition) {
@@ -47713,8 +47517,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_10.logicBlock_alpha();
 		me._background_10.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info10=document.createElement('div');
-		els=me._close_info10__text=document.createElement('div');
+		el=me._close_info8=document.createElement('div');
+		els=me._close_info8__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -47747,7 +47551,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info10.ggUpdateText=function() {
+		me._close_info8.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -47756,9 +47560,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info10.ggUpdateText();
+		me._close_info8.ggUpdateText();
 		el.appendChild(els);
-		me._close_info10.ggIsActive=function() {
+		me._close_info8.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -47770,7 +47574,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info10.logicBlock_visible = function() {
+		me._close_info8.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -47793,33 +47597,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info10.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info10.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info10.style.transition='';
-				if (me._close_info10.ggCurrentLogicStateVisible == 0) {
-					me._close_info10.style.visibility="hidden";
-					me._close_info10.ggVisible=false;
+			if (me._close_info8.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info8.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info8.style.transition='';
+				if (me._close_info8.ggCurrentLogicStateVisible == 0) {
+					me._close_info8.style.visibility="hidden";
+					me._close_info8.ggVisible=false;
 				}
-				else if (me._close_info10.ggCurrentLogicStateVisible == 1) {
-					me._close_info10.style.visibility=(Number(me._close_info10.style.opacity)>0||!me._close_info10.style.opacity)?'inherit':'hidden';
-					me._close_info10.ggVisible=true;
+				else if (me._close_info8.ggCurrentLogicStateVisible == 1) {
+					me._close_info8.style.visibility=(Number(me._close_info8.style.opacity)>0||!me._close_info8.style.opacity)?'inherit':'hidden';
+					me._close_info8.ggVisible=true;
 				}
-				else if (me._close_info10.ggCurrentLogicStateVisible == 2) {
-					me._close_info10.style.visibility="hidden";
-					me._close_info10.ggVisible=false;
+				else if (me._close_info8.ggCurrentLogicStateVisible == 2) {
+					me._close_info8.style.visibility="hidden";
+					me._close_info8.ggVisible=false;
 				}
 				else {
-					me._close_info10.style.visibility=(Number(me._close_info10.style.opacity)>0||!me._close_info10.style.opacity)?'inherit':'hidden';
-					me._close_info10.ggVisible=true;
+					me._close_info8.style.visibility=(Number(me._close_info8.style.opacity)>0||!me._close_info8.style.opacity)?'inherit':'hidden';
+					me._close_info8.ggVisible=true;
 				}
 			}
 		}
-		me._close_info10.logicBlock_visible();
-		me._close_info10.ggUpdatePosition=function (useTransition) {
+		me._close_info8.logicBlock_visible();
+		me._close_info8.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_10.appendChild(me._close_info10);
-		el=me._product_name10=document.createElement('div');
-		els=me._product_name10__text=document.createElement('div');
+		me._background_10.appendChild(me._close_info8);
+		el=me._product_name8=document.createElement('div');
+		els=me._product_name8__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -47832,10 +47636,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -47849,21 +47653,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name10.ggUpdateText=function() {
+		me._product_name8.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Visual comfort\nHanging light", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>VISUAL COMFORT<\/strong><br \/>\nHanging light<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name10.ggUpdateText();
+		me._product_name8.ggUpdateText();
 		el.appendChild(els);
-		me._product_name10.ggIsActive=function() {
+		me._product_name8.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -47875,13 +47679,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name10.ggUpdatePosition=function (useTransition) {
+		me._product_name8.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_10.appendChild(me._product_name10);
-		el=me._product_image10=document.createElement('div');
-		els=me._product_image10__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image10';
-		hs=basePath + 'images/product_image10.png';
+		me._background_10.appendChild(me._product_name8);
+		el=me._product_image8=document.createElement('div');
+		els=me._product_image8__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image8';
+		hs=basePath + 'images/product_image8.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -47909,7 +47713,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image10.ggIsActive=function() {
+		me._product_image8.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -47921,7 +47725,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image10.logicBlock_size = function() {
+		me._product_image8.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -47939,40 +47743,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image10.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image10.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image10.style.transition='width 0s, height 0s';
-				if (me._product_image10.ggCurrentLogicStateSize == 0) {
-					me._product_image10.style.width='450px';
-					me._product_image10.style.height='450px';
-					me._product_image10.style.left = 'calc(50% - (450px / 2))';
-					me._product_image10.style.top = 'calc(50% - (450px / 2))';
-					skin.updateSize(me._product_image10);
+			if (me._product_image8.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image8.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image8.style.transition='width 0s, height 0s';
+				if (me._product_image8.ggCurrentLogicStateSize == 0) {
+					me._product_image8.style.width='450px';
+					me._product_image8.style.height='450px';
+					me._product_image8.style.left = 'calc(50% - (450px / 2))';
+					me._product_image8.style.top = 'calc(50% - (450px / 2))';
+					skin.updateSize(me._product_image8);
 				}
-				else if (me._product_image10.ggCurrentLogicStateSize == 1) {
-					me._product_image10.style.width='260px';
-					me._product_image10.style.height='260px';
-					me._product_image10.style.left = 'calc(50% - (260px / 2))';
-					me._product_image10.style.top = 'calc(50% - (260px / 2))';
-					skin.updateSize(me._product_image10);
+				else if (me._product_image8.ggCurrentLogicStateSize == 1) {
+					me._product_image8.style.width='260px';
+					me._product_image8.style.height='260px';
+					me._product_image8.style.left = 'calc(50% - (260px / 2))';
+					me._product_image8.style.top = 'calc(50% - (260px / 2))';
+					skin.updateSize(me._product_image8);
 				}
 				else {
-					me._product_image10.style.width='450px';
-					me._product_image10.style.height='450px';
-					me._product_image10.style.left = 'calc(50% - (450px / 2))';
-					me._product_image10.style.top = 'calc(50% - (450px / 2))';
-					skin.updateSize(me._product_image10);
+					me._product_image8.style.width='450px';
+					me._product_image8.style.height='450px';
+					me._product_image8.style.left = 'calc(50% - (450px / 2))';
+					me._product_image8.style.top = 'calc(50% - (450px / 2))';
+					skin.updateSize(me._product_image8);
 				}
 			}
 		}
-		me._product_image10.logicBlock_size();
-		me._product_image10.ggUpdatePosition=function (useTransition) {
+		me._product_image8.logicBlock_size();
+		me._product_image8.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_10.appendChild(me._product_image10);
+		me._background_10.appendChild(me._product_image8);
 		me._visual_comforthanging_light.appendChild(me._background_10);
-		el=me._info_ob10=document.createElement('div');
-		els=me._info_ob10__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob10';
+		el=me._info_ob8=document.createElement('div');
+		els=me._info_ob8__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob8';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -48014,7 +47818,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob10.ggIsActive=function() {
+		me._info_ob8.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -48026,7 +47830,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob10.logicBlock_size = function() {
+		me._info_ob8.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -48044,34 +47848,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob10.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob10.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob10.ggCurrentLogicStateSize == 0) {
-					me._info_ob10.style.width='40px';
-					me._info_ob10.style.height='40px';
-					me._info_ob10.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob10.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob10);
+			if (me._info_ob8.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob8.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob8.ggCurrentLogicStateSize == 0) {
+					me._info_ob8.style.width='40px';
+					me._info_ob8.style.height='40px';
+					me._info_ob8.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob8.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob8);
 				}
-				else if (me._info_ob10.ggCurrentLogicStateSize == 1) {
-					me._info_ob10.style.width='30px';
-					me._info_ob10.style.height='30px';
-					me._info_ob10.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob10.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob10);
+				else if (me._info_ob8.ggCurrentLogicStateSize == 1) {
+					me._info_ob8.style.width='30px';
+					me._info_ob8.style.height='30px';
+					me._info_ob8.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob8.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob8);
 				}
 				else {
-					me._info_ob10.style.width='40px';
-					me._info_ob10.style.height='40px';
-					me._info_ob10.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob10.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob10);
+					me._info_ob8.style.width='40px';
+					me._info_ob8.style.height='40px';
+					me._info_ob8.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob8.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob8);
 				}
 			}
 		}
-		me._info_ob10.logicBlock_size();
-		me._info_ob10.logicBlock_scaling = function() {
+		me._info_ob8.logicBlock_size();
+		me._info_ob8.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comforthanging_light'] == true))
@@ -48082,25 +47886,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob10.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob10.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob10.ggCurrentLogicStateScaling == 0) {
-					me._info_ob10.ggParameter.sx = 1.3;
-					me._info_ob10.ggParameter.sy = 1.3;
-					me._info_ob10.style.transform=parameterToTransform(me._info_ob10.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob10);}, 850);
+			if (me._info_ob8.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob8.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob8.ggCurrentLogicStateScaling == 0) {
+					me._info_ob8.ggParameter.sx = 1.3;
+					me._info_ob8.ggParameter.sy = 1.3;
+					me._info_ob8.style.transform=parameterToTransform(me._info_ob8.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob8);}, 850);
 				}
 				else {
-					me._info_ob10.ggParameter.sx = 1;
-					me._info_ob10.ggParameter.sy = 1;
-					me._info_ob10.style.transform=parameterToTransform(me._info_ob10.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob10);}, 850);
+					me._info_ob8.ggParameter.sx = 1;
+					me._info_ob8.ggParameter.sy = 1;
+					me._info_ob8.style.transform=parameterToTransform(me._info_ob8.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob8);}, 850);
 				}
 			}
 		}
-		me._info_ob10.logicBlock_scaling();
-		me._info_ob10.logicBlock_visible = function() {
+		me._info_ob8.logicBlock_scaling();
+		me._info_ob8.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("10")))
@@ -48117,25 +47921,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob10.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob10.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob10.ggCurrentLogicStateVisible == 0) {
-					me._info_ob10.style.visibility=(Number(me._info_ob10.style.opacity)>0||!me._info_ob10.style.opacity)?'inherit':'hidden';
-					me._info_ob10.ggVisible=true;
+			if (me._info_ob8.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob8.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob8.ggCurrentLogicStateVisible == 0) {
+					me._info_ob8.style.visibility=(Number(me._info_ob8.style.opacity)>0||!me._info_ob8.style.opacity)?'inherit':'hidden';
+					me._info_ob8.ggVisible=true;
 				}
-				else if (me._info_ob10.ggCurrentLogicStateVisible == 1) {
-					me._info_ob10.style.visibility="hidden";
-					me._info_ob10.ggVisible=false;
+				else if (me._info_ob8.ggCurrentLogicStateVisible == 1) {
+					me._info_ob8.style.visibility="hidden";
+					me._info_ob8.ggVisible=false;
 				}
 				else {
-					me._info_ob10.style.visibility=(Number(me._info_ob10.style.opacity)>0||!me._info_ob10.style.opacity)?'inherit':'hidden';
-					me._info_ob10.ggVisible=true;
+					me._info_ob8.style.visibility=(Number(me._info_ob8.style.opacity)>0||!me._info_ob8.style.opacity)?'inherit':'hidden';
+					me._info_ob8.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob10.logicBlock_visible();
-		me._info_ob10.onclick=function (e) {
+		me._info_ob8.logicBlock_visible();
+		me._info_ob8.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_10.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -48223,19 +48027,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("10.00"));
-			me._info_ob10.style.transition='none';
-			me._info_ob10.style.visibility='hidden';
-			me._info_ob10.ggVisible=false;
-			me._info_cb10.style.transition='none';
-			me._info_cb10.style.visibility=(Number(me._info_cb10.style.opacity)>0||!me._info_cb10.style.opacity)?'inherit':'hidden';
-			me._info_cb10.ggVisible=true;
+			me._info_ob8.style.transition='none';
+			me._info_ob8.style.visibility='hidden';
+			me._info_ob8.ggVisible=false;
+			me._info_cb8.style.transition='none';
+			me._info_cb8.style.visibility=(Number(me._info_cb8.style.opacity)>0||!me._info_cb8.style.opacity)?'inherit':'hidden';
+			me._info_cb8.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob10.ggUpdatePosition=function (useTransition) {
+		me._info_ob8.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comforthanging_light.appendChild(me._info_ob10);
-		el=me._info_cb10=document.createElement('div');
-		els=me._info_cb10__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb10';
+		me._visual_comforthanging_light.appendChild(me._info_ob8);
+		el=me._info_cb8=document.createElement('div');
+		els=me._info_cb8__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb8';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -48278,7 +48087,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb10.ggIsActive=function() {
+		me._info_cb8.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -48290,7 +48099,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb10.logicBlock_size = function() {
+		me._info_cb8.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -48308,34 +48117,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb10.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb10.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb10.ggCurrentLogicStateSize == 0) {
-					me._info_cb10.style.width='40px';
-					me._info_cb10.style.height='40px';
-					me._info_cb10.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb10.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb10);
+			if (me._info_cb8.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb8.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb8.ggCurrentLogicStateSize == 0) {
+					me._info_cb8.style.width='40px';
+					me._info_cb8.style.height='40px';
+					me._info_cb8.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb8.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb8);
 				}
-				else if (me._info_cb10.ggCurrentLogicStateSize == 1) {
-					me._info_cb10.style.width='30px';
-					me._info_cb10.style.height='30px';
-					me._info_cb10.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb10.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb10);
+				else if (me._info_cb8.ggCurrentLogicStateSize == 1) {
+					me._info_cb8.style.width='30px';
+					me._info_cb8.style.height='30px';
+					me._info_cb8.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb8.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb8);
 				}
 				else {
-					me._info_cb10.style.width='40px';
-					me._info_cb10.style.height='40px';
-					me._info_cb10.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb10.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb10);
+					me._info_cb8.style.width='40px';
+					me._info_cb8.style.height='40px';
+					me._info_cb8.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb8.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb8);
 				}
 			}
 		}
-		me._info_cb10.logicBlock_size();
-		me._info_cb10.logicBlock_scaling = function() {
+		me._info_cb8.logicBlock_size();
+		me._info_cb8.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['visual_comforthanging_light'] == true))
@@ -48346,25 +48155,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb10.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb10.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb10.ggCurrentLogicStateScaling == 0) {
-					me._info_cb10.ggParameter.sx = 1.3;
-					me._info_cb10.ggParameter.sy = 1.3;
-					me._info_cb10.style.transform=parameterToTransform(me._info_cb10.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb10);}, 850);
+			if (me._info_cb8.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb8.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb8.ggCurrentLogicStateScaling == 0) {
+					me._info_cb8.ggParameter.sx = 1.3;
+					me._info_cb8.ggParameter.sy = 1.3;
+					me._info_cb8.style.transform=parameterToTransform(me._info_cb8.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb8);}, 850);
 				}
 				else {
-					me._info_cb10.ggParameter.sx = 1;
-					me._info_cb10.ggParameter.sy = 1;
-					me._info_cb10.style.transform=parameterToTransform(me._info_cb10.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb10);}, 850);
+					me._info_cb8.ggParameter.sx = 1;
+					me._info_cb8.ggParameter.sy = 1;
+					me._info_cb8.style.transform=parameterToTransform(me._info_cb8.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb8);}, 850);
 				}
 			}
 		}
-		me._info_cb10.logicBlock_scaling();
-		me._info_cb10.logicBlock_visible = function() {
+		me._info_cb8.logicBlock_scaling();
+		me._info_cb8.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("10")))
@@ -48381,84 +48190,84 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb10.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb10.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb10.ggCurrentLogicStateVisible == 0) {
-					me._info_cb10.style.visibility=(Number(me._info_cb10.style.opacity)>0||!me._info_cb10.style.opacity)?'inherit':'hidden';
-					me._info_cb10.ggVisible=true;
+			if (me._info_cb8.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb8.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb8.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb8.ggCurrentLogicStateVisible == 0) {
+					me._info_cb8.style.visibility=(Number(me._info_cb8.style.opacity)>0||!me._info_cb8.style.opacity)?'inherit':'hidden';
+					me._info_cb8.ggVisible=true;
 				}
-				else if (me._info_cb10.ggCurrentLogicStateVisible == 1) {
-					me._info_cb10.style.visibility="hidden";
-					me._info_cb10.ggVisible=false;
+				else if (me._info_cb8.ggCurrentLogicStateVisible == 1) {
+					me._info_cb8.style.visibility="hidden";
+					me._info_cb8.ggVisible=false;
 				}
 				else {
-					me._info_cb10.style.visibility="hidden";
-					me._info_cb10.ggVisible=false;
+					me._info_cb8.style.visibility="hidden";
+					me._info_cb8.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb10.logicBlock_visible();
-		me._info_cb10.onclick=function (e) {
+		me._info_cb8.logicBlock_visible();
+		me._info_cb8.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb10.style.transition='none';
-			me._info_cb10.style.visibility='hidden';
-			me._info_cb10.ggVisible=false;
-			me._info_ob10.style.transition='none';
-			me._info_ob10.style.visibility=(Number(me._info_ob10.style.opacity)>0||!me._info_ob10.style.opacity)?'inherit':'hidden';
-			me._info_ob10.ggVisible=true;
+			me._info_cb8.style.transition='none';
+			me._info_cb8.style.visibility='hidden';
+			me._info_cb8.ggVisible=false;
+			me._info_ob8.style.transition='none';
+			me._info_ob8.style.visibility=(Number(me._info_ob8.style.opacity)>0||!me._info_ob8.style.opacity)?'inherit':'hidden';
+			me._info_ob8.ggVisible=true;
 		}
-		me._info_cb10.ggUpdatePosition=function (useTransition) {
+		me._info_cb8.ggUpdatePosition=function (useTransition) {
 		}
-		me._visual_comforthanging_light.appendChild(me._info_cb10);
+		me._visual_comforthanging_light.appendChild(me._info_cb8);
 		me._visual_comforthanging_light.logicBlock_visible();
 		me.elementMouseOver['visual_comforthanging_light']=false;
 		me._background_10.logicBlock_size();
 		me._background_10.logicBlock_alpha();
-		me._close_info10.logicBlock_visible();
-		me._product_image10.logicBlock_size();
-		me._info_ob10.logicBlock_size();
-		me._info_ob10.logicBlock_scaling();
-		me._info_ob10.logicBlock_visible();
-		me._info_cb10.logicBlock_size();
-		me._info_cb10.logicBlock_scaling();
-		me._info_cb10.logicBlock_visible();
+		me._close_info8.logicBlock_visible();
+		me._product_image8.logicBlock_size();
+		me._info_ob8.logicBlock_size();
+		me._info_ob8.logicBlock_scaling();
+		me._info_ob8.logicBlock_visible();
+		me._info_cb8.logicBlock_size();
+		me._info_cb8.logicBlock_scaling();
+		me._info_cb8.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._visual_comforthanging_light.logicBlock_visible();
 				me._background_10.logicBlock_size();
 				me._background_10.logicBlock_alpha();
-				me._close_info10.logicBlock_visible();
-				me._product_image10.logicBlock_size();
-				me._info_ob10.logicBlock_size();
-				me._info_ob10.logicBlock_visible();
-				me._info_cb10.logicBlock_size();
-				me._info_cb10.logicBlock_visible();
+				me._close_info8.logicBlock_visible();
+				me._product_image8.logicBlock_size();
+				me._info_ob8.logicBlock_size();
+				me._info_ob8.logicBlock_visible();
+				me._info_cb8.logicBlock_size();
+				me._info_cb8.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._visual_comforthanging_light.logicBlock_visible();
 				me._background_10.logicBlock_size();
 				me._background_10.logicBlock_alpha();
-				me._close_info10.logicBlock_visible();
-				me._product_image10.logicBlock_size();
-				me._info_ob10.logicBlock_size();
-				me._info_ob10.logicBlock_visible();
-				me._info_cb10.logicBlock_size();
-				me._info_cb10.logicBlock_visible();
+				me._close_info8.logicBlock_visible();
+				me._product_image8.logicBlock_size();
+				me._info_ob8.logicBlock_size();
+				me._info_ob8.logicBlock_visible();
+				me._info_cb8.logicBlock_size();
+				me._info_cb8.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_10.logicBlock_size();
-				me._close_info10.logicBlock_visible();
-				me._product_image10.logicBlock_size();
-				me._info_ob10.logicBlock_size();
-				me._info_cb10.logicBlock_size();
+				me._close_info8.logicBlock_visible();
+				me._product_image8.logicBlock_size();
+				me._info_ob8.logicBlock_size();
+				me._info_cb8.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_10.logicBlock_alpha();
-				me._info_ob10.logicBlock_visible();
-				me._info_cb10.logicBlock_visible();
+				me._info_ob8.logicBlock_visible();
+				me._info_cb8.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info10.logicBlock_visible();
+				me._close_info8.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._visual_comforthanging_light.logicBlock_visible();
@@ -48467,9 +48276,9 @@ me._map_pin_active.style.transform=hs; });
 						((player.getVariableValue('Desktop') == true))
 					)
 				) {
-					me._product_image10.style.transition='none';
-					me._product_image10.ggParameter.rx=0;me._product_image10.ggParameter.ry=-50;
-					me._product_image10.style.transform=parameterToTransform(me._product_image10.ggParameter);
+					me._product_image8.style.transition='none';
+					me._product_image8.ggParameter.rx=0;me._product_image8.ggParameter.ry=-50;
+					me._product_image8.style.transform=parameterToTransform(me._product_image8.ggParameter);
 				}
 				if (
 					(
@@ -48477,16 +48286,16 @@ me._map_pin_active.style.transform=hs; });
 						((player.getVariableValue('ui_mode') == "tablet"))
 					)
 				) {
-					me._product_image10.style.transition='none';
-					me._product_image10.ggParameter.rx=0;me._product_image10.ggParameter.ry=50;
-					me._product_image10.style.transform=parameterToTransform(me._product_image10.ggParameter);
+					me._product_image8.style.transition='none';
+					me._product_image8.ggParameter.rx=0;me._product_image8.ggParameter.ry=50;
+					me._product_image8.style.transform=parameterToTransform(me._product_image8.ggParameter);
 				}
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_10.logicBlock_size();
-				me._product_image10.logicBlock_size();
-				me._info_ob10.logicBlock_size();
-				me._info_cb10.logicBlock_size();
+				me._product_image8.logicBlock_size();
+				me._info_ob8.logicBlock_size();
+				me._info_cb8.logicBlock_size();
 			};
 			me.__div = me._visual_comforthanging_light;
 	};
@@ -48581,15 +48390,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kholer_purist_wall_mounted_faucet.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kholer_purist_wall_mounted_faucet']=true;
-			me._info_ob11.logicBlock_scaling();
-			me._info_cb11.logicBlock_scaling();
+			me._info_ob9.logicBlock_scaling();
+			me._info_cb9.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kholer_purist_wall_mounted_faucet.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kholer_purist_wall_mounted_faucet']=false;
-			me._info_ob11.logicBlock_scaling();
-			me._info_cb11.logicBlock_scaling();
+			me._info_ob9.logicBlock_scaling();
+			me._info_cb9.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kholer_purist_wall_mounted_faucet.ggUpdatePosition=function (useTransition) {
@@ -48706,8 +48515,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_11.logicBlock_alpha();
 		me._background_11.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info11=document.createElement('div');
-		els=me._close_info11__text=document.createElement('div');
+		el=me._close_info9=document.createElement('div');
+		els=me._close_info9__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -48740,7 +48549,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info11.ggUpdateText=function() {
+		me._close_info9.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -48749,9 +48558,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info11.ggUpdateText();
+		me._close_info9.ggUpdateText();
 		el.appendChild(els);
-		me._close_info11.ggIsActive=function() {
+		me._close_info9.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -48763,7 +48572,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info11.logicBlock_visible = function() {
+		me._close_info9.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -48786,38 +48595,38 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info11.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info11.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info11.style.transition='';
-				if (me._close_info11.ggCurrentLogicStateVisible == 0) {
-					me._close_info11.style.visibility="hidden";
-					me._close_info11.ggVisible=false;
+			if (me._close_info9.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info9.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info9.style.transition='';
+				if (me._close_info9.ggCurrentLogicStateVisible == 0) {
+					me._close_info9.style.visibility="hidden";
+					me._close_info9.ggVisible=false;
 				}
-				else if (me._close_info11.ggCurrentLogicStateVisible == 1) {
-					me._close_info11.style.visibility=(Number(me._close_info11.style.opacity)>0||!me._close_info11.style.opacity)?'inherit':'hidden';
-					me._close_info11.ggVisible=true;
+				else if (me._close_info9.ggCurrentLogicStateVisible == 1) {
+					me._close_info9.style.visibility=(Number(me._close_info9.style.opacity)>0||!me._close_info9.style.opacity)?'inherit':'hidden';
+					me._close_info9.ggVisible=true;
 				}
-				else if (me._close_info11.ggCurrentLogicStateVisible == 2) {
-					me._close_info11.style.visibility="hidden";
-					me._close_info11.ggVisible=false;
+				else if (me._close_info9.ggCurrentLogicStateVisible == 2) {
+					me._close_info9.style.visibility="hidden";
+					me._close_info9.ggVisible=false;
 				}
 				else {
-					me._close_info11.style.visibility=(Number(me._close_info11.style.opacity)>0||!me._close_info11.style.opacity)?'inherit':'hidden';
-					me._close_info11.ggVisible=true;
+					me._close_info9.style.visibility=(Number(me._close_info9.style.opacity)>0||!me._close_info9.style.opacity)?'inherit':'hidden';
+					me._close_info9.ggVisible=true;
 				}
 			}
 		}
-		me._close_info11.logicBlock_visible();
-		me._close_info11.ggUpdatePosition=function (useTransition) {
+		me._close_info9.logicBlock_visible();
+		me._close_info9.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_11.appendChild(me._close_info11);
-		el=me._product_name11=document.createElement('div');
-		els=me._product_name11__text=document.createElement('div');
+		me._background_11.appendChild(me._close_info9);
+		el=me._product_name9=document.createElement('div');
+		els=me._product_name9__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
 		el.ggDx=0;
-		el.ggDy=0;
+		el.ggDy=1;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_text tooltip";
@@ -48825,10 +48634,10 @@ me._map_pin_active.style.transform=hs; });
 		hs ='';
 		hs+='border : 0px solid #000000;';
 		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
+		hs+='height : 60px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((60px + 0px) / 2) + 1px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -48842,21 +48651,21 @@ me._map_pin_active.style.transform=hs; });
 		hs+='font-weight: 500;';
 		hs+='text-align: center;';
 		hs+='white-space: pre;';
-		hs+='padding: 0px;';
+		hs+='padding: 10px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name11.ggUpdateText=function() {
+		me._product_name9.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kholer \nPurist wall mounted faucet", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nPurist wall mounted faucet<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name11.ggUpdateText();
+		me._product_name9.ggUpdateText();
 		el.appendChild(els);
-		me._product_name11.ggIsActive=function() {
+		me._product_name9.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -48868,13 +48677,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name11.ggUpdatePosition=function (useTransition) {
+		me._product_name9.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_11.appendChild(me._product_name11);
-		el=me._product_image11=document.createElement('div');
-		els=me._product_image11__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image11';
-		hs=basePath + 'images/product_image11.png';
+		me._background_11.appendChild(me._product_name9);
+		el=me._product_image9=document.createElement('div');
+		els=me._product_image9__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image9';
+		hs=basePath + 'images/product_image9.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -48902,7 +48711,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image11.ggIsActive=function() {
+		me._product_image9.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -48914,7 +48723,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image11.logicBlock_size = function() {
+		me._product_image9.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -48932,40 +48741,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image11.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image11.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image11.style.transition='width 0s, height 0s';
-				if (me._product_image11.ggCurrentLogicStateSize == 0) {
-					me._product_image11.style.width='400px';
-					me._product_image11.style.height='400px';
-					me._product_image11.style.left = 'calc(50% - (400px / 2))';
-					me._product_image11.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image11);
+			if (me._product_image9.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image9.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image9.style.transition='width 0s, height 0s';
+				if (me._product_image9.ggCurrentLogicStateSize == 0) {
+					me._product_image9.style.width='400px';
+					me._product_image9.style.height='400px';
+					me._product_image9.style.left = 'calc(50% - (400px / 2))';
+					me._product_image9.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image9);
 				}
-				else if (me._product_image11.ggCurrentLogicStateSize == 1) {
-					me._product_image11.style.width='250px';
-					me._product_image11.style.height='250px';
-					me._product_image11.style.left = 'calc(50% - (250px / 2))';
-					me._product_image11.style.top = 'calc(50% - (250px / 2))';
-					skin.updateSize(me._product_image11);
+				else if (me._product_image9.ggCurrentLogicStateSize == 1) {
+					me._product_image9.style.width='250px';
+					me._product_image9.style.height='250px';
+					me._product_image9.style.left = 'calc(50% - (250px / 2))';
+					me._product_image9.style.top = 'calc(50% - (250px / 2))';
+					skin.updateSize(me._product_image9);
 				}
 				else {
-					me._product_image11.style.width='400px';
-					me._product_image11.style.height='400px';
-					me._product_image11.style.left = 'calc(50% - (400px / 2))';
-					me._product_image11.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image11);
+					me._product_image9.style.width='400px';
+					me._product_image9.style.height='400px';
+					me._product_image9.style.left = 'calc(50% - (400px / 2))';
+					me._product_image9.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image9);
 				}
 			}
 		}
-		me._product_image11.logicBlock_size();
-		me._product_image11.ggUpdatePosition=function (useTransition) {
+		me._product_image9.logicBlock_size();
+		me._product_image9.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_11.appendChild(me._product_image11);
+		me._background_11.appendChild(me._product_image9);
 		me._kholer_purist_wall_mounted_faucet.appendChild(me._background_11);
-		el=me._info_ob11=document.createElement('div');
-		els=me._info_ob11__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob11';
+		el=me._info_ob9=document.createElement('div');
+		els=me._info_ob9__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob9';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -49004,7 +48813,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob11.ggIsActive=function() {
+		me._info_ob9.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -49016,7 +48825,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob11.logicBlock_size = function() {
+		me._info_ob9.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -49034,34 +48843,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob11.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob11.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob11.ggCurrentLogicStateSize == 0) {
-					me._info_ob11.style.width='40px';
-					me._info_ob11.style.height='40px';
-					me._info_ob11.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob11.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob11);
+			if (me._info_ob9.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob9.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob9.ggCurrentLogicStateSize == 0) {
+					me._info_ob9.style.width='40px';
+					me._info_ob9.style.height='40px';
+					me._info_ob9.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob9.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob9);
 				}
-				else if (me._info_ob11.ggCurrentLogicStateSize == 1) {
-					me._info_ob11.style.width='30px';
-					me._info_ob11.style.height='30px';
-					me._info_ob11.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob11.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob11);
+				else if (me._info_ob9.ggCurrentLogicStateSize == 1) {
+					me._info_ob9.style.width='30px';
+					me._info_ob9.style.height='30px';
+					me._info_ob9.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob9.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob9);
 				}
 				else {
-					me._info_ob11.style.width='40px';
-					me._info_ob11.style.height='40px';
-					me._info_ob11.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob11.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob11);
+					me._info_ob9.style.width='40px';
+					me._info_ob9.style.height='40px';
+					me._info_ob9.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob9.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob9);
 				}
 			}
 		}
-		me._info_ob11.logicBlock_size();
-		me._info_ob11.logicBlock_scaling = function() {
+		me._info_ob9.logicBlock_size();
+		me._info_ob9.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kholer_purist_wall_mounted_faucet'] == true))
@@ -49072,25 +48881,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob11.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob11.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob11.ggCurrentLogicStateScaling == 0) {
-					me._info_ob11.ggParameter.sx = 1.3;
-					me._info_ob11.ggParameter.sy = 1.3;
-					me._info_ob11.style.transform=parameterToTransform(me._info_ob11.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob11);}, 850);
+			if (me._info_ob9.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob9.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob9.ggCurrentLogicStateScaling == 0) {
+					me._info_ob9.ggParameter.sx = 1.3;
+					me._info_ob9.ggParameter.sy = 1.3;
+					me._info_ob9.style.transform=parameterToTransform(me._info_ob9.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob9);}, 850);
 				}
 				else {
-					me._info_ob11.ggParameter.sx = 1;
-					me._info_ob11.ggParameter.sy = 1;
-					me._info_ob11.style.transform=parameterToTransform(me._info_ob11.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob11);}, 850);
+					me._info_ob9.ggParameter.sx = 1;
+					me._info_ob9.ggParameter.sy = 1;
+					me._info_ob9.style.transform=parameterToTransform(me._info_ob9.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob9);}, 850);
 				}
 			}
 		}
-		me._info_ob11.logicBlock_scaling();
-		me._info_ob11.logicBlock_visible = function() {
+		me._info_ob9.logicBlock_scaling();
+		me._info_ob9.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("11")))
@@ -49107,25 +48916,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob11.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob11.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob11.ggCurrentLogicStateVisible == 0) {
-					me._info_ob11.style.visibility=(Number(me._info_ob11.style.opacity)>0||!me._info_ob11.style.opacity)?'inherit':'hidden';
-					me._info_ob11.ggVisible=true;
+			if (me._info_ob9.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob9.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob9.ggCurrentLogicStateVisible == 0) {
+					me._info_ob9.style.visibility=(Number(me._info_ob9.style.opacity)>0||!me._info_ob9.style.opacity)?'inherit':'hidden';
+					me._info_ob9.ggVisible=true;
 				}
-				else if (me._info_ob11.ggCurrentLogicStateVisible == 1) {
-					me._info_ob11.style.visibility="hidden";
-					me._info_ob11.ggVisible=false;
+				else if (me._info_ob9.ggCurrentLogicStateVisible == 1) {
+					me._info_ob9.style.visibility="hidden";
+					me._info_ob9.ggVisible=false;
 				}
 				else {
-					me._info_ob11.style.visibility=(Number(me._info_ob11.style.opacity)>0||!me._info_ob11.style.opacity)?'inherit':'hidden';
-					me._info_ob11.ggVisible=true;
+					me._info_ob9.style.visibility=(Number(me._info_ob9.style.opacity)>0||!me._info_ob9.style.opacity)?'inherit':'hidden';
+					me._info_ob9.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob11.logicBlock_visible();
-		me._info_ob11.onclick=function (e) {
+		me._info_ob9.logicBlock_visible();
+		me._info_ob9.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_11.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -49213,19 +49022,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("11.00"));
-			me._info_ob11.style.transition='none';
-			me._info_ob11.style.visibility='hidden';
-			me._info_ob11.ggVisible=false;
-			me._info_cb11.style.transition='none';
-			me._info_cb11.style.visibility=(Number(me._info_cb11.style.opacity)>0||!me._info_cb11.style.opacity)?'inherit':'hidden';
-			me._info_cb11.ggVisible=true;
+			me._info_ob9.style.transition='none';
+			me._info_ob9.style.visibility='hidden';
+			me._info_ob9.ggVisible=false;
+			me._info_cb9.style.transition='none';
+			me._info_cb9.style.visibility=(Number(me._info_cb9.style.opacity)>0||!me._info_cb9.style.opacity)?'inherit':'hidden';
+			me._info_cb9.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob11.ggUpdatePosition=function (useTransition) {
+		me._info_ob9.ggUpdatePosition=function (useTransition) {
 		}
-		me._kholer_purist_wall_mounted_faucet.appendChild(me._info_ob11);
-		el=me._info_cb11=document.createElement('div');
-		els=me._info_cb11__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb11';
+		me._kholer_purist_wall_mounted_faucet.appendChild(me._info_ob9);
+		el=me._info_cb9=document.createElement('div');
+		els=me._info_cb9__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb9';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -49265,7 +49079,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb11.ggIsActive=function() {
+		me._info_cb9.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -49277,7 +49091,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb11.logicBlock_size = function() {
+		me._info_cb9.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -49295,34 +49109,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb11.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb11.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb11.ggCurrentLogicStateSize == 0) {
-					me._info_cb11.style.width='40px';
-					me._info_cb11.style.height='40px';
-					me._info_cb11.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb11.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb11);
+			if (me._info_cb9.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb9.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb9.ggCurrentLogicStateSize == 0) {
+					me._info_cb9.style.width='40px';
+					me._info_cb9.style.height='40px';
+					me._info_cb9.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb9.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb9);
 				}
-				else if (me._info_cb11.ggCurrentLogicStateSize == 1) {
-					me._info_cb11.style.width='30px';
-					me._info_cb11.style.height='30px';
-					me._info_cb11.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb11.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb11);
+				else if (me._info_cb9.ggCurrentLogicStateSize == 1) {
+					me._info_cb9.style.width='30px';
+					me._info_cb9.style.height='30px';
+					me._info_cb9.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb9.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb9);
 				}
 				else {
-					me._info_cb11.style.width='40px';
-					me._info_cb11.style.height='40px';
-					me._info_cb11.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb11.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb11);
+					me._info_cb9.style.width='40px';
+					me._info_cb9.style.height='40px';
+					me._info_cb9.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb9.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb9);
 				}
 			}
 		}
-		me._info_cb11.logicBlock_size();
-		me._info_cb11.logicBlock_scaling = function() {
+		me._info_cb9.logicBlock_size();
+		me._info_cb9.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kholer_purist_wall_mounted_faucet'] == true))
@@ -49333,25 +49147,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb11.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb11.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb11.ggCurrentLogicStateScaling == 0) {
-					me._info_cb11.ggParameter.sx = 1.3;
-					me._info_cb11.ggParameter.sy = 1.3;
-					me._info_cb11.style.transform=parameterToTransform(me._info_cb11.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb11);}, 850);
+			if (me._info_cb9.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb9.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb9.ggCurrentLogicStateScaling == 0) {
+					me._info_cb9.ggParameter.sx = 1.3;
+					me._info_cb9.ggParameter.sy = 1.3;
+					me._info_cb9.style.transform=parameterToTransform(me._info_cb9.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb9);}, 850);
 				}
 				else {
-					me._info_cb11.ggParameter.sx = 1;
-					me._info_cb11.ggParameter.sy = 1;
-					me._info_cb11.style.transform=parameterToTransform(me._info_cb11.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb11);}, 850);
+					me._info_cb9.ggParameter.sx = 1;
+					me._info_cb9.ggParameter.sy = 1;
+					me._info_cb9.style.transform=parameterToTransform(me._info_cb9.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb9);}, 850);
 				}
 			}
 		}
-		me._info_cb11.logicBlock_scaling();
-		me._info_cb11.logicBlock_visible = function() {
+		me._info_cb9.logicBlock_scaling();
+		me._info_cb9.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("11")))
@@ -49368,93 +49182,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb11.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb11.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb11.ggCurrentLogicStateVisible == 0) {
-					me._info_cb11.style.visibility=(Number(me._info_cb11.style.opacity)>0||!me._info_cb11.style.opacity)?'inherit':'hidden';
-					me._info_cb11.ggVisible=true;
+			if (me._info_cb9.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb9.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb9.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb9.ggCurrentLogicStateVisible == 0) {
+					me._info_cb9.style.visibility=(Number(me._info_cb9.style.opacity)>0||!me._info_cb9.style.opacity)?'inherit':'hidden';
+					me._info_cb9.ggVisible=true;
 				}
-				else if (me._info_cb11.ggCurrentLogicStateVisible == 1) {
-					me._info_cb11.style.visibility="hidden";
-					me._info_cb11.ggVisible=false;
+				else if (me._info_cb9.ggCurrentLogicStateVisible == 1) {
+					me._info_cb9.style.visibility="hidden";
+					me._info_cb9.ggVisible=false;
 				}
 				else {
-					me._info_cb11.style.visibility="hidden";
-					me._info_cb11.ggVisible=false;
+					me._info_cb9.style.visibility="hidden";
+					me._info_cb9.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb11.logicBlock_visible();
-		me._info_cb11.onclick=function (e) {
+		me._info_cb9.logicBlock_visible();
+		me._info_cb9.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb11.style.transition='none';
-			me._info_cb11.style.visibility='hidden';
-			me._info_cb11.ggVisible=false;
-			me._info_ob11.style.transition='none';
-			me._info_ob11.style.visibility=(Number(me._info_ob11.style.opacity)>0||!me._info_ob11.style.opacity)?'inherit':'hidden';
-			me._info_ob11.ggVisible=true;
+			me._info_cb9.style.transition='none';
+			me._info_cb9.style.visibility='hidden';
+			me._info_cb9.ggVisible=false;
+			me._info_ob9.style.transition='none';
+			me._info_ob9.style.visibility=(Number(me._info_ob9.style.opacity)>0||!me._info_ob9.style.opacity)?'inherit':'hidden';
+			me._info_ob9.ggVisible=true;
 		}
-		me._info_cb11.ggUpdatePosition=function (useTransition) {
+		me._info_cb9.ggUpdatePosition=function (useTransition) {
 		}
-		me._kholer_purist_wall_mounted_faucet.appendChild(me._info_cb11);
+		me._kholer_purist_wall_mounted_faucet.appendChild(me._info_cb9);
 		me._kholer_purist_wall_mounted_faucet.logicBlock_visible();
 		me.elementMouseOver['kholer_purist_wall_mounted_faucet']=false;
 		me._background_11.logicBlock_size();
 		me._background_11.logicBlock_alpha();
-		me._close_info11.logicBlock_visible();
-		me._product_image11.logicBlock_size();
-		me._info_ob11.logicBlock_size();
-		me._info_ob11.logicBlock_scaling();
-		me._info_ob11.logicBlock_visible();
-		me._info_cb11.logicBlock_size();
-		me._info_cb11.logicBlock_scaling();
-		me._info_cb11.logicBlock_visible();
+		me._close_info9.logicBlock_visible();
+		me._product_image9.logicBlock_size();
+		me._info_ob9.logicBlock_size();
+		me._info_ob9.logicBlock_scaling();
+		me._info_ob9.logicBlock_visible();
+		me._info_cb9.logicBlock_size();
+		me._info_cb9.logicBlock_scaling();
+		me._info_cb9.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kholer_purist_wall_mounted_faucet.logicBlock_visible();
 				me._background_11.logicBlock_size();
 				me._background_11.logicBlock_alpha();
-				me._close_info11.logicBlock_visible();
-				me._product_image11.logicBlock_size();
-				me._info_ob11.logicBlock_size();
-				me._info_ob11.logicBlock_visible();
-				me._info_cb11.logicBlock_size();
-				me._info_cb11.logicBlock_visible();
+				me._close_info9.logicBlock_visible();
+				me._product_image9.logicBlock_size();
+				me._info_ob9.logicBlock_size();
+				me._info_ob9.logicBlock_visible();
+				me._info_cb9.logicBlock_size();
+				me._info_cb9.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kholer_purist_wall_mounted_faucet.logicBlock_visible();
 				me._background_11.logicBlock_size();
 				me._background_11.logicBlock_alpha();
-				me._close_info11.logicBlock_visible();
-				me._product_image11.logicBlock_size();
-				me._info_ob11.logicBlock_size();
-				me._info_ob11.logicBlock_visible();
-				me._info_cb11.logicBlock_size();
-				me._info_cb11.logicBlock_visible();
+				me._close_info9.logicBlock_visible();
+				me._product_image9.logicBlock_size();
+				me._info_ob9.logicBlock_size();
+				me._info_ob9.logicBlock_visible();
+				me._info_cb9.logicBlock_size();
+				me._info_cb9.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_11.logicBlock_size();
-				me._close_info11.logicBlock_visible();
-				me._product_image11.logicBlock_size();
-				me._info_ob11.logicBlock_size();
-				me._info_cb11.logicBlock_size();
+				me._close_info9.logicBlock_visible();
+				me._product_image9.logicBlock_size();
+				me._info_ob9.logicBlock_size();
+				me._info_cb9.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_11.logicBlock_alpha();
-				me._info_ob11.logicBlock_visible();
-				me._info_cb11.logicBlock_visible();
+				me._info_ob9.logicBlock_visible();
+				me._info_cb9.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info11.logicBlock_visible();
+				me._close_info9.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kholer_purist_wall_mounted_faucet.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_11.logicBlock_size();
-				me._product_image11.logicBlock_size();
-				me._info_ob11.logicBlock_size();
-				me._info_cb11.logicBlock_size();
+				me._product_image9.logicBlock_size();
+				me._info_ob9.logicBlock_size();
+				me._info_cb9.logicBlock_size();
 			};
 			me.__div = me._kholer_purist_wall_mounted_faucet;
 	};
@@ -49548,15 +49362,15 @@ me._map_pin_active.style.transform=hs; });
 		me._undermount_bathroom_sink.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['undermount_bathroom_sink']=true;
-			me._info_ob12.logicBlock_scaling();
-			me._info_cb12.logicBlock_scaling();
+			me._info_ob10.logicBlock_scaling();
+			me._info_cb10.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._undermount_bathroom_sink.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['undermount_bathroom_sink']=false;
-			me._info_ob12.logicBlock_scaling();
-			me._info_cb12.logicBlock_scaling();
+			me._info_ob10.logicBlock_scaling();
+			me._info_cb10.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._undermount_bathroom_sink.ggUpdatePosition=function (useTransition) {
@@ -49673,8 +49487,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_12.logicBlock_alpha();
 		me._background_12.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info12=document.createElement('div');
-		els=me._close_info12__text=document.createElement('div');
+		el=me._close_info10=document.createElement('div');
+		els=me._close_info10__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -49707,7 +49521,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info12.ggUpdateText=function() {
+		me._close_info10.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -49716,9 +49530,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info12.ggUpdateText();
+		me._close_info10.ggUpdateText();
 		el.appendChild(els);
-		me._close_info12.ggIsActive=function() {
+		me._close_info10.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -49730,7 +49544,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info12.logicBlock_visible = function() {
+		me._close_info10.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -49753,33 +49567,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info12.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info12.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info12.style.transition='';
-				if (me._close_info12.ggCurrentLogicStateVisible == 0) {
-					me._close_info12.style.visibility="hidden";
-					me._close_info12.ggVisible=false;
+			if (me._close_info10.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info10.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info10.style.transition='';
+				if (me._close_info10.ggCurrentLogicStateVisible == 0) {
+					me._close_info10.style.visibility="hidden";
+					me._close_info10.ggVisible=false;
 				}
-				else if (me._close_info12.ggCurrentLogicStateVisible == 1) {
-					me._close_info12.style.visibility=(Number(me._close_info12.style.opacity)>0||!me._close_info12.style.opacity)?'inherit':'hidden';
-					me._close_info12.ggVisible=true;
+				else if (me._close_info10.ggCurrentLogicStateVisible == 1) {
+					me._close_info10.style.visibility=(Number(me._close_info10.style.opacity)>0||!me._close_info10.style.opacity)?'inherit':'hidden';
+					me._close_info10.ggVisible=true;
 				}
-				else if (me._close_info12.ggCurrentLogicStateVisible == 2) {
-					me._close_info12.style.visibility="hidden";
-					me._close_info12.ggVisible=false;
+				else if (me._close_info10.ggCurrentLogicStateVisible == 2) {
+					me._close_info10.style.visibility="hidden";
+					me._close_info10.ggVisible=false;
 				}
 				else {
-					me._close_info12.style.visibility=(Number(me._close_info12.style.opacity)>0||!me._close_info12.style.opacity)?'inherit':'hidden';
-					me._close_info12.ggVisible=true;
+					me._close_info10.style.visibility=(Number(me._close_info10.style.opacity)>0||!me._close_info10.style.opacity)?'inherit':'hidden';
+					me._close_info10.ggVisible=true;
 				}
 			}
 		}
-		me._close_info12.logicBlock_visible();
-		me._close_info12.ggUpdatePosition=function (useTransition) {
+		me._close_info10.logicBlock_visible();
+		me._close_info10.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_12.appendChild(me._close_info12);
-		el=me._product_name12=document.createElement('div');
-		els=me._product_name12__text=document.createElement('div');
+		me._background_12.appendChild(me._close_info10);
+		el=me._product_name10=document.createElement('div');
+		els=me._product_name10__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -49812,18 +49626,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name12.ggUpdateText=function() {
+		me._product_name10.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Signature Hardware\nRectangular Porcelain Undermount Bathroom Sink", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HADWARE<\/strong><br \/>\nRectangular Porcelain Undermount Bathroom Sink<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name12.ggUpdateText();
+		me._product_name10.ggUpdateText();
 		el.appendChild(els);
-		me._product_name12.ggIsActive=function() {
+		me._product_name10.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -49835,13 +49649,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name12.ggUpdatePosition=function (useTransition) {
+		me._product_name10.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_12.appendChild(me._product_name12);
-		el=me._product_image12=document.createElement('div');
-		els=me._product_image12__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image12';
-		hs=basePath + 'images/product_image12.png';
+		me._background_12.appendChild(me._product_name10);
+		el=me._product_image10=document.createElement('div');
+		els=me._product_image10__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image10';
+		hs=basePath + 'images/product_image10.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -49869,7 +49683,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image12.ggIsActive=function() {
+		me._product_image10.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -49881,7 +49695,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image12.logicBlock_size = function() {
+		me._product_image10.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -49899,40 +49713,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image12.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image12.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image12.style.transition='width 0s, height 0s';
-				if (me._product_image12.ggCurrentLogicStateSize == 0) {
-					me._product_image12.style.width='400px';
-					me._product_image12.style.height='400px';
-					me._product_image12.style.left = 'calc(50% - (400px / 2))';
-					me._product_image12.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image12);
+			if (me._product_image10.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image10.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image10.style.transition='width 0s, height 0s';
+				if (me._product_image10.ggCurrentLogicStateSize == 0) {
+					me._product_image10.style.width='400px';
+					me._product_image10.style.height='400px';
+					me._product_image10.style.left = 'calc(50% - (400px / 2))';
+					me._product_image10.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image10);
 				}
-				else if (me._product_image12.ggCurrentLogicStateSize == 1) {
-					me._product_image12.style.width='250px';
-					me._product_image12.style.height='250px';
-					me._product_image12.style.left = 'calc(50% - (250px / 2))';
-					me._product_image12.style.top = 'calc(50% - (250px / 2))';
-					skin.updateSize(me._product_image12);
+				else if (me._product_image10.ggCurrentLogicStateSize == 1) {
+					me._product_image10.style.width='250px';
+					me._product_image10.style.height='250px';
+					me._product_image10.style.left = 'calc(50% - (250px / 2))';
+					me._product_image10.style.top = 'calc(50% - (250px / 2))';
+					skin.updateSize(me._product_image10);
 				}
 				else {
-					me._product_image12.style.width='400px';
-					me._product_image12.style.height='400px';
-					me._product_image12.style.left = 'calc(50% - (400px / 2))';
-					me._product_image12.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image12);
+					me._product_image10.style.width='400px';
+					me._product_image10.style.height='400px';
+					me._product_image10.style.left = 'calc(50% - (400px / 2))';
+					me._product_image10.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image10);
 				}
 			}
 		}
-		me._product_image12.logicBlock_size();
-		me._product_image12.ggUpdatePosition=function (useTransition) {
+		me._product_image10.logicBlock_size();
+		me._product_image10.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_12.appendChild(me._product_image12);
+		me._background_12.appendChild(me._product_image10);
 		me._undermount_bathroom_sink.appendChild(me._background_12);
-		el=me._info_ob12=document.createElement('div');
-		els=me._info_ob12__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob12';
+		el=me._info_ob10=document.createElement('div');
+		els=me._info_ob10__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob10';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -49971,7 +49785,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob12.ggIsActive=function() {
+		me._info_ob10.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -49983,7 +49797,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob12.logicBlock_size = function() {
+		me._info_ob10.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -50001,34 +49815,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob12.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob12.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob12.ggCurrentLogicStateSize == 0) {
-					me._info_ob12.style.width='40px';
-					me._info_ob12.style.height='40px';
-					me._info_ob12.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob12.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob12);
+			if (me._info_ob10.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob10.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob10.ggCurrentLogicStateSize == 0) {
+					me._info_ob10.style.width='40px';
+					me._info_ob10.style.height='40px';
+					me._info_ob10.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob10.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob10);
 				}
-				else if (me._info_ob12.ggCurrentLogicStateSize == 1) {
-					me._info_ob12.style.width='30px';
-					me._info_ob12.style.height='30px';
-					me._info_ob12.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob12.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob12);
+				else if (me._info_ob10.ggCurrentLogicStateSize == 1) {
+					me._info_ob10.style.width='30px';
+					me._info_ob10.style.height='30px';
+					me._info_ob10.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob10.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob10);
 				}
 				else {
-					me._info_ob12.style.width='40px';
-					me._info_ob12.style.height='40px';
-					me._info_ob12.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob12.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob12);
+					me._info_ob10.style.width='40px';
+					me._info_ob10.style.height='40px';
+					me._info_ob10.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob10.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob10);
 				}
 			}
 		}
-		me._info_ob12.logicBlock_size();
-		me._info_ob12.logicBlock_scaling = function() {
+		me._info_ob10.logicBlock_size();
+		me._info_ob10.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['undermount_bathroom_sink'] == true))
@@ -50039,25 +49853,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob12.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob12.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob12.ggCurrentLogicStateScaling == 0) {
-					me._info_ob12.ggParameter.sx = 1.3;
-					me._info_ob12.ggParameter.sy = 1.3;
-					me._info_ob12.style.transform=parameterToTransform(me._info_ob12.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob12);}, 850);
+			if (me._info_ob10.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob10.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob10.ggCurrentLogicStateScaling == 0) {
+					me._info_ob10.ggParameter.sx = 1.3;
+					me._info_ob10.ggParameter.sy = 1.3;
+					me._info_ob10.style.transform=parameterToTransform(me._info_ob10.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob10);}, 850);
 				}
 				else {
-					me._info_ob12.ggParameter.sx = 1;
-					me._info_ob12.ggParameter.sy = 1;
-					me._info_ob12.style.transform=parameterToTransform(me._info_ob12.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob12);}, 850);
+					me._info_ob10.ggParameter.sx = 1;
+					me._info_ob10.ggParameter.sy = 1;
+					me._info_ob10.style.transform=parameterToTransform(me._info_ob10.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob10);}, 850);
 				}
 			}
 		}
-		me._info_ob12.logicBlock_scaling();
-		me._info_ob12.logicBlock_visible = function() {
+		me._info_ob10.logicBlock_scaling();
+		me._info_ob10.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("12")))
@@ -50074,25 +49888,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob12.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob12.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob12.ggCurrentLogicStateVisible == 0) {
-					me._info_ob12.style.visibility=(Number(me._info_ob12.style.opacity)>0||!me._info_ob12.style.opacity)?'inherit':'hidden';
-					me._info_ob12.ggVisible=true;
+			if (me._info_ob10.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob10.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob10.ggCurrentLogicStateVisible == 0) {
+					me._info_ob10.style.visibility=(Number(me._info_ob10.style.opacity)>0||!me._info_ob10.style.opacity)?'inherit':'hidden';
+					me._info_ob10.ggVisible=true;
 				}
-				else if (me._info_ob12.ggCurrentLogicStateVisible == 1) {
-					me._info_ob12.style.visibility="hidden";
-					me._info_ob12.ggVisible=false;
+				else if (me._info_ob10.ggCurrentLogicStateVisible == 1) {
+					me._info_ob10.style.visibility="hidden";
+					me._info_ob10.ggVisible=false;
 				}
 				else {
-					me._info_ob12.style.visibility=(Number(me._info_ob12.style.opacity)>0||!me._info_ob12.style.opacity)?'inherit':'hidden';
-					me._info_ob12.ggVisible=true;
+					me._info_ob10.style.visibility=(Number(me._info_ob10.style.opacity)>0||!me._info_ob10.style.opacity)?'inherit':'hidden';
+					me._info_ob10.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob12.logicBlock_visible();
-		me._info_ob12.onclick=function (e) {
+		me._info_ob10.logicBlock_visible();
+		me._info_ob10.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_12.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -50180,19 +49994,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("12.00"));
-			me._info_ob12.style.transition='none';
-			me._info_ob12.style.visibility='hidden';
-			me._info_ob12.ggVisible=false;
-			me._info_cb12.style.transition='none';
-			me._info_cb12.style.visibility=(Number(me._info_cb12.style.opacity)>0||!me._info_cb12.style.opacity)?'inherit':'hidden';
-			me._info_cb12.ggVisible=true;
+			me._info_ob10.style.transition='none';
+			me._info_ob10.style.visibility='hidden';
+			me._info_ob10.ggVisible=false;
+			me._info_cb10.style.transition='none';
+			me._info_cb10.style.visibility=(Number(me._info_cb10.style.opacity)>0||!me._info_cb10.style.opacity)?'inherit':'hidden';
+			me._info_cb10.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob12.ggUpdatePosition=function (useTransition) {
+		me._info_ob10.ggUpdatePosition=function (useTransition) {
 		}
-		me._undermount_bathroom_sink.appendChild(me._info_ob12);
-		el=me._info_cb12=document.createElement('div');
-		els=me._info_cb12__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb12';
+		me._undermount_bathroom_sink.appendChild(me._info_ob10);
+		el=me._info_cb10=document.createElement('div');
+		els=me._info_cb10__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb10';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -50232,7 +50051,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb12.ggIsActive=function() {
+		me._info_cb10.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -50244,7 +50063,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb12.logicBlock_size = function() {
+		me._info_cb10.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -50262,34 +50081,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb12.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb12.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb12.ggCurrentLogicStateSize == 0) {
-					me._info_cb12.style.width='40px';
-					me._info_cb12.style.height='40px';
-					me._info_cb12.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb12.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb12);
+			if (me._info_cb10.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb10.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb10.ggCurrentLogicStateSize == 0) {
+					me._info_cb10.style.width='40px';
+					me._info_cb10.style.height='40px';
+					me._info_cb10.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb10.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb10);
 				}
-				else if (me._info_cb12.ggCurrentLogicStateSize == 1) {
-					me._info_cb12.style.width='30px';
-					me._info_cb12.style.height='30px';
-					me._info_cb12.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb12.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb12);
+				else if (me._info_cb10.ggCurrentLogicStateSize == 1) {
+					me._info_cb10.style.width='30px';
+					me._info_cb10.style.height='30px';
+					me._info_cb10.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb10.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb10);
 				}
 				else {
-					me._info_cb12.style.width='40px';
-					me._info_cb12.style.height='40px';
-					me._info_cb12.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb12.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb12);
+					me._info_cb10.style.width='40px';
+					me._info_cb10.style.height='40px';
+					me._info_cb10.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb10.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb10);
 				}
 			}
 		}
-		me._info_cb12.logicBlock_size();
-		me._info_cb12.logicBlock_scaling = function() {
+		me._info_cb10.logicBlock_size();
+		me._info_cb10.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['undermount_bathroom_sink'] == true))
@@ -50300,25 +50119,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb12.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb12.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb12.ggCurrentLogicStateScaling == 0) {
-					me._info_cb12.ggParameter.sx = 1.3;
-					me._info_cb12.ggParameter.sy = 1.3;
-					me._info_cb12.style.transform=parameterToTransform(me._info_cb12.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb12);}, 850);
+			if (me._info_cb10.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb10.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb10.ggCurrentLogicStateScaling == 0) {
+					me._info_cb10.ggParameter.sx = 1.3;
+					me._info_cb10.ggParameter.sy = 1.3;
+					me._info_cb10.style.transform=parameterToTransform(me._info_cb10.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb10);}, 850);
 				}
 				else {
-					me._info_cb12.ggParameter.sx = 1;
-					me._info_cb12.ggParameter.sy = 1;
-					me._info_cb12.style.transform=parameterToTransform(me._info_cb12.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb12);}, 850);
+					me._info_cb10.ggParameter.sx = 1;
+					me._info_cb10.ggParameter.sy = 1;
+					me._info_cb10.style.transform=parameterToTransform(me._info_cb10.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb10);}, 850);
 				}
 			}
 		}
-		me._info_cb12.logicBlock_scaling();
-		me._info_cb12.logicBlock_visible = function() {
+		me._info_cb10.logicBlock_scaling();
+		me._info_cb10.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("12")))
@@ -50335,93 +50154,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb12.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb12.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb12.ggCurrentLogicStateVisible == 0) {
-					me._info_cb12.style.visibility=(Number(me._info_cb12.style.opacity)>0||!me._info_cb12.style.opacity)?'inherit':'hidden';
-					me._info_cb12.ggVisible=true;
+			if (me._info_cb10.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb10.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb10.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb10.ggCurrentLogicStateVisible == 0) {
+					me._info_cb10.style.visibility=(Number(me._info_cb10.style.opacity)>0||!me._info_cb10.style.opacity)?'inherit':'hidden';
+					me._info_cb10.ggVisible=true;
 				}
-				else if (me._info_cb12.ggCurrentLogicStateVisible == 1) {
-					me._info_cb12.style.visibility="hidden";
-					me._info_cb12.ggVisible=false;
+				else if (me._info_cb10.ggCurrentLogicStateVisible == 1) {
+					me._info_cb10.style.visibility="hidden";
+					me._info_cb10.ggVisible=false;
 				}
 				else {
-					me._info_cb12.style.visibility="hidden";
-					me._info_cb12.ggVisible=false;
+					me._info_cb10.style.visibility="hidden";
+					me._info_cb10.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb12.logicBlock_visible();
-		me._info_cb12.onclick=function (e) {
+		me._info_cb10.logicBlock_visible();
+		me._info_cb10.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb12.style.transition='none';
-			me._info_cb12.style.visibility='hidden';
-			me._info_cb12.ggVisible=false;
-			me._info_ob12.style.transition='none';
-			me._info_ob12.style.visibility=(Number(me._info_ob12.style.opacity)>0||!me._info_ob12.style.opacity)?'inherit':'hidden';
-			me._info_ob12.ggVisible=true;
+			me._info_cb10.style.transition='none';
+			me._info_cb10.style.visibility='hidden';
+			me._info_cb10.ggVisible=false;
+			me._info_ob10.style.transition='none';
+			me._info_ob10.style.visibility=(Number(me._info_ob10.style.opacity)>0||!me._info_ob10.style.opacity)?'inherit':'hidden';
+			me._info_ob10.ggVisible=true;
 		}
-		me._info_cb12.ggUpdatePosition=function (useTransition) {
+		me._info_cb10.ggUpdatePosition=function (useTransition) {
 		}
-		me._undermount_bathroom_sink.appendChild(me._info_cb12);
+		me._undermount_bathroom_sink.appendChild(me._info_cb10);
 		me._undermount_bathroom_sink.logicBlock_visible();
 		me.elementMouseOver['undermount_bathroom_sink']=false;
 		me._background_12.logicBlock_size();
 		me._background_12.logicBlock_alpha();
-		me._close_info12.logicBlock_visible();
-		me._product_image12.logicBlock_size();
-		me._info_ob12.logicBlock_size();
-		me._info_ob12.logicBlock_scaling();
-		me._info_ob12.logicBlock_visible();
-		me._info_cb12.logicBlock_size();
-		me._info_cb12.logicBlock_scaling();
-		me._info_cb12.logicBlock_visible();
+		me._close_info10.logicBlock_visible();
+		me._product_image10.logicBlock_size();
+		me._info_ob10.logicBlock_size();
+		me._info_ob10.logicBlock_scaling();
+		me._info_ob10.logicBlock_visible();
+		me._info_cb10.logicBlock_size();
+		me._info_cb10.logicBlock_scaling();
+		me._info_cb10.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._undermount_bathroom_sink.logicBlock_visible();
 				me._background_12.logicBlock_size();
 				me._background_12.logicBlock_alpha();
-				me._close_info12.logicBlock_visible();
-				me._product_image12.logicBlock_size();
-				me._info_ob12.logicBlock_size();
-				me._info_ob12.logicBlock_visible();
-				me._info_cb12.logicBlock_size();
-				me._info_cb12.logicBlock_visible();
+				me._close_info10.logicBlock_visible();
+				me._product_image10.logicBlock_size();
+				me._info_ob10.logicBlock_size();
+				me._info_ob10.logicBlock_visible();
+				me._info_cb10.logicBlock_size();
+				me._info_cb10.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._undermount_bathroom_sink.logicBlock_visible();
 				me._background_12.logicBlock_size();
 				me._background_12.logicBlock_alpha();
-				me._close_info12.logicBlock_visible();
-				me._product_image12.logicBlock_size();
-				me._info_ob12.logicBlock_size();
-				me._info_ob12.logicBlock_visible();
-				me._info_cb12.logicBlock_size();
-				me._info_cb12.logicBlock_visible();
+				me._close_info10.logicBlock_visible();
+				me._product_image10.logicBlock_size();
+				me._info_ob10.logicBlock_size();
+				me._info_ob10.logicBlock_visible();
+				me._info_cb10.logicBlock_size();
+				me._info_cb10.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_12.logicBlock_size();
-				me._close_info12.logicBlock_visible();
-				me._product_image12.logicBlock_size();
-				me._info_ob12.logicBlock_size();
-				me._info_cb12.logicBlock_size();
+				me._close_info10.logicBlock_visible();
+				me._product_image10.logicBlock_size();
+				me._info_ob10.logicBlock_size();
+				me._info_cb10.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_12.logicBlock_alpha();
-				me._info_ob12.logicBlock_visible();
-				me._info_cb12.logicBlock_visible();
+				me._info_ob10.logicBlock_visible();
+				me._info_cb10.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info12.logicBlock_visible();
+				me._close_info10.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._undermount_bathroom_sink.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_12.logicBlock_size();
-				me._product_image12.logicBlock_size();
-				me._info_ob12.logicBlock_size();
-				me._info_cb12.logicBlock_size();
+				me._product_image10.logicBlock_size();
+				me._info_ob10.logicBlock_size();
+				me._info_cb10.logicBlock_size();
 			};
 			me.__div = me._undermount_bathroom_sink;
 	};
@@ -50515,15 +50334,15 @@ me._map_pin_active.style.transform=hs; });
 		me._single_basin_fireclay_kitchensink.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['single_basin_fireclay_kitchensink']=true;
-			me._info_ob13.logicBlock_scaling();
-			me._info_cb13.logicBlock_scaling();
+			me._info_ob11.logicBlock_scaling();
+			me._info_cb11.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._single_basin_fireclay_kitchensink.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['single_basin_fireclay_kitchensink']=false;
-			me._info_ob13.logicBlock_scaling();
-			me._info_cb13.logicBlock_scaling();
+			me._info_ob11.logicBlock_scaling();
+			me._info_cb11.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._single_basin_fireclay_kitchensink.ggUpdatePosition=function (useTransition) {
@@ -50640,8 +50459,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_13.logicBlock_alpha();
 		me._background_13.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info13=document.createElement('div');
-		els=me._close_info13__text=document.createElement('div');
+		el=me._close_info11=document.createElement('div');
+		els=me._close_info11__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -50674,7 +50493,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info13.ggUpdateText=function() {
+		me._close_info11.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -50683,9 +50502,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info13.ggUpdateText();
+		me._close_info11.ggUpdateText();
 		el.appendChild(els);
-		me._close_info13.ggIsActive=function() {
+		me._close_info11.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -50697,7 +50516,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info13.logicBlock_visible = function() {
+		me._close_info11.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -50720,38 +50539,38 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info13.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info13.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info13.style.transition='';
-				if (me._close_info13.ggCurrentLogicStateVisible == 0) {
-					me._close_info13.style.visibility="hidden";
-					me._close_info13.ggVisible=false;
+			if (me._close_info11.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info11.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info11.style.transition='';
+				if (me._close_info11.ggCurrentLogicStateVisible == 0) {
+					me._close_info11.style.visibility="hidden";
+					me._close_info11.ggVisible=false;
 				}
-				else if (me._close_info13.ggCurrentLogicStateVisible == 1) {
-					me._close_info13.style.visibility=(Number(me._close_info13.style.opacity)>0||!me._close_info13.style.opacity)?'inherit':'hidden';
-					me._close_info13.ggVisible=true;
+				else if (me._close_info11.ggCurrentLogicStateVisible == 1) {
+					me._close_info11.style.visibility=(Number(me._close_info11.style.opacity)>0||!me._close_info11.style.opacity)?'inherit':'hidden';
+					me._close_info11.ggVisible=true;
 				}
-				else if (me._close_info13.ggCurrentLogicStateVisible == 2) {
-					me._close_info13.style.visibility="hidden";
-					me._close_info13.ggVisible=false;
+				else if (me._close_info11.ggCurrentLogicStateVisible == 2) {
+					me._close_info11.style.visibility="hidden";
+					me._close_info11.ggVisible=false;
 				}
 				else {
-					me._close_info13.style.visibility=(Number(me._close_info13.style.opacity)>0||!me._close_info13.style.opacity)?'inherit':'hidden';
-					me._close_info13.ggVisible=true;
+					me._close_info11.style.visibility=(Number(me._close_info11.style.opacity)>0||!me._close_info11.style.opacity)?'inherit':'hidden';
+					me._close_info11.ggVisible=true;
 				}
 			}
 		}
-		me._close_info13.logicBlock_visible();
-		me._close_info13.ggUpdatePosition=function (useTransition) {
+		me._close_info11.logicBlock_visible();
+		me._close_info11.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_13.appendChild(me._close_info13);
-		el=me._product_name13=document.createElement('div');
-		els=me._product_name13__text=document.createElement('div');
+		me._background_13.appendChild(me._close_info11);
+		el=me._product_name11=document.createElement('div');
+		els=me._product_name11__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
 		el.ggDx=0;
-		el.ggDy=0;
+		el.ggDy=-1;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_text tooltip";
@@ -50762,7 +50581,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='height : 80px;';
 		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((80px + 0px) / 2) + 0px);';
+		hs+='top : calc(50% - ((80px + 0px) / 2) - 1px);';
 		hs+='visibility : inherit;';
 		hs+='width : 200px;';
 		hs+='pointer-events:auto;';
@@ -50779,18 +50598,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name13.ggUpdateText=function() {
+		me._product_name11.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Signature hardware\nUndermount Single Basin Fireclay KitchenSink", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HARDWARE<\/strong><br \/>\nUndermount Single Basin Fireclay KitchenSink<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name13.ggUpdateText();
+		me._product_name11.ggUpdateText();
 		el.appendChild(els);
-		me._product_name13.ggIsActive=function() {
+		me._product_name11.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -50802,13 +50621,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name13.ggUpdatePosition=function (useTransition) {
+		me._product_name11.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_13.appendChild(me._product_name13);
-		el=me._product_image13=document.createElement('div');
-		els=me._product_image13__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image13';
-		hs=basePath + 'images/product_image13.png';
+		me._background_13.appendChild(me._product_name11);
+		el=me._product_image11=document.createElement('div');
+		els=me._product_image11__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image11';
+		hs=basePath + 'images/product_image11.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -50836,7 +50655,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image13.ggIsActive=function() {
+		me._product_image11.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -50848,7 +50667,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image13.logicBlock_size = function() {
+		me._product_image11.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -50866,40 +50685,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image13.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image13.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image13.style.transition='width 0s, height 0s';
-				if (me._product_image13.ggCurrentLogicStateSize == 0) {
-					me._product_image13.style.width='400px';
-					me._product_image13.style.height='400px';
-					me._product_image13.style.left = 'calc(50% - (400px / 2))';
-					me._product_image13.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image13);
+			if (me._product_image11.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image11.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image11.style.transition='width 0s, height 0s';
+				if (me._product_image11.ggCurrentLogicStateSize == 0) {
+					me._product_image11.style.width='400px';
+					me._product_image11.style.height='400px';
+					me._product_image11.style.left = 'calc(50% - (400px / 2))';
+					me._product_image11.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image11);
 				}
-				else if (me._product_image13.ggCurrentLogicStateSize == 1) {
-					me._product_image13.style.width='240px';
-					me._product_image13.style.height='240px';
-					me._product_image13.style.left = 'calc(50% - (240px / 2))';
-					me._product_image13.style.top = 'calc(50% - (240px / 2))';
-					skin.updateSize(me._product_image13);
+				else if (me._product_image11.ggCurrentLogicStateSize == 1) {
+					me._product_image11.style.width='240px';
+					me._product_image11.style.height='240px';
+					me._product_image11.style.left = 'calc(50% - (240px / 2))';
+					me._product_image11.style.top = 'calc(50% - (240px / 2))';
+					skin.updateSize(me._product_image11);
 				}
 				else {
-					me._product_image13.style.width='400px';
-					me._product_image13.style.height='400px';
-					me._product_image13.style.left = 'calc(50% - (400px / 2))';
-					me._product_image13.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image13);
+					me._product_image11.style.width='400px';
+					me._product_image11.style.height='400px';
+					me._product_image11.style.left = 'calc(50% - (400px / 2))';
+					me._product_image11.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image11);
 				}
 			}
 		}
-		me._product_image13.logicBlock_size();
-		me._product_image13.ggUpdatePosition=function (useTransition) {
+		me._product_image11.logicBlock_size();
+		me._product_image11.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_13.appendChild(me._product_image13);
+		me._background_13.appendChild(me._product_image11);
 		me._single_basin_fireclay_kitchensink.appendChild(me._background_13);
-		el=me._info_ob13=document.createElement('div');
-		els=me._info_ob13__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob13';
+		el=me._info_ob11=document.createElement('div');
+		els=me._info_ob11__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob11';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -50938,7 +50757,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob13.ggIsActive=function() {
+		me._info_ob11.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -50950,7 +50769,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob13.logicBlock_size = function() {
+		me._info_ob11.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -50968,34 +50787,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob13.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob13.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob13.ggCurrentLogicStateSize == 0) {
-					me._info_ob13.style.width='40px';
-					me._info_ob13.style.height='40px';
-					me._info_ob13.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob13.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob13);
+			if (me._info_ob11.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob11.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob11.ggCurrentLogicStateSize == 0) {
+					me._info_ob11.style.width='40px';
+					me._info_ob11.style.height='40px';
+					me._info_ob11.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob11.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob11);
 				}
-				else if (me._info_ob13.ggCurrentLogicStateSize == 1) {
-					me._info_ob13.style.width='30px';
-					me._info_ob13.style.height='30px';
-					me._info_ob13.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob13.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob13);
+				else if (me._info_ob11.ggCurrentLogicStateSize == 1) {
+					me._info_ob11.style.width='30px';
+					me._info_ob11.style.height='30px';
+					me._info_ob11.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob11.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob11);
 				}
 				else {
-					me._info_ob13.style.width='40px';
-					me._info_ob13.style.height='40px';
-					me._info_ob13.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob13.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob13);
+					me._info_ob11.style.width='40px';
+					me._info_ob11.style.height='40px';
+					me._info_ob11.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob11.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob11);
 				}
 			}
 		}
-		me._info_ob13.logicBlock_size();
-		me._info_ob13.logicBlock_scaling = function() {
+		me._info_ob11.logicBlock_size();
+		me._info_ob11.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['single_basin_fireclay_kitchensink'] == true))
@@ -51006,25 +50825,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob13.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob13.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob13.ggCurrentLogicStateScaling == 0) {
-					me._info_ob13.ggParameter.sx = 1.3;
-					me._info_ob13.ggParameter.sy = 1.3;
-					me._info_ob13.style.transform=parameterToTransform(me._info_ob13.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob13);}, 850);
+			if (me._info_ob11.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob11.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob11.ggCurrentLogicStateScaling == 0) {
+					me._info_ob11.ggParameter.sx = 1.3;
+					me._info_ob11.ggParameter.sy = 1.3;
+					me._info_ob11.style.transform=parameterToTransform(me._info_ob11.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob11);}, 850);
 				}
 				else {
-					me._info_ob13.ggParameter.sx = 1;
-					me._info_ob13.ggParameter.sy = 1;
-					me._info_ob13.style.transform=parameterToTransform(me._info_ob13.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob13);}, 850);
+					me._info_ob11.ggParameter.sx = 1;
+					me._info_ob11.ggParameter.sy = 1;
+					me._info_ob11.style.transform=parameterToTransform(me._info_ob11.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob11);}, 850);
 				}
 			}
 		}
-		me._info_ob13.logicBlock_scaling();
-		me._info_ob13.logicBlock_visible = function() {
+		me._info_ob11.logicBlock_scaling();
+		me._info_ob11.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("13")))
@@ -51041,25 +50860,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob13.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob13.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob13.ggCurrentLogicStateVisible == 0) {
-					me._info_ob13.style.visibility=(Number(me._info_ob13.style.opacity)>0||!me._info_ob13.style.opacity)?'inherit':'hidden';
-					me._info_ob13.ggVisible=true;
+			if (me._info_ob11.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob11.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob11.ggCurrentLogicStateVisible == 0) {
+					me._info_ob11.style.visibility=(Number(me._info_ob11.style.opacity)>0||!me._info_ob11.style.opacity)?'inherit':'hidden';
+					me._info_ob11.ggVisible=true;
 				}
-				else if (me._info_ob13.ggCurrentLogicStateVisible == 1) {
-					me._info_ob13.style.visibility="hidden";
-					me._info_ob13.ggVisible=false;
+				else if (me._info_ob11.ggCurrentLogicStateVisible == 1) {
+					me._info_ob11.style.visibility="hidden";
+					me._info_ob11.ggVisible=false;
 				}
 				else {
-					me._info_ob13.style.visibility=(Number(me._info_ob13.style.opacity)>0||!me._info_ob13.style.opacity)?'inherit':'hidden';
-					me._info_ob13.ggVisible=true;
+					me._info_ob11.style.visibility=(Number(me._info_ob11.style.opacity)>0||!me._info_ob11.style.opacity)?'inherit':'hidden';
+					me._info_ob11.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob13.logicBlock_visible();
-		me._info_ob13.onclick=function (e) {
+		me._info_ob11.logicBlock_visible();
+		me._info_ob11.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_13.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -51147,19 +50966,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("13.00"));
-			me._info_ob13.style.transition='none';
-			me._info_ob13.style.visibility='hidden';
-			me._info_ob13.ggVisible=false;
-			me._info_cb13.style.transition='none';
-			me._info_cb13.style.visibility=(Number(me._info_cb13.style.opacity)>0||!me._info_cb13.style.opacity)?'inherit':'hidden';
-			me._info_cb13.ggVisible=true;
+			me._info_ob11.style.transition='none';
+			me._info_ob11.style.visibility='hidden';
+			me._info_ob11.ggVisible=false;
+			me._info_cb11.style.transition='none';
+			me._info_cb11.style.visibility=(Number(me._info_cb11.style.opacity)>0||!me._info_cb11.style.opacity)?'inherit':'hidden';
+			me._info_cb11.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob13.ggUpdatePosition=function (useTransition) {
+		me._info_ob11.ggUpdatePosition=function (useTransition) {
 		}
-		me._single_basin_fireclay_kitchensink.appendChild(me._info_ob13);
-		el=me._info_cb13=document.createElement('div');
-		els=me._info_cb13__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb13';
+		me._single_basin_fireclay_kitchensink.appendChild(me._info_ob11);
+		el=me._info_cb11=document.createElement('div');
+		els=me._info_cb11__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb11';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -51199,7 +51023,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb13.ggIsActive=function() {
+		me._info_cb11.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -51211,7 +51035,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb13.logicBlock_size = function() {
+		me._info_cb11.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -51229,34 +51053,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb13.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb13.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb13.ggCurrentLogicStateSize == 0) {
-					me._info_cb13.style.width='40px';
-					me._info_cb13.style.height='40px';
-					me._info_cb13.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb13.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb13);
+			if (me._info_cb11.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb11.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb11.ggCurrentLogicStateSize == 0) {
+					me._info_cb11.style.width='40px';
+					me._info_cb11.style.height='40px';
+					me._info_cb11.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb11.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb11);
 				}
-				else if (me._info_cb13.ggCurrentLogicStateSize == 1) {
-					me._info_cb13.style.width='30px';
-					me._info_cb13.style.height='30px';
-					me._info_cb13.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb13.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb13);
+				else if (me._info_cb11.ggCurrentLogicStateSize == 1) {
+					me._info_cb11.style.width='30px';
+					me._info_cb11.style.height='30px';
+					me._info_cb11.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb11.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb11);
 				}
 				else {
-					me._info_cb13.style.width='40px';
-					me._info_cb13.style.height='40px';
-					me._info_cb13.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb13.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb13);
+					me._info_cb11.style.width='40px';
+					me._info_cb11.style.height='40px';
+					me._info_cb11.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb11.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb11);
 				}
 			}
 		}
-		me._info_cb13.logicBlock_size();
-		me._info_cb13.logicBlock_scaling = function() {
+		me._info_cb11.logicBlock_size();
+		me._info_cb11.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['single_basin_fireclay_kitchensink'] == true))
@@ -51267,25 +51091,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb13.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb13.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb13.ggCurrentLogicStateScaling == 0) {
-					me._info_cb13.ggParameter.sx = 1.3;
-					me._info_cb13.ggParameter.sy = 1.3;
-					me._info_cb13.style.transform=parameterToTransform(me._info_cb13.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb13);}, 850);
+			if (me._info_cb11.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb11.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb11.ggCurrentLogicStateScaling == 0) {
+					me._info_cb11.ggParameter.sx = 1.3;
+					me._info_cb11.ggParameter.sy = 1.3;
+					me._info_cb11.style.transform=parameterToTransform(me._info_cb11.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb11);}, 850);
 				}
 				else {
-					me._info_cb13.ggParameter.sx = 1;
-					me._info_cb13.ggParameter.sy = 1;
-					me._info_cb13.style.transform=parameterToTransform(me._info_cb13.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb13);}, 850);
+					me._info_cb11.ggParameter.sx = 1;
+					me._info_cb11.ggParameter.sy = 1;
+					me._info_cb11.style.transform=parameterToTransform(me._info_cb11.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb11);}, 850);
 				}
 			}
 		}
-		me._info_cb13.logicBlock_scaling();
-		me._info_cb13.logicBlock_visible = function() {
+		me._info_cb11.logicBlock_scaling();
+		me._info_cb11.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("13")))
@@ -51302,93 +51126,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb13.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb13.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb13.ggCurrentLogicStateVisible == 0) {
-					me._info_cb13.style.visibility=(Number(me._info_cb13.style.opacity)>0||!me._info_cb13.style.opacity)?'inherit':'hidden';
-					me._info_cb13.ggVisible=true;
+			if (me._info_cb11.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb11.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb11.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb11.ggCurrentLogicStateVisible == 0) {
+					me._info_cb11.style.visibility=(Number(me._info_cb11.style.opacity)>0||!me._info_cb11.style.opacity)?'inherit':'hidden';
+					me._info_cb11.ggVisible=true;
 				}
-				else if (me._info_cb13.ggCurrentLogicStateVisible == 1) {
-					me._info_cb13.style.visibility="hidden";
-					me._info_cb13.ggVisible=false;
+				else if (me._info_cb11.ggCurrentLogicStateVisible == 1) {
+					me._info_cb11.style.visibility="hidden";
+					me._info_cb11.ggVisible=false;
 				}
 				else {
-					me._info_cb13.style.visibility="hidden";
-					me._info_cb13.ggVisible=false;
+					me._info_cb11.style.visibility="hidden";
+					me._info_cb11.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb13.logicBlock_visible();
-		me._info_cb13.onclick=function (e) {
+		me._info_cb11.logicBlock_visible();
+		me._info_cb11.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb13.style.transition='none';
-			me._info_cb13.style.visibility='hidden';
-			me._info_cb13.ggVisible=false;
-			me._info_ob13.style.transition='none';
-			me._info_ob13.style.visibility=(Number(me._info_ob13.style.opacity)>0||!me._info_ob13.style.opacity)?'inherit':'hidden';
-			me._info_ob13.ggVisible=true;
+			me._info_cb11.style.transition='none';
+			me._info_cb11.style.visibility='hidden';
+			me._info_cb11.ggVisible=false;
+			me._info_ob11.style.transition='none';
+			me._info_ob11.style.visibility=(Number(me._info_ob11.style.opacity)>0||!me._info_ob11.style.opacity)?'inherit':'hidden';
+			me._info_ob11.ggVisible=true;
 		}
-		me._info_cb13.ggUpdatePosition=function (useTransition) {
+		me._info_cb11.ggUpdatePosition=function (useTransition) {
 		}
-		me._single_basin_fireclay_kitchensink.appendChild(me._info_cb13);
+		me._single_basin_fireclay_kitchensink.appendChild(me._info_cb11);
 		me._single_basin_fireclay_kitchensink.logicBlock_visible();
 		me.elementMouseOver['single_basin_fireclay_kitchensink']=false;
 		me._background_13.logicBlock_size();
 		me._background_13.logicBlock_alpha();
-		me._close_info13.logicBlock_visible();
-		me._product_image13.logicBlock_size();
-		me._info_ob13.logicBlock_size();
-		me._info_ob13.logicBlock_scaling();
-		me._info_ob13.logicBlock_visible();
-		me._info_cb13.logicBlock_size();
-		me._info_cb13.logicBlock_scaling();
-		me._info_cb13.logicBlock_visible();
+		me._close_info11.logicBlock_visible();
+		me._product_image11.logicBlock_size();
+		me._info_ob11.logicBlock_size();
+		me._info_ob11.logicBlock_scaling();
+		me._info_ob11.logicBlock_visible();
+		me._info_cb11.logicBlock_size();
+		me._info_cb11.logicBlock_scaling();
+		me._info_cb11.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._single_basin_fireclay_kitchensink.logicBlock_visible();
 				me._background_13.logicBlock_size();
 				me._background_13.logicBlock_alpha();
-				me._close_info13.logicBlock_visible();
-				me._product_image13.logicBlock_size();
-				me._info_ob13.logicBlock_size();
-				me._info_ob13.logicBlock_visible();
-				me._info_cb13.logicBlock_size();
-				me._info_cb13.logicBlock_visible();
+				me._close_info11.logicBlock_visible();
+				me._product_image11.logicBlock_size();
+				me._info_ob11.logicBlock_size();
+				me._info_ob11.logicBlock_visible();
+				me._info_cb11.logicBlock_size();
+				me._info_cb11.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._single_basin_fireclay_kitchensink.logicBlock_visible();
 				me._background_13.logicBlock_size();
 				me._background_13.logicBlock_alpha();
-				me._close_info13.logicBlock_visible();
-				me._product_image13.logicBlock_size();
-				me._info_ob13.logicBlock_size();
-				me._info_ob13.logicBlock_visible();
-				me._info_cb13.logicBlock_size();
-				me._info_cb13.logicBlock_visible();
+				me._close_info11.logicBlock_visible();
+				me._product_image11.logicBlock_size();
+				me._info_ob11.logicBlock_size();
+				me._info_ob11.logicBlock_visible();
+				me._info_cb11.logicBlock_size();
+				me._info_cb11.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_13.logicBlock_size();
-				me._close_info13.logicBlock_visible();
-				me._product_image13.logicBlock_size();
-				me._info_ob13.logicBlock_size();
-				me._info_cb13.logicBlock_size();
+				me._close_info11.logicBlock_visible();
+				me._product_image11.logicBlock_size();
+				me._info_ob11.logicBlock_size();
+				me._info_cb11.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_13.logicBlock_alpha();
-				me._info_ob13.logicBlock_visible();
-				me._info_cb13.logicBlock_visible();
+				me._info_ob11.logicBlock_visible();
+				me._info_cb11.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info13.logicBlock_visible();
+				me._close_info11.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._single_basin_fireclay_kitchensink.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_13.logicBlock_size();
-				me._product_image13.logicBlock_size();
-				me._info_ob13.logicBlock_size();
-				me._info_cb13.logicBlock_size();
+				me._product_image11.logicBlock_size();
+				me._info_ob11.logicBlock_size();
+				me._info_cb11.logicBlock_size();
 			};
 			me.__div = me._single_basin_fireclay_kitchensink;
 	};
@@ -51482,15 +51306,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kholer_purist_single_hole_bathroom_faucet.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kholer_purist_single_hole_bathroom_faucet']=true;
-			me._info_ob14.logicBlock_scaling();
-			me._info_cb14.logicBlock_scaling();
+			me._info_ob12.logicBlock_scaling();
+			me._info_cb12.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kholer_purist_single_hole_bathroom_faucet.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kholer_purist_single_hole_bathroom_faucet']=false;
-			me._info_ob14.logicBlock_scaling();
-			me._info_cb14.logicBlock_scaling();
+			me._info_ob12.logicBlock_scaling();
+			me._info_cb12.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kholer_purist_single_hole_bathroom_faucet.ggUpdatePosition=function (useTransition) {
@@ -51607,8 +51431,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_14.logicBlock_alpha();
 		me._background_14.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info14=document.createElement('div');
-		els=me._close_info14__text=document.createElement('div');
+		el=me._close_info12=document.createElement('div');
+		els=me._close_info12__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -51641,7 +51465,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info14.ggUpdateText=function() {
+		me._close_info12.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -51650,9 +51474,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info14.ggUpdateText();
+		me._close_info12.ggUpdateText();
 		el.appendChild(els);
-		me._close_info14.ggIsActive=function() {
+		me._close_info12.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -51664,7 +51488,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info14.logicBlock_visible = function() {
+		me._close_info12.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -51687,33 +51511,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info14.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info14.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info14.style.transition='';
-				if (me._close_info14.ggCurrentLogicStateVisible == 0) {
-					me._close_info14.style.visibility="hidden";
-					me._close_info14.ggVisible=false;
+			if (me._close_info12.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info12.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info12.style.transition='';
+				if (me._close_info12.ggCurrentLogicStateVisible == 0) {
+					me._close_info12.style.visibility="hidden";
+					me._close_info12.ggVisible=false;
 				}
-				else if (me._close_info14.ggCurrentLogicStateVisible == 1) {
-					me._close_info14.style.visibility=(Number(me._close_info14.style.opacity)>0||!me._close_info14.style.opacity)?'inherit':'hidden';
-					me._close_info14.ggVisible=true;
+				else if (me._close_info12.ggCurrentLogicStateVisible == 1) {
+					me._close_info12.style.visibility=(Number(me._close_info12.style.opacity)>0||!me._close_info12.style.opacity)?'inherit':'hidden';
+					me._close_info12.ggVisible=true;
 				}
-				else if (me._close_info14.ggCurrentLogicStateVisible == 2) {
-					me._close_info14.style.visibility="hidden";
-					me._close_info14.ggVisible=false;
+				else if (me._close_info12.ggCurrentLogicStateVisible == 2) {
+					me._close_info12.style.visibility="hidden";
+					me._close_info12.ggVisible=false;
 				}
 				else {
-					me._close_info14.style.visibility=(Number(me._close_info14.style.opacity)>0||!me._close_info14.style.opacity)?'inherit':'hidden';
-					me._close_info14.ggVisible=true;
+					me._close_info12.style.visibility=(Number(me._close_info12.style.opacity)>0||!me._close_info12.style.opacity)?'inherit':'hidden';
+					me._close_info12.ggVisible=true;
 				}
 			}
 		}
-		me._close_info14.logicBlock_visible();
-		me._close_info14.ggUpdatePosition=function (useTransition) {
+		me._close_info12.logicBlock_visible();
+		me._close_info12.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_14.appendChild(me._close_info14);
-		el=me._product_name14=document.createElement('div');
-		els=me._product_name14__text=document.createElement('div');
+		me._background_14.appendChild(me._close_info12);
+		el=me._product_name12=document.createElement('div');
+		els=me._product_name12__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -51746,18 +51570,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name14.ggUpdateText=function() {
+		me._product_name12.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kholer \nPurist single hole bathroom faucet", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nPurist single hole bathroom faucet<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name14.ggUpdateText();
+		me._product_name12.ggUpdateText();
 		el.appendChild(els);
-		me._product_name14.ggIsActive=function() {
+		me._product_name12.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -51769,13 +51593,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name14.ggUpdatePosition=function (useTransition) {
+		me._product_name12.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_14.appendChild(me._product_name14);
-		el=me._product_image14=document.createElement('div');
-		els=me._product_image14__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image14';
-		hs=basePath + 'images/product_image14.png';
+		me._background_14.appendChild(me._product_name12);
+		el=me._product_image12=document.createElement('div');
+		els=me._product_image12__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image12';
+		hs=basePath + 'images/product_image12.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -51804,7 +51628,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image14.ggIsActive=function() {
+		me._product_image12.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -51816,7 +51640,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image14.logicBlock_size = function() {
+		me._product_image12.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -51834,40 +51658,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image14.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image14.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image14.style.transition='width 0s, height 0s';
-				if (me._product_image14.ggCurrentLogicStateSize == 0) {
-					me._product_image14.style.width='460px';
-					me._product_image14.style.height='460px';
-					me._product_image14.style.left = 'calc(50% - (460px / 2))';
-					me._product_image14.style.top = 'calc(50% - (460px / 2))';
-					skin.updateSize(me._product_image14);
+			if (me._product_image12.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image12.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image12.style.transition='width 0s, height 0s';
+				if (me._product_image12.ggCurrentLogicStateSize == 0) {
+					me._product_image12.style.width='460px';
+					me._product_image12.style.height='460px';
+					me._product_image12.style.left = 'calc(50% - (460px / 2))';
+					me._product_image12.style.top = 'calc(50% - (460px / 2))';
+					skin.updateSize(me._product_image12);
 				}
-				else if (me._product_image14.ggCurrentLogicStateSize == 1) {
-					me._product_image14.style.width='260px';
-					me._product_image14.style.height='260px';
-					me._product_image14.style.left = 'calc(50% - (260px / 2))';
-					me._product_image14.style.top = 'calc(50% - (260px / 2))';
-					skin.updateSize(me._product_image14);
+				else if (me._product_image12.ggCurrentLogicStateSize == 1) {
+					me._product_image12.style.width='260px';
+					me._product_image12.style.height='260px';
+					me._product_image12.style.left = 'calc(50% - (260px / 2))';
+					me._product_image12.style.top = 'calc(50% - (260px / 2))';
+					skin.updateSize(me._product_image12);
 				}
 				else {
-					me._product_image14.style.width='460px';
-					me._product_image14.style.height='460px';
-					me._product_image14.style.left = 'calc(50% - (460px / 2))';
-					me._product_image14.style.top = 'calc(50% - (460px / 2))';
-					skin.updateSize(me._product_image14);
+					me._product_image12.style.width='460px';
+					me._product_image12.style.height='460px';
+					me._product_image12.style.left = 'calc(50% - (460px / 2))';
+					me._product_image12.style.top = 'calc(50% - (460px / 2))';
+					skin.updateSize(me._product_image12);
 				}
 			}
 		}
-		me._product_image14.logicBlock_size();
-		me._product_image14.ggUpdatePosition=function (useTransition) {
+		me._product_image12.logicBlock_size();
+		me._product_image12.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_14.appendChild(me._product_image14);
+		me._background_14.appendChild(me._product_image12);
 		me._kholer_purist_single_hole_bathroom_faucet.appendChild(me._background_14);
-		el=me._info_ob14=document.createElement('div');
-		els=me._info_ob14__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob14';
+		el=me._info_ob12=document.createElement('div');
+		els=me._info_ob12__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob12';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -51906,7 +51730,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob14.ggIsActive=function() {
+		me._info_ob12.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -51918,7 +51742,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob14.logicBlock_size = function() {
+		me._info_ob12.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -51936,34 +51760,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob14.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob14.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob14.ggCurrentLogicStateSize == 0) {
-					me._info_ob14.style.width='40px';
-					me._info_ob14.style.height='40px';
-					me._info_ob14.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob14.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob14);
+			if (me._info_ob12.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob12.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob12.ggCurrentLogicStateSize == 0) {
+					me._info_ob12.style.width='40px';
+					me._info_ob12.style.height='40px';
+					me._info_ob12.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob12.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob12);
 				}
-				else if (me._info_ob14.ggCurrentLogicStateSize == 1) {
-					me._info_ob14.style.width='30px';
-					me._info_ob14.style.height='30px';
-					me._info_ob14.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob14.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob14);
+				else if (me._info_ob12.ggCurrentLogicStateSize == 1) {
+					me._info_ob12.style.width='30px';
+					me._info_ob12.style.height='30px';
+					me._info_ob12.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob12.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob12);
 				}
 				else {
-					me._info_ob14.style.width='40px';
-					me._info_ob14.style.height='40px';
-					me._info_ob14.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob14.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob14);
+					me._info_ob12.style.width='40px';
+					me._info_ob12.style.height='40px';
+					me._info_ob12.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob12.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob12);
 				}
 			}
 		}
-		me._info_ob14.logicBlock_size();
-		me._info_ob14.logicBlock_scaling = function() {
+		me._info_ob12.logicBlock_size();
+		me._info_ob12.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kholer_purist_single_hole_bathroom_faucet'] == true))
@@ -51974,25 +51798,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob14.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob14.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob14.ggCurrentLogicStateScaling == 0) {
-					me._info_ob14.ggParameter.sx = 1.3;
-					me._info_ob14.ggParameter.sy = 1.3;
-					me._info_ob14.style.transform=parameterToTransform(me._info_ob14.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob14);}, 850);
+			if (me._info_ob12.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob12.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob12.ggCurrentLogicStateScaling == 0) {
+					me._info_ob12.ggParameter.sx = 1.3;
+					me._info_ob12.ggParameter.sy = 1.3;
+					me._info_ob12.style.transform=parameterToTransform(me._info_ob12.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob12);}, 850);
 				}
 				else {
-					me._info_ob14.ggParameter.sx = 1;
-					me._info_ob14.ggParameter.sy = 1;
-					me._info_ob14.style.transform=parameterToTransform(me._info_ob14.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob14);}, 850);
+					me._info_ob12.ggParameter.sx = 1;
+					me._info_ob12.ggParameter.sy = 1;
+					me._info_ob12.style.transform=parameterToTransform(me._info_ob12.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob12);}, 850);
 				}
 			}
 		}
-		me._info_ob14.logicBlock_scaling();
-		me._info_ob14.logicBlock_visible = function() {
+		me._info_ob12.logicBlock_scaling();
+		me._info_ob12.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("14")))
@@ -52009,25 +51833,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob14.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob14.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob14.ggCurrentLogicStateVisible == 0) {
-					me._info_ob14.style.visibility=(Number(me._info_ob14.style.opacity)>0||!me._info_ob14.style.opacity)?'inherit':'hidden';
-					me._info_ob14.ggVisible=true;
+			if (me._info_ob12.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob12.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob12.ggCurrentLogicStateVisible == 0) {
+					me._info_ob12.style.visibility=(Number(me._info_ob12.style.opacity)>0||!me._info_ob12.style.opacity)?'inherit':'hidden';
+					me._info_ob12.ggVisible=true;
 				}
-				else if (me._info_ob14.ggCurrentLogicStateVisible == 1) {
-					me._info_ob14.style.visibility="hidden";
-					me._info_ob14.ggVisible=false;
+				else if (me._info_ob12.ggCurrentLogicStateVisible == 1) {
+					me._info_ob12.style.visibility="hidden";
+					me._info_ob12.ggVisible=false;
 				}
 				else {
-					me._info_ob14.style.visibility=(Number(me._info_ob14.style.opacity)>0||!me._info_ob14.style.opacity)?'inherit':'hidden';
-					me._info_ob14.ggVisible=true;
+					me._info_ob12.style.visibility=(Number(me._info_ob12.style.opacity)>0||!me._info_ob12.style.opacity)?'inherit':'hidden';
+					me._info_ob12.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob14.logicBlock_visible();
-		me._info_ob14.onclick=function (e) {
+		me._info_ob12.logicBlock_visible();
+		me._info_ob12.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_14.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -52115,19 +51939,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("14.00"));
-			me._info_ob14.style.transition='none';
-			me._info_ob14.style.visibility='hidden';
-			me._info_ob14.ggVisible=false;
-			me._info_cb14.style.transition='none';
-			me._info_cb14.style.visibility=(Number(me._info_cb14.style.opacity)>0||!me._info_cb14.style.opacity)?'inherit':'hidden';
-			me._info_cb14.ggVisible=true;
+			me._info_ob12.style.transition='none';
+			me._info_ob12.style.visibility='hidden';
+			me._info_ob12.ggVisible=false;
+			me._info_cb12.style.transition='none';
+			me._info_cb12.style.visibility=(Number(me._info_cb12.style.opacity)>0||!me._info_cb12.style.opacity)?'inherit':'hidden';
+			me._info_cb12.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob14.ggUpdatePosition=function (useTransition) {
+		me._info_ob12.ggUpdatePosition=function (useTransition) {
 		}
-		me._kholer_purist_single_hole_bathroom_faucet.appendChild(me._info_ob14);
-		el=me._info_cb14=document.createElement('div');
-		els=me._info_cb14__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb14';
+		me._kholer_purist_single_hole_bathroom_faucet.appendChild(me._info_ob12);
+		el=me._info_cb12=document.createElement('div');
+		els=me._info_cb12__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb12';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -52167,7 +51996,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb14.ggIsActive=function() {
+		me._info_cb12.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -52179,7 +52008,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb14.logicBlock_size = function() {
+		me._info_cb12.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -52197,34 +52026,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb14.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb14.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb14.ggCurrentLogicStateSize == 0) {
-					me._info_cb14.style.width='40px';
-					me._info_cb14.style.height='40px';
-					me._info_cb14.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb14.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb14);
+			if (me._info_cb12.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb12.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb12.ggCurrentLogicStateSize == 0) {
+					me._info_cb12.style.width='40px';
+					me._info_cb12.style.height='40px';
+					me._info_cb12.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb12.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb12);
 				}
-				else if (me._info_cb14.ggCurrentLogicStateSize == 1) {
-					me._info_cb14.style.width='30px';
-					me._info_cb14.style.height='30px';
-					me._info_cb14.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb14.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb14);
+				else if (me._info_cb12.ggCurrentLogicStateSize == 1) {
+					me._info_cb12.style.width='30px';
+					me._info_cb12.style.height='30px';
+					me._info_cb12.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb12.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb12);
 				}
 				else {
-					me._info_cb14.style.width='40px';
-					me._info_cb14.style.height='40px';
-					me._info_cb14.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb14.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb14);
+					me._info_cb12.style.width='40px';
+					me._info_cb12.style.height='40px';
+					me._info_cb12.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb12.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb12);
 				}
 			}
 		}
-		me._info_cb14.logicBlock_size();
-		me._info_cb14.logicBlock_scaling = function() {
+		me._info_cb12.logicBlock_size();
+		me._info_cb12.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kholer_purist_single_hole_bathroom_faucet'] == true))
@@ -52235,25 +52064,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb14.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb14.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb14.ggCurrentLogicStateScaling == 0) {
-					me._info_cb14.ggParameter.sx = 1.3;
-					me._info_cb14.ggParameter.sy = 1.3;
-					me._info_cb14.style.transform=parameterToTransform(me._info_cb14.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb14);}, 850);
+			if (me._info_cb12.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb12.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb12.ggCurrentLogicStateScaling == 0) {
+					me._info_cb12.ggParameter.sx = 1.3;
+					me._info_cb12.ggParameter.sy = 1.3;
+					me._info_cb12.style.transform=parameterToTransform(me._info_cb12.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb12);}, 850);
 				}
 				else {
-					me._info_cb14.ggParameter.sx = 1;
-					me._info_cb14.ggParameter.sy = 1;
-					me._info_cb14.style.transform=parameterToTransform(me._info_cb14.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb14);}, 850);
+					me._info_cb12.ggParameter.sx = 1;
+					me._info_cb12.ggParameter.sy = 1;
+					me._info_cb12.style.transform=parameterToTransform(me._info_cb12.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb12);}, 850);
 				}
 			}
 		}
-		me._info_cb14.logicBlock_scaling();
-		me._info_cb14.logicBlock_visible = function() {
+		me._info_cb12.logicBlock_scaling();
+		me._info_cb12.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("14")))
@@ -52270,93 +52099,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb14.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb14.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb14.ggCurrentLogicStateVisible == 0) {
-					me._info_cb14.style.visibility=(Number(me._info_cb14.style.opacity)>0||!me._info_cb14.style.opacity)?'inherit':'hidden';
-					me._info_cb14.ggVisible=true;
+			if (me._info_cb12.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb12.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb12.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb12.ggCurrentLogicStateVisible == 0) {
+					me._info_cb12.style.visibility=(Number(me._info_cb12.style.opacity)>0||!me._info_cb12.style.opacity)?'inherit':'hidden';
+					me._info_cb12.ggVisible=true;
 				}
-				else if (me._info_cb14.ggCurrentLogicStateVisible == 1) {
-					me._info_cb14.style.visibility="hidden";
-					me._info_cb14.ggVisible=false;
+				else if (me._info_cb12.ggCurrentLogicStateVisible == 1) {
+					me._info_cb12.style.visibility="hidden";
+					me._info_cb12.ggVisible=false;
 				}
 				else {
-					me._info_cb14.style.visibility="hidden";
-					me._info_cb14.ggVisible=false;
+					me._info_cb12.style.visibility="hidden";
+					me._info_cb12.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb14.logicBlock_visible();
-		me._info_cb14.onclick=function (e) {
+		me._info_cb12.logicBlock_visible();
+		me._info_cb12.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb14.style.transition='none';
-			me._info_cb14.style.visibility='hidden';
-			me._info_cb14.ggVisible=false;
-			me._info_ob14.style.transition='none';
-			me._info_ob14.style.visibility=(Number(me._info_ob14.style.opacity)>0||!me._info_ob14.style.opacity)?'inherit':'hidden';
-			me._info_ob14.ggVisible=true;
+			me._info_cb12.style.transition='none';
+			me._info_cb12.style.visibility='hidden';
+			me._info_cb12.ggVisible=false;
+			me._info_ob12.style.transition='none';
+			me._info_ob12.style.visibility=(Number(me._info_ob12.style.opacity)>0||!me._info_ob12.style.opacity)?'inherit':'hidden';
+			me._info_ob12.ggVisible=true;
 		}
-		me._info_cb14.ggUpdatePosition=function (useTransition) {
+		me._info_cb12.ggUpdatePosition=function (useTransition) {
 		}
-		me._kholer_purist_single_hole_bathroom_faucet.appendChild(me._info_cb14);
+		me._kholer_purist_single_hole_bathroom_faucet.appendChild(me._info_cb12);
 		me._kholer_purist_single_hole_bathroom_faucet.logicBlock_visible();
 		me.elementMouseOver['kholer_purist_single_hole_bathroom_faucet']=false;
 		me._background_14.logicBlock_size();
 		me._background_14.logicBlock_alpha();
-		me._close_info14.logicBlock_visible();
-		me._product_image14.logicBlock_size();
-		me._info_ob14.logicBlock_size();
-		me._info_ob14.logicBlock_scaling();
-		me._info_ob14.logicBlock_visible();
-		me._info_cb14.logicBlock_size();
-		me._info_cb14.logicBlock_scaling();
-		me._info_cb14.logicBlock_visible();
+		me._close_info12.logicBlock_visible();
+		me._product_image12.logicBlock_size();
+		me._info_ob12.logicBlock_size();
+		me._info_ob12.logicBlock_scaling();
+		me._info_ob12.logicBlock_visible();
+		me._info_cb12.logicBlock_size();
+		me._info_cb12.logicBlock_scaling();
+		me._info_cb12.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kholer_purist_single_hole_bathroom_faucet.logicBlock_visible();
 				me._background_14.logicBlock_size();
 				me._background_14.logicBlock_alpha();
-				me._close_info14.logicBlock_visible();
-				me._product_image14.logicBlock_size();
-				me._info_ob14.logicBlock_size();
-				me._info_ob14.logicBlock_visible();
-				me._info_cb14.logicBlock_size();
-				me._info_cb14.logicBlock_visible();
+				me._close_info12.logicBlock_visible();
+				me._product_image12.logicBlock_size();
+				me._info_ob12.logicBlock_size();
+				me._info_ob12.logicBlock_visible();
+				me._info_cb12.logicBlock_size();
+				me._info_cb12.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kholer_purist_single_hole_bathroom_faucet.logicBlock_visible();
 				me._background_14.logicBlock_size();
 				me._background_14.logicBlock_alpha();
-				me._close_info14.logicBlock_visible();
-				me._product_image14.logicBlock_size();
-				me._info_ob14.logicBlock_size();
-				me._info_ob14.logicBlock_visible();
-				me._info_cb14.logicBlock_size();
-				me._info_cb14.logicBlock_visible();
+				me._close_info12.logicBlock_visible();
+				me._product_image12.logicBlock_size();
+				me._info_ob12.logicBlock_size();
+				me._info_ob12.logicBlock_visible();
+				me._info_cb12.logicBlock_size();
+				me._info_cb12.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_14.logicBlock_size();
-				me._close_info14.logicBlock_visible();
-				me._product_image14.logicBlock_size();
-				me._info_ob14.logicBlock_size();
-				me._info_cb14.logicBlock_size();
+				me._close_info12.logicBlock_visible();
+				me._product_image12.logicBlock_size();
+				me._info_ob12.logicBlock_size();
+				me._info_cb12.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_14.logicBlock_alpha();
-				me._info_ob14.logicBlock_visible();
-				me._info_cb14.logicBlock_visible();
+				me._info_ob12.logicBlock_visible();
+				me._info_cb12.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info14.logicBlock_visible();
+				me._close_info12.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kholer_purist_single_hole_bathroom_faucet.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_14.logicBlock_size();
-				me._product_image14.logicBlock_size();
-				me._info_ob14.logicBlock_size();
-				me._info_cb14.logicBlock_size();
+				me._product_image12.logicBlock_size();
+				me._info_ob12.logicBlock_size();
+				me._info_cb12.logicBlock_size();
 			};
 			me.__div = me._kholer_purist_single_hole_bathroom_faucet;
 	};
@@ -52450,15 +52279,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kohlesingle_hole_pull_out_kitchen_faucet.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kohlesingle_hole_pull_out_kitchen_faucet']=true;
-			me._info_ob15.logicBlock_scaling();
-			me._info_cb15.logicBlock_scaling();
+			me._info_ob13.logicBlock_scaling();
+			me._info_cb13.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohlesingle_hole_pull_out_kitchen_faucet.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kohlesingle_hole_pull_out_kitchen_faucet']=false;
-			me._info_ob15.logicBlock_scaling();
-			me._info_cb15.logicBlock_scaling();
+			me._info_ob13.logicBlock_scaling();
+			me._info_cb13.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohlesingle_hole_pull_out_kitchen_faucet.ggUpdatePosition=function (useTransition) {
@@ -52575,8 +52404,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_15.logicBlock_alpha();
 		me._background_15.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info15=document.createElement('div');
-		els=me._close_info15__text=document.createElement('div');
+		el=me._close_info13=document.createElement('div');
+		els=me._close_info13__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -52609,7 +52438,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info15.ggUpdateText=function() {
+		me._close_info13.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -52618,9 +52447,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info15.ggUpdateText();
+		me._close_info13.ggUpdateText();
 		el.appendChild(els);
-		me._close_info15.ggIsActive=function() {
+		me._close_info13.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -52632,7 +52461,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info15.logicBlock_visible = function() {
+		me._close_info13.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -52655,33 +52484,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info15.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info15.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info15.style.transition='';
-				if (me._close_info15.ggCurrentLogicStateVisible == 0) {
-					me._close_info15.style.visibility="hidden";
-					me._close_info15.ggVisible=false;
+			if (me._close_info13.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info13.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info13.style.transition='';
+				if (me._close_info13.ggCurrentLogicStateVisible == 0) {
+					me._close_info13.style.visibility="hidden";
+					me._close_info13.ggVisible=false;
 				}
-				else if (me._close_info15.ggCurrentLogicStateVisible == 1) {
-					me._close_info15.style.visibility=(Number(me._close_info15.style.opacity)>0||!me._close_info15.style.opacity)?'inherit':'hidden';
-					me._close_info15.ggVisible=true;
+				else if (me._close_info13.ggCurrentLogicStateVisible == 1) {
+					me._close_info13.style.visibility=(Number(me._close_info13.style.opacity)>0||!me._close_info13.style.opacity)?'inherit':'hidden';
+					me._close_info13.ggVisible=true;
 				}
-				else if (me._close_info15.ggCurrentLogicStateVisible == 2) {
-					me._close_info15.style.visibility="hidden";
-					me._close_info15.ggVisible=false;
+				else if (me._close_info13.ggCurrentLogicStateVisible == 2) {
+					me._close_info13.style.visibility="hidden";
+					me._close_info13.ggVisible=false;
 				}
 				else {
-					me._close_info15.style.visibility=(Number(me._close_info15.style.opacity)>0||!me._close_info15.style.opacity)?'inherit':'hidden';
-					me._close_info15.ggVisible=true;
+					me._close_info13.style.visibility=(Number(me._close_info13.style.opacity)>0||!me._close_info13.style.opacity)?'inherit':'hidden';
+					me._close_info13.ggVisible=true;
 				}
 			}
 		}
-		me._close_info15.logicBlock_visible();
-		me._close_info15.ggUpdatePosition=function (useTransition) {
+		me._close_info13.logicBlock_visible();
+		me._close_info13.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_15.appendChild(me._close_info15);
-		el=me._product_name15=document.createElement('div');
-		els=me._product_name15__text=document.createElement('div');
+		me._background_15.appendChild(me._close_info13);
+		el=me._product_name13=document.createElement('div');
+		els=me._product_name13__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -52714,18 +52543,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name15.ggUpdateText=function() {
+		me._product_name13.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kohle\nSingle Hole pull out kitchen faucet", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nSingle Hole pull out kitchen faucet<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name15.ggUpdateText();
+		me._product_name13.ggUpdateText();
 		el.appendChild(els);
-		me._product_name15.ggIsActive=function() {
+		me._product_name13.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -52737,13 +52566,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name15.ggUpdatePosition=function (useTransition) {
+		me._product_name13.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_15.appendChild(me._product_name15);
-		el=me._product_image15=document.createElement('div');
-		els=me._product_image15__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image15';
-		hs=basePath + 'images/product_image15.png';
+		me._background_15.appendChild(me._product_name13);
+		el=me._product_image13=document.createElement('div');
+		els=me._product_image13__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image13';
+		hs=basePath + 'images/product_image13.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -52771,7 +52600,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image15.ggIsActive=function() {
+		me._product_image13.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -52783,7 +52612,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image15.logicBlock_size = function() {
+		me._product_image13.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -52801,40 +52630,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image15.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image15.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image15.style.transition='width 0s, height 0s';
-				if (me._product_image15.ggCurrentLogicStateSize == 0) {
-					me._product_image15.style.width='480px';
-					me._product_image15.style.height='480px';
-					me._product_image15.style.left = 'calc(50% - (480px / 2))';
-					me._product_image15.style.top = 'calc(50% - (480px / 2))';
-					skin.updateSize(me._product_image15);
+			if (me._product_image13.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image13.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image13.style.transition='width 0s, height 0s';
+				if (me._product_image13.ggCurrentLogicStateSize == 0) {
+					me._product_image13.style.width='480px';
+					me._product_image13.style.height='480px';
+					me._product_image13.style.left = 'calc(50% - (480px / 2))';
+					me._product_image13.style.top = 'calc(50% - (480px / 2))';
+					skin.updateSize(me._product_image13);
 				}
-				else if (me._product_image15.ggCurrentLogicStateSize == 1) {
-					me._product_image15.style.width='290px';
-					me._product_image15.style.height='290px';
-					me._product_image15.style.left = 'calc(50% - (290px / 2))';
-					me._product_image15.style.top = 'calc(50% - (290px / 2))';
-					skin.updateSize(me._product_image15);
+				else if (me._product_image13.ggCurrentLogicStateSize == 1) {
+					me._product_image13.style.width='290px';
+					me._product_image13.style.height='290px';
+					me._product_image13.style.left = 'calc(50% - (290px / 2))';
+					me._product_image13.style.top = 'calc(50% - (290px / 2))';
+					skin.updateSize(me._product_image13);
 				}
 				else {
-					me._product_image15.style.width='300px';
-					me._product_image15.style.height='300px';
-					me._product_image15.style.left = 'calc(50% - (300px / 2))';
-					me._product_image15.style.top = 'calc(50% - (300px / 2))';
-					skin.updateSize(me._product_image15);
+					me._product_image13.style.width='300px';
+					me._product_image13.style.height='300px';
+					me._product_image13.style.left = 'calc(50% - (300px / 2))';
+					me._product_image13.style.top = 'calc(50% - (300px / 2))';
+					skin.updateSize(me._product_image13);
 				}
 			}
 		}
-		me._product_image15.logicBlock_size();
-		me._product_image15.ggUpdatePosition=function (useTransition) {
+		me._product_image13.logicBlock_size();
+		me._product_image13.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_15.appendChild(me._product_image15);
+		me._background_15.appendChild(me._product_image13);
 		me._kohlesingle_hole_pull_out_kitchen_faucet.appendChild(me._background_15);
-		el=me._info_ob15=document.createElement('div');
-		els=me._info_ob15__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob15';
+		el=me._info_ob13=document.createElement('div');
+		els=me._info_ob13__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob13';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -52873,7 +52702,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob15.ggIsActive=function() {
+		me._info_ob13.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -52885,7 +52714,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob15.logicBlock_size = function() {
+		me._info_ob13.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -52903,34 +52732,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob15.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob15.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob15.ggCurrentLogicStateSize == 0) {
-					me._info_ob15.style.width='40px';
-					me._info_ob15.style.height='40px';
-					me._info_ob15.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob15.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob15);
+			if (me._info_ob13.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob13.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob13.ggCurrentLogicStateSize == 0) {
+					me._info_ob13.style.width='40px';
+					me._info_ob13.style.height='40px';
+					me._info_ob13.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob13.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob13);
 				}
-				else if (me._info_ob15.ggCurrentLogicStateSize == 1) {
-					me._info_ob15.style.width='30px';
-					me._info_ob15.style.height='30px';
-					me._info_ob15.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob15.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob15);
+				else if (me._info_ob13.ggCurrentLogicStateSize == 1) {
+					me._info_ob13.style.width='30px';
+					me._info_ob13.style.height='30px';
+					me._info_ob13.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob13.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob13);
 				}
 				else {
-					me._info_ob15.style.width='40px';
-					me._info_ob15.style.height='40px';
-					me._info_ob15.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob15.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob15);
+					me._info_ob13.style.width='40px';
+					me._info_ob13.style.height='40px';
+					me._info_ob13.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob13.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob13);
 				}
 			}
 		}
-		me._info_ob15.logicBlock_size();
-		me._info_ob15.logicBlock_scaling = function() {
+		me._info_ob13.logicBlock_size();
+		me._info_ob13.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohlesingle_hole_pull_out_kitchen_faucet'] == true))
@@ -52941,25 +52770,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob15.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob15.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob15.ggCurrentLogicStateScaling == 0) {
-					me._info_ob15.ggParameter.sx = 1.3;
-					me._info_ob15.ggParameter.sy = 1.3;
-					me._info_ob15.style.transform=parameterToTransform(me._info_ob15.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob15);}, 850);
+			if (me._info_ob13.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob13.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob13.ggCurrentLogicStateScaling == 0) {
+					me._info_ob13.ggParameter.sx = 1.3;
+					me._info_ob13.ggParameter.sy = 1.3;
+					me._info_ob13.style.transform=parameterToTransform(me._info_ob13.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob13);}, 850);
 				}
 				else {
-					me._info_ob15.ggParameter.sx = 1;
-					me._info_ob15.ggParameter.sy = 1;
-					me._info_ob15.style.transform=parameterToTransform(me._info_ob15.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob15);}, 850);
+					me._info_ob13.ggParameter.sx = 1;
+					me._info_ob13.ggParameter.sy = 1;
+					me._info_ob13.style.transform=parameterToTransform(me._info_ob13.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob13);}, 850);
 				}
 			}
 		}
-		me._info_ob15.logicBlock_scaling();
-		me._info_ob15.logicBlock_visible = function() {
+		me._info_ob13.logicBlock_scaling();
+		me._info_ob13.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("15")))
@@ -52976,25 +52805,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob15.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob15.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob15.ggCurrentLogicStateVisible == 0) {
-					me._info_ob15.style.visibility=(Number(me._info_ob15.style.opacity)>0||!me._info_ob15.style.opacity)?'inherit':'hidden';
-					me._info_ob15.ggVisible=true;
+			if (me._info_ob13.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob13.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob13.ggCurrentLogicStateVisible == 0) {
+					me._info_ob13.style.visibility=(Number(me._info_ob13.style.opacity)>0||!me._info_ob13.style.opacity)?'inherit':'hidden';
+					me._info_ob13.ggVisible=true;
 				}
-				else if (me._info_ob15.ggCurrentLogicStateVisible == 1) {
-					me._info_ob15.style.visibility="hidden";
-					me._info_ob15.ggVisible=false;
+				else if (me._info_ob13.ggCurrentLogicStateVisible == 1) {
+					me._info_ob13.style.visibility="hidden";
+					me._info_ob13.ggVisible=false;
 				}
 				else {
-					me._info_ob15.style.visibility=(Number(me._info_ob15.style.opacity)>0||!me._info_ob15.style.opacity)?'inherit':'hidden';
-					me._info_ob15.ggVisible=true;
+					me._info_ob13.style.visibility=(Number(me._info_ob13.style.opacity)>0||!me._info_ob13.style.opacity)?'inherit':'hidden';
+					me._info_ob13.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob15.logicBlock_visible();
-		me._info_ob15.onclick=function (e) {
+		me._info_ob13.logicBlock_visible();
+		me._info_ob13.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_15.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -53082,19 +52911,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("15.00"));
-			me._info_ob15.style.transition='none';
-			me._info_ob15.style.visibility='hidden';
-			me._info_ob15.ggVisible=false;
-			me._info_cb15.style.transition='none';
-			me._info_cb15.style.visibility=(Number(me._info_cb15.style.opacity)>0||!me._info_cb15.style.opacity)?'inherit':'hidden';
-			me._info_cb15.ggVisible=true;
+			me._info_ob13.style.transition='none';
+			me._info_ob13.style.visibility='hidden';
+			me._info_ob13.ggVisible=false;
+			me._info_cb13.style.transition='none';
+			me._info_cb13.style.visibility=(Number(me._info_cb13.style.opacity)>0||!me._info_cb13.style.opacity)?'inherit':'hidden';
+			me._info_cb13.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob15.ggUpdatePosition=function (useTransition) {
+		me._info_ob13.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohlesingle_hole_pull_out_kitchen_faucet.appendChild(me._info_ob15);
-		el=me._info_cb15=document.createElement('div');
-		els=me._info_cb15__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb15';
+		me._kohlesingle_hole_pull_out_kitchen_faucet.appendChild(me._info_ob13);
+		el=me._info_cb13=document.createElement('div');
+		els=me._info_cb13__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb13';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -53134,7 +52968,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb15.ggIsActive=function() {
+		me._info_cb13.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -53146,7 +52980,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb15.logicBlock_size = function() {
+		me._info_cb13.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -53164,34 +52998,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb15.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb15.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb15.ggCurrentLogicStateSize == 0) {
-					me._info_cb15.style.width='40px';
-					me._info_cb15.style.height='40px';
-					me._info_cb15.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb15.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb15);
+			if (me._info_cb13.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb13.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb13.ggCurrentLogicStateSize == 0) {
+					me._info_cb13.style.width='40px';
+					me._info_cb13.style.height='40px';
+					me._info_cb13.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb13.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb13);
 				}
-				else if (me._info_cb15.ggCurrentLogicStateSize == 1) {
-					me._info_cb15.style.width='30px';
-					me._info_cb15.style.height='30px';
-					me._info_cb15.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb15.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb15);
+				else if (me._info_cb13.ggCurrentLogicStateSize == 1) {
+					me._info_cb13.style.width='30px';
+					me._info_cb13.style.height='30px';
+					me._info_cb13.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb13.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb13);
 				}
 				else {
-					me._info_cb15.style.width='40px';
-					me._info_cb15.style.height='40px';
-					me._info_cb15.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb15.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb15);
+					me._info_cb13.style.width='40px';
+					me._info_cb13.style.height='40px';
+					me._info_cb13.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb13.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb13);
 				}
 			}
 		}
-		me._info_cb15.logicBlock_size();
-		me._info_cb15.logicBlock_scaling = function() {
+		me._info_cb13.logicBlock_size();
+		me._info_cb13.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohlesingle_hole_pull_out_kitchen_faucet'] == true))
@@ -53202,25 +53036,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb15.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb15.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb15.ggCurrentLogicStateScaling == 0) {
-					me._info_cb15.ggParameter.sx = 1.3;
-					me._info_cb15.ggParameter.sy = 1.3;
-					me._info_cb15.style.transform=parameterToTransform(me._info_cb15.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb15);}, 850);
+			if (me._info_cb13.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb13.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb13.ggCurrentLogicStateScaling == 0) {
+					me._info_cb13.ggParameter.sx = 1.3;
+					me._info_cb13.ggParameter.sy = 1.3;
+					me._info_cb13.style.transform=parameterToTransform(me._info_cb13.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb13);}, 850);
 				}
 				else {
-					me._info_cb15.ggParameter.sx = 1;
-					me._info_cb15.ggParameter.sy = 1;
-					me._info_cb15.style.transform=parameterToTransform(me._info_cb15.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb15);}, 850);
+					me._info_cb13.ggParameter.sx = 1;
+					me._info_cb13.ggParameter.sy = 1;
+					me._info_cb13.style.transform=parameterToTransform(me._info_cb13.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb13);}, 850);
 				}
 			}
 		}
-		me._info_cb15.logicBlock_scaling();
-		me._info_cb15.logicBlock_visible = function() {
+		me._info_cb13.logicBlock_scaling();
+		me._info_cb13.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("15")))
@@ -53237,93 +53071,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb15.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb15.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb15.ggCurrentLogicStateVisible == 0) {
-					me._info_cb15.style.visibility=(Number(me._info_cb15.style.opacity)>0||!me._info_cb15.style.opacity)?'inherit':'hidden';
-					me._info_cb15.ggVisible=true;
+			if (me._info_cb13.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb13.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb13.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb13.ggCurrentLogicStateVisible == 0) {
+					me._info_cb13.style.visibility=(Number(me._info_cb13.style.opacity)>0||!me._info_cb13.style.opacity)?'inherit':'hidden';
+					me._info_cb13.ggVisible=true;
 				}
-				else if (me._info_cb15.ggCurrentLogicStateVisible == 1) {
-					me._info_cb15.style.visibility="hidden";
-					me._info_cb15.ggVisible=false;
+				else if (me._info_cb13.ggCurrentLogicStateVisible == 1) {
+					me._info_cb13.style.visibility="hidden";
+					me._info_cb13.ggVisible=false;
 				}
 				else {
-					me._info_cb15.style.visibility="hidden";
-					me._info_cb15.ggVisible=false;
+					me._info_cb13.style.visibility="hidden";
+					me._info_cb13.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb15.logicBlock_visible();
-		me._info_cb15.onclick=function (e) {
+		me._info_cb13.logicBlock_visible();
+		me._info_cb13.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb15.style.transition='none';
-			me._info_cb15.style.visibility='hidden';
-			me._info_cb15.ggVisible=false;
-			me._info_ob15.style.transition='none';
-			me._info_ob15.style.visibility=(Number(me._info_ob15.style.opacity)>0||!me._info_ob15.style.opacity)?'inherit':'hidden';
-			me._info_ob15.ggVisible=true;
+			me._info_cb13.style.transition='none';
+			me._info_cb13.style.visibility='hidden';
+			me._info_cb13.ggVisible=false;
+			me._info_ob13.style.transition='none';
+			me._info_ob13.style.visibility=(Number(me._info_ob13.style.opacity)>0||!me._info_ob13.style.opacity)?'inherit':'hidden';
+			me._info_ob13.ggVisible=true;
 		}
-		me._info_cb15.ggUpdatePosition=function (useTransition) {
+		me._info_cb13.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohlesingle_hole_pull_out_kitchen_faucet.appendChild(me._info_cb15);
+		me._kohlesingle_hole_pull_out_kitchen_faucet.appendChild(me._info_cb13);
 		me._kohlesingle_hole_pull_out_kitchen_faucet.logicBlock_visible();
 		me.elementMouseOver['kohlesingle_hole_pull_out_kitchen_faucet']=false;
 		me._background_15.logicBlock_size();
 		me._background_15.logicBlock_alpha();
-		me._close_info15.logicBlock_visible();
-		me._product_image15.logicBlock_size();
-		me._info_ob15.logicBlock_size();
-		me._info_ob15.logicBlock_scaling();
-		me._info_ob15.logicBlock_visible();
-		me._info_cb15.logicBlock_size();
-		me._info_cb15.logicBlock_scaling();
-		me._info_cb15.logicBlock_visible();
+		me._close_info13.logicBlock_visible();
+		me._product_image13.logicBlock_size();
+		me._info_ob13.logicBlock_size();
+		me._info_ob13.logicBlock_scaling();
+		me._info_ob13.logicBlock_visible();
+		me._info_cb13.logicBlock_size();
+		me._info_cb13.logicBlock_scaling();
+		me._info_cb13.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kohlesingle_hole_pull_out_kitchen_faucet.logicBlock_visible();
 				me._background_15.logicBlock_size();
 				me._background_15.logicBlock_alpha();
-				me._close_info15.logicBlock_visible();
-				me._product_image15.logicBlock_size();
-				me._info_ob15.logicBlock_size();
-				me._info_ob15.logicBlock_visible();
-				me._info_cb15.logicBlock_size();
-				me._info_cb15.logicBlock_visible();
+				me._close_info13.logicBlock_visible();
+				me._product_image13.logicBlock_size();
+				me._info_ob13.logicBlock_size();
+				me._info_ob13.logicBlock_visible();
+				me._info_cb13.logicBlock_size();
+				me._info_cb13.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kohlesingle_hole_pull_out_kitchen_faucet.logicBlock_visible();
 				me._background_15.logicBlock_size();
 				me._background_15.logicBlock_alpha();
-				me._close_info15.logicBlock_visible();
-				me._product_image15.logicBlock_size();
-				me._info_ob15.logicBlock_size();
-				me._info_ob15.logicBlock_visible();
-				me._info_cb15.logicBlock_size();
-				me._info_cb15.logicBlock_visible();
+				me._close_info13.logicBlock_visible();
+				me._product_image13.logicBlock_size();
+				me._info_ob13.logicBlock_size();
+				me._info_ob13.logicBlock_visible();
+				me._info_cb13.logicBlock_size();
+				me._info_cb13.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_15.logicBlock_size();
-				me._close_info15.logicBlock_visible();
-				me._product_image15.logicBlock_size();
-				me._info_ob15.logicBlock_size();
-				me._info_cb15.logicBlock_size();
+				me._close_info13.logicBlock_visible();
+				me._product_image13.logicBlock_size();
+				me._info_ob13.logicBlock_size();
+				me._info_cb13.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_15.logicBlock_alpha();
-				me._info_ob15.logicBlock_visible();
-				me._info_cb15.logicBlock_visible();
+				me._info_ob13.logicBlock_visible();
+				me._info_cb13.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info15.logicBlock_visible();
+				me._close_info13.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kohlesingle_hole_pull_out_kitchen_faucet.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_15.logicBlock_size();
-				me._product_image15.logicBlock_size();
-				me._info_ob15.logicBlock_size();
-				me._info_cb15.logicBlock_size();
+				me._product_image13.logicBlock_size();
+				me._info_ob13.logicBlock_size();
+				me._info_cb13.logicBlock_size();
 			};
 			me.__div = me._kohlesingle_hole_pull_out_kitchen_faucet;
 	};
@@ -53417,15 +53251,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kholershower_kit_hand_shower.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kholershower_kit_hand_shower']=true;
-			me._info_ob16.logicBlock_scaling();
-			me._info_cb16.logicBlock_scaling();
+			me._info_ob14.logicBlock_scaling();
+			me._info_cb14.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kholershower_kit_hand_shower.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kholershower_kit_hand_shower']=false;
-			me._info_ob16.logicBlock_scaling();
-			me._info_cb16.logicBlock_scaling();
+			me._info_ob14.logicBlock_scaling();
+			me._info_cb14.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kholershower_kit_hand_shower.ggUpdatePosition=function (useTransition) {
@@ -53542,8 +53376,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_16.logicBlock_alpha();
 		me._background_16.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info16=document.createElement('div');
-		els=me._close_info16__text=document.createElement('div');
+		el=me._close_info14=document.createElement('div');
+		els=me._close_info14__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -53576,7 +53410,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info16.ggUpdateText=function() {
+		me._close_info14.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -53585,9 +53419,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info16.ggUpdateText();
+		me._close_info14.ggUpdateText();
 		el.appendChild(els);
-		me._close_info16.ggIsActive=function() {
+		me._close_info14.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -53599,7 +53433,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info16.logicBlock_visible = function() {
+		me._close_info14.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -53622,33 +53456,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info16.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info16.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info16.style.transition='';
-				if (me._close_info16.ggCurrentLogicStateVisible == 0) {
-					me._close_info16.style.visibility="hidden";
-					me._close_info16.ggVisible=false;
+			if (me._close_info14.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info14.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info14.style.transition='';
+				if (me._close_info14.ggCurrentLogicStateVisible == 0) {
+					me._close_info14.style.visibility="hidden";
+					me._close_info14.ggVisible=false;
 				}
-				else if (me._close_info16.ggCurrentLogicStateVisible == 1) {
-					me._close_info16.style.visibility=(Number(me._close_info16.style.opacity)>0||!me._close_info16.style.opacity)?'inherit':'hidden';
-					me._close_info16.ggVisible=true;
+				else if (me._close_info14.ggCurrentLogicStateVisible == 1) {
+					me._close_info14.style.visibility=(Number(me._close_info14.style.opacity)>0||!me._close_info14.style.opacity)?'inherit':'hidden';
+					me._close_info14.ggVisible=true;
 				}
-				else if (me._close_info16.ggCurrentLogicStateVisible == 2) {
-					me._close_info16.style.visibility="hidden";
-					me._close_info16.ggVisible=false;
+				else if (me._close_info14.ggCurrentLogicStateVisible == 2) {
+					me._close_info14.style.visibility="hidden";
+					me._close_info14.ggVisible=false;
 				}
 				else {
-					me._close_info16.style.visibility=(Number(me._close_info16.style.opacity)>0||!me._close_info16.style.opacity)?'inherit':'hidden';
-					me._close_info16.ggVisible=true;
+					me._close_info14.style.visibility=(Number(me._close_info14.style.opacity)>0||!me._close_info14.style.opacity)?'inherit':'hidden';
+					me._close_info14.ggVisible=true;
 				}
 			}
 		}
-		me._close_info16.logicBlock_visible();
-		me._close_info16.ggUpdatePosition=function (useTransition) {
+		me._close_info14.logicBlock_visible();
+		me._close_info14.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_16.appendChild(me._close_info16);
-		el=me._product_name16=document.createElement('div');
-		els=me._product_name16__text=document.createElement('div');
+		me._background_16.appendChild(me._close_info14);
+		el=me._product_name14=document.createElement('div');
+		els=me._product_name14__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -53681,18 +53515,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name16.ggUpdateText=function() {
+		me._product_name14.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kholer\nShower kit hand shower", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nShower kit hand shower<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name16.ggUpdateText();
+		me._product_name14.ggUpdateText();
 		el.appendChild(els);
-		me._product_name16.ggIsActive=function() {
+		me._product_name14.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -53704,13 +53538,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name16.ggUpdatePosition=function (useTransition) {
+		me._product_name14.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_16.appendChild(me._product_name16);
-		el=me._product_image16=document.createElement('div');
-		els=me._product_image16__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image16';
-		hs=basePath + 'images/product_image16.png';
+		me._background_16.appendChild(me._product_name14);
+		el=me._product_image14=document.createElement('div');
+		els=me._product_image14__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image14';
+		hs=basePath + 'images/product_image14.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -53738,7 +53572,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image16.ggIsActive=function() {
+		me._product_image14.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -53750,7 +53584,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image16.logicBlock_size = function() {
+		me._product_image14.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -53768,40 +53602,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image16.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image16.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image16.style.transition='width 0s, height 0s';
-				if (me._product_image16.ggCurrentLogicStateSize == 0) {
-					me._product_image16.style.width='500px';
-					me._product_image16.style.height='500px';
-					me._product_image16.style.left = 'calc(50% - (500px / 2))';
-					me._product_image16.style.top = 'calc(50% - (500px / 2))';
-					skin.updateSize(me._product_image16);
+			if (me._product_image14.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image14.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image14.style.transition='width 0s, height 0s';
+				if (me._product_image14.ggCurrentLogicStateSize == 0) {
+					me._product_image14.style.width='500px';
+					me._product_image14.style.height='500px';
+					me._product_image14.style.left = 'calc(50% - (500px / 2))';
+					me._product_image14.style.top = 'calc(50% - (500px / 2))';
+					skin.updateSize(me._product_image14);
 				}
-				else if (me._product_image16.ggCurrentLogicStateSize == 1) {
-					me._product_image16.style.width='290px';
-					me._product_image16.style.height='290px';
-					me._product_image16.style.left = 'calc(50% - (290px / 2))';
-					me._product_image16.style.top = 'calc(50% - (290px / 2))';
-					skin.updateSize(me._product_image16);
+				else if (me._product_image14.ggCurrentLogicStateSize == 1) {
+					me._product_image14.style.width='290px';
+					me._product_image14.style.height='290px';
+					me._product_image14.style.left = 'calc(50% - (290px / 2))';
+					me._product_image14.style.top = 'calc(50% - (290px / 2))';
+					skin.updateSize(me._product_image14);
 				}
 				else {
-					me._product_image16.style.width='500px';
-					me._product_image16.style.height='500px';
-					me._product_image16.style.left = 'calc(50% - (500px / 2))';
-					me._product_image16.style.top = 'calc(50% - (500px / 2))';
-					skin.updateSize(me._product_image16);
+					me._product_image14.style.width='500px';
+					me._product_image14.style.height='500px';
+					me._product_image14.style.left = 'calc(50% - (500px / 2))';
+					me._product_image14.style.top = 'calc(50% - (500px / 2))';
+					skin.updateSize(me._product_image14);
 				}
 			}
 		}
-		me._product_image16.logicBlock_size();
-		me._product_image16.ggUpdatePosition=function (useTransition) {
+		me._product_image14.logicBlock_size();
+		me._product_image14.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_16.appendChild(me._product_image16);
+		me._background_16.appendChild(me._product_image14);
 		me._kholershower_kit_hand_shower.appendChild(me._background_16);
-		el=me._info_ob16=document.createElement('div');
-		els=me._info_ob16__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob16';
+		el=me._info_ob14=document.createElement('div');
+		els=me._info_ob14__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob14';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -53840,7 +53674,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob16.ggIsActive=function() {
+		me._info_ob14.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -53852,7 +53686,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob16.logicBlock_size = function() {
+		me._info_ob14.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -53870,34 +53704,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob16.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob16.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob16.ggCurrentLogicStateSize == 0) {
-					me._info_ob16.style.width='40px';
-					me._info_ob16.style.height='40px';
-					me._info_ob16.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob16.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob16);
+			if (me._info_ob14.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob14.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob14.ggCurrentLogicStateSize == 0) {
+					me._info_ob14.style.width='40px';
+					me._info_ob14.style.height='40px';
+					me._info_ob14.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob14.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob14);
 				}
-				else if (me._info_ob16.ggCurrentLogicStateSize == 1) {
-					me._info_ob16.style.width='30px';
-					me._info_ob16.style.height='30px';
-					me._info_ob16.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob16.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob16);
+				else if (me._info_ob14.ggCurrentLogicStateSize == 1) {
+					me._info_ob14.style.width='30px';
+					me._info_ob14.style.height='30px';
+					me._info_ob14.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob14.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob14);
 				}
 				else {
-					me._info_ob16.style.width='40px';
-					me._info_ob16.style.height='40px';
-					me._info_ob16.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob16.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob16);
+					me._info_ob14.style.width='40px';
+					me._info_ob14.style.height='40px';
+					me._info_ob14.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob14.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob14);
 				}
 			}
 		}
-		me._info_ob16.logicBlock_size();
-		me._info_ob16.logicBlock_scaling = function() {
+		me._info_ob14.logicBlock_size();
+		me._info_ob14.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kholershower_kit_hand_shower'] == true))
@@ -53908,25 +53742,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob16.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob16.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob16.ggCurrentLogicStateScaling == 0) {
-					me._info_ob16.ggParameter.sx = 1.3;
-					me._info_ob16.ggParameter.sy = 1.3;
-					me._info_ob16.style.transform=parameterToTransform(me._info_ob16.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob16);}, 850);
+			if (me._info_ob14.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob14.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob14.ggCurrentLogicStateScaling == 0) {
+					me._info_ob14.ggParameter.sx = 1.3;
+					me._info_ob14.ggParameter.sy = 1.3;
+					me._info_ob14.style.transform=parameterToTransform(me._info_ob14.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob14);}, 850);
 				}
 				else {
-					me._info_ob16.ggParameter.sx = 1;
-					me._info_ob16.ggParameter.sy = 1;
-					me._info_ob16.style.transform=parameterToTransform(me._info_ob16.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob16);}, 850);
+					me._info_ob14.ggParameter.sx = 1;
+					me._info_ob14.ggParameter.sy = 1;
+					me._info_ob14.style.transform=parameterToTransform(me._info_ob14.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob14);}, 850);
 				}
 			}
 		}
-		me._info_ob16.logicBlock_scaling();
-		me._info_ob16.logicBlock_visible = function() {
+		me._info_ob14.logicBlock_scaling();
+		me._info_ob14.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("16")))
@@ -53943,25 +53777,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob16.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob16.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob16.ggCurrentLogicStateVisible == 0) {
-					me._info_ob16.style.visibility=(Number(me._info_ob16.style.opacity)>0||!me._info_ob16.style.opacity)?'inherit':'hidden';
-					me._info_ob16.ggVisible=true;
+			if (me._info_ob14.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob14.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob14.ggCurrentLogicStateVisible == 0) {
+					me._info_ob14.style.visibility=(Number(me._info_ob14.style.opacity)>0||!me._info_ob14.style.opacity)?'inherit':'hidden';
+					me._info_ob14.ggVisible=true;
 				}
-				else if (me._info_ob16.ggCurrentLogicStateVisible == 1) {
-					me._info_ob16.style.visibility="hidden";
-					me._info_ob16.ggVisible=false;
+				else if (me._info_ob14.ggCurrentLogicStateVisible == 1) {
+					me._info_ob14.style.visibility="hidden";
+					me._info_ob14.ggVisible=false;
 				}
 				else {
-					me._info_ob16.style.visibility=(Number(me._info_ob16.style.opacity)>0||!me._info_ob16.style.opacity)?'inherit':'hidden';
-					me._info_ob16.ggVisible=true;
+					me._info_ob14.style.visibility=(Number(me._info_ob14.style.opacity)>0||!me._info_ob14.style.opacity)?'inherit':'hidden';
+					me._info_ob14.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob16.logicBlock_visible();
-		me._info_ob16.onclick=function (e) {
+		me._info_ob14.logicBlock_visible();
+		me._info_ob14.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_16.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -54049,19 +53883,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("16.00"));
-			me._info_ob16.style.transition='none';
-			me._info_ob16.style.visibility='hidden';
-			me._info_ob16.ggVisible=false;
-			me._info_cb16.style.transition='none';
-			me._info_cb16.style.visibility=(Number(me._info_cb16.style.opacity)>0||!me._info_cb16.style.opacity)?'inherit':'hidden';
-			me._info_cb16.ggVisible=true;
+			me._info_ob14.style.transition='none';
+			me._info_ob14.style.visibility='hidden';
+			me._info_ob14.ggVisible=false;
+			me._info_cb14.style.transition='none';
+			me._info_cb14.style.visibility=(Number(me._info_cb14.style.opacity)>0||!me._info_cb14.style.opacity)?'inherit':'hidden';
+			me._info_cb14.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob16.ggUpdatePosition=function (useTransition) {
+		me._info_ob14.ggUpdatePosition=function (useTransition) {
 		}
-		me._kholershower_kit_hand_shower.appendChild(me._info_ob16);
-		el=me._info_cb16=document.createElement('div');
-		els=me._info_cb16__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb16';
+		me._kholershower_kit_hand_shower.appendChild(me._info_ob14);
+		el=me._info_cb14=document.createElement('div');
+		els=me._info_cb14__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb14';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -54101,7 +53940,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb16.ggIsActive=function() {
+		me._info_cb14.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -54113,7 +53952,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb16.logicBlock_size = function() {
+		me._info_cb14.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -54131,34 +53970,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb16.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb16.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb16.ggCurrentLogicStateSize == 0) {
-					me._info_cb16.style.width='40px';
-					me._info_cb16.style.height='40px';
-					me._info_cb16.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb16.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb16);
+			if (me._info_cb14.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb14.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb14.ggCurrentLogicStateSize == 0) {
+					me._info_cb14.style.width='40px';
+					me._info_cb14.style.height='40px';
+					me._info_cb14.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb14.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb14);
 				}
-				else if (me._info_cb16.ggCurrentLogicStateSize == 1) {
-					me._info_cb16.style.width='30px';
-					me._info_cb16.style.height='30px';
-					me._info_cb16.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb16.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb16);
+				else if (me._info_cb14.ggCurrentLogicStateSize == 1) {
+					me._info_cb14.style.width='30px';
+					me._info_cb14.style.height='30px';
+					me._info_cb14.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb14.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb14);
 				}
 				else {
-					me._info_cb16.style.width='40px';
-					me._info_cb16.style.height='40px';
-					me._info_cb16.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb16.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb16);
+					me._info_cb14.style.width='40px';
+					me._info_cb14.style.height='40px';
+					me._info_cb14.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb14.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb14);
 				}
 			}
 		}
-		me._info_cb16.logicBlock_size();
-		me._info_cb16.logicBlock_scaling = function() {
+		me._info_cb14.logicBlock_size();
+		me._info_cb14.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kholershower_kit_hand_shower'] == true))
@@ -54169,25 +54008,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb16.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb16.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb16.ggCurrentLogicStateScaling == 0) {
-					me._info_cb16.ggParameter.sx = 1.3;
-					me._info_cb16.ggParameter.sy = 1.3;
-					me._info_cb16.style.transform=parameterToTransform(me._info_cb16.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb16);}, 850);
+			if (me._info_cb14.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb14.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb14.ggCurrentLogicStateScaling == 0) {
+					me._info_cb14.ggParameter.sx = 1.3;
+					me._info_cb14.ggParameter.sy = 1.3;
+					me._info_cb14.style.transform=parameterToTransform(me._info_cb14.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb14);}, 850);
 				}
 				else {
-					me._info_cb16.ggParameter.sx = 1;
-					me._info_cb16.ggParameter.sy = 1;
-					me._info_cb16.style.transform=parameterToTransform(me._info_cb16.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb16);}, 850);
+					me._info_cb14.ggParameter.sx = 1;
+					me._info_cb14.ggParameter.sy = 1;
+					me._info_cb14.style.transform=parameterToTransform(me._info_cb14.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb14);}, 850);
 				}
 			}
 		}
-		me._info_cb16.logicBlock_scaling();
-		me._info_cb16.logicBlock_visible = function() {
+		me._info_cb14.logicBlock_scaling();
+		me._info_cb14.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("16")))
@@ -54204,93 +54043,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb16.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb16.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb16.ggCurrentLogicStateVisible == 0) {
-					me._info_cb16.style.visibility=(Number(me._info_cb16.style.opacity)>0||!me._info_cb16.style.opacity)?'inherit':'hidden';
-					me._info_cb16.ggVisible=true;
+			if (me._info_cb14.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb14.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb14.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb14.ggCurrentLogicStateVisible == 0) {
+					me._info_cb14.style.visibility=(Number(me._info_cb14.style.opacity)>0||!me._info_cb14.style.opacity)?'inherit':'hidden';
+					me._info_cb14.ggVisible=true;
 				}
-				else if (me._info_cb16.ggCurrentLogicStateVisible == 1) {
-					me._info_cb16.style.visibility="hidden";
-					me._info_cb16.ggVisible=false;
+				else if (me._info_cb14.ggCurrentLogicStateVisible == 1) {
+					me._info_cb14.style.visibility="hidden";
+					me._info_cb14.ggVisible=false;
 				}
 				else {
-					me._info_cb16.style.visibility="hidden";
-					me._info_cb16.ggVisible=false;
+					me._info_cb14.style.visibility="hidden";
+					me._info_cb14.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb16.logicBlock_visible();
-		me._info_cb16.onclick=function (e) {
+		me._info_cb14.logicBlock_visible();
+		me._info_cb14.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb16.style.transition='none';
-			me._info_cb16.style.visibility='hidden';
-			me._info_cb16.ggVisible=false;
-			me._info_ob16.style.transition='none';
-			me._info_ob16.style.visibility=(Number(me._info_ob16.style.opacity)>0||!me._info_ob16.style.opacity)?'inherit':'hidden';
-			me._info_ob16.ggVisible=true;
+			me._info_cb14.style.transition='none';
+			me._info_cb14.style.visibility='hidden';
+			me._info_cb14.ggVisible=false;
+			me._info_ob14.style.transition='none';
+			me._info_ob14.style.visibility=(Number(me._info_ob14.style.opacity)>0||!me._info_ob14.style.opacity)?'inherit':'hidden';
+			me._info_ob14.ggVisible=true;
 		}
-		me._info_cb16.ggUpdatePosition=function (useTransition) {
+		me._info_cb14.ggUpdatePosition=function (useTransition) {
 		}
-		me._kholershower_kit_hand_shower.appendChild(me._info_cb16);
+		me._kholershower_kit_hand_shower.appendChild(me._info_cb14);
 		me._kholershower_kit_hand_shower.logicBlock_visible();
 		me.elementMouseOver['kholershower_kit_hand_shower']=false;
 		me._background_16.logicBlock_size();
 		me._background_16.logicBlock_alpha();
-		me._close_info16.logicBlock_visible();
-		me._product_image16.logicBlock_size();
-		me._info_ob16.logicBlock_size();
-		me._info_ob16.logicBlock_scaling();
-		me._info_ob16.logicBlock_visible();
-		me._info_cb16.logicBlock_size();
-		me._info_cb16.logicBlock_scaling();
-		me._info_cb16.logicBlock_visible();
+		me._close_info14.logicBlock_visible();
+		me._product_image14.logicBlock_size();
+		me._info_ob14.logicBlock_size();
+		me._info_ob14.logicBlock_scaling();
+		me._info_ob14.logicBlock_visible();
+		me._info_cb14.logicBlock_size();
+		me._info_cb14.logicBlock_scaling();
+		me._info_cb14.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kholershower_kit_hand_shower.logicBlock_visible();
 				me._background_16.logicBlock_size();
 				me._background_16.logicBlock_alpha();
-				me._close_info16.logicBlock_visible();
-				me._product_image16.logicBlock_size();
-				me._info_ob16.logicBlock_size();
-				me._info_ob16.logicBlock_visible();
-				me._info_cb16.logicBlock_size();
-				me._info_cb16.logicBlock_visible();
+				me._close_info14.logicBlock_visible();
+				me._product_image14.logicBlock_size();
+				me._info_ob14.logicBlock_size();
+				me._info_ob14.logicBlock_visible();
+				me._info_cb14.logicBlock_size();
+				me._info_cb14.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kholershower_kit_hand_shower.logicBlock_visible();
 				me._background_16.logicBlock_size();
 				me._background_16.logicBlock_alpha();
-				me._close_info16.logicBlock_visible();
-				me._product_image16.logicBlock_size();
-				me._info_ob16.logicBlock_size();
-				me._info_ob16.logicBlock_visible();
-				me._info_cb16.logicBlock_size();
-				me._info_cb16.logicBlock_visible();
+				me._close_info14.logicBlock_visible();
+				me._product_image14.logicBlock_size();
+				me._info_ob14.logicBlock_size();
+				me._info_ob14.logicBlock_visible();
+				me._info_cb14.logicBlock_size();
+				me._info_cb14.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_16.logicBlock_size();
-				me._close_info16.logicBlock_visible();
-				me._product_image16.logicBlock_size();
-				me._info_ob16.logicBlock_size();
-				me._info_cb16.logicBlock_size();
+				me._close_info14.logicBlock_visible();
+				me._product_image14.logicBlock_size();
+				me._info_ob14.logicBlock_size();
+				me._info_cb14.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_16.logicBlock_alpha();
-				me._info_ob16.logicBlock_visible();
-				me._info_cb16.logicBlock_visible();
+				me._info_ob14.logicBlock_visible();
+				me._info_cb14.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info16.logicBlock_visible();
+				me._close_info14.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kholershower_kit_hand_shower.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_16.logicBlock_size();
-				me._product_image16.logicBlock_size();
-				me._info_ob16.logicBlock_size();
-				me._info_cb16.logicBlock_size();
+				me._product_image14.logicBlock_size();
+				me._info_ob14.logicBlock_size();
+				me._info_cb14.logicBlock_size();
 			};
 			me.__div = me._kholershower_kit_hand_shower;
 	};
@@ -54384,15 +54223,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kohler_purist_faucet.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kohler_purist_faucet']=true;
-			me._info_ob17.logicBlock_scaling();
-			me._info_cb17.logicBlock_scaling();
+			me._info_ob15.logicBlock_scaling();
+			me._info_cb15.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohler_purist_faucet.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kohler_purist_faucet']=false;
-			me._info_ob17.logicBlock_scaling();
-			me._info_cb17.logicBlock_scaling();
+			me._info_ob15.logicBlock_scaling();
+			me._info_cb15.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohler_purist_faucet.ggUpdatePosition=function (useTransition) {
@@ -54509,8 +54348,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_17.logicBlock_alpha();
 		me._background_17.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info17=document.createElement('div');
-		els=me._close_info17__text=document.createElement('div');
+		el=me._close_info15=document.createElement('div');
+		els=me._close_info15__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -54543,7 +54382,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info17.ggUpdateText=function() {
+		me._close_info15.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -54552,9 +54391,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info17.ggUpdateText();
+		me._close_info15.ggUpdateText();
 		el.appendChild(els);
-		me._close_info17.ggIsActive=function() {
+		me._close_info15.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -54566,7 +54405,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info17.logicBlock_visible = function() {
+		me._close_info15.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -54589,33 +54428,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info17.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info17.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info17.style.transition='';
-				if (me._close_info17.ggCurrentLogicStateVisible == 0) {
-					me._close_info17.style.visibility="hidden";
-					me._close_info17.ggVisible=false;
+			if (me._close_info15.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info15.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info15.style.transition='';
+				if (me._close_info15.ggCurrentLogicStateVisible == 0) {
+					me._close_info15.style.visibility="hidden";
+					me._close_info15.ggVisible=false;
 				}
-				else if (me._close_info17.ggCurrentLogicStateVisible == 1) {
-					me._close_info17.style.visibility=(Number(me._close_info17.style.opacity)>0||!me._close_info17.style.opacity)?'inherit':'hidden';
-					me._close_info17.ggVisible=true;
+				else if (me._close_info15.ggCurrentLogicStateVisible == 1) {
+					me._close_info15.style.visibility=(Number(me._close_info15.style.opacity)>0||!me._close_info15.style.opacity)?'inherit':'hidden';
+					me._close_info15.ggVisible=true;
 				}
-				else if (me._close_info17.ggCurrentLogicStateVisible == 2) {
-					me._close_info17.style.visibility="hidden";
-					me._close_info17.ggVisible=false;
+				else if (me._close_info15.ggCurrentLogicStateVisible == 2) {
+					me._close_info15.style.visibility="hidden";
+					me._close_info15.ggVisible=false;
 				}
 				else {
-					me._close_info17.style.visibility=(Number(me._close_info17.style.opacity)>0||!me._close_info17.style.opacity)?'inherit':'hidden';
-					me._close_info17.ggVisible=true;
+					me._close_info15.style.visibility=(Number(me._close_info15.style.opacity)>0||!me._close_info15.style.opacity)?'inherit':'hidden';
+					me._close_info15.ggVisible=true;
 				}
 			}
 		}
-		me._close_info17.logicBlock_visible();
-		me._close_info17.ggUpdatePosition=function (useTransition) {
+		me._close_info15.logicBlock_visible();
+		me._close_info15.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_17.appendChild(me._close_info17);
-		el=me._product_name17=document.createElement('div');
-		els=me._product_name17__text=document.createElement('div');
+		me._background_17.appendChild(me._close_info15);
+		el=me._product_name15=document.createElement('div');
+		els=me._product_name15__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -54648,18 +54487,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name17.ggUpdateText=function() {
+		me._product_name15.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kohler\nPurist Faucet", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nPurist Faucet<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name17.ggUpdateText();
+		me._product_name15.ggUpdateText();
 		el.appendChild(els);
-		me._product_name17.ggIsActive=function() {
+		me._product_name15.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -54671,13 +54510,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name17.ggUpdatePosition=function (useTransition) {
+		me._product_name15.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_17.appendChild(me._product_name17);
-		el=me._product_image17=document.createElement('div');
-		els=me._product_image17__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image17';
-		hs=basePath + 'images/product_image17.png';
+		me._background_17.appendChild(me._product_name15);
+		el=me._product_image15=document.createElement('div');
+		els=me._product_image15__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image15';
+		hs=basePath + 'images/product_image15.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -54705,7 +54544,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image17.ggIsActive=function() {
+		me._product_image15.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -54717,7 +54556,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image17.logicBlock_size = function() {
+		me._product_image15.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -54735,40 +54574,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image17.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image17.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image17.style.transition='width 0s, height 0s';
-				if (me._product_image17.ggCurrentLogicStateSize == 0) {
-					me._product_image17.style.width='450px';
-					me._product_image17.style.height='450px';
-					me._product_image17.style.left = 'calc(50% - (450px / 2))';
-					me._product_image17.style.top = 'calc(50% - (450px / 2))';
-					skin.updateSize(me._product_image17);
+			if (me._product_image15.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image15.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image15.style.transition='width 0s, height 0s';
+				if (me._product_image15.ggCurrentLogicStateSize == 0) {
+					me._product_image15.style.width='450px';
+					me._product_image15.style.height='450px';
+					me._product_image15.style.left = 'calc(50% - (450px / 2))';
+					me._product_image15.style.top = 'calc(50% - (450px / 2))';
+					skin.updateSize(me._product_image15);
 				}
-				else if (me._product_image17.ggCurrentLogicStateSize == 1) {
-					me._product_image17.style.width='250px';
-					me._product_image17.style.height='250px';
-					me._product_image17.style.left = 'calc(50% - (250px / 2))';
-					me._product_image17.style.top = 'calc(50% - (250px / 2))';
-					skin.updateSize(me._product_image17);
+				else if (me._product_image15.ggCurrentLogicStateSize == 1) {
+					me._product_image15.style.width='250px';
+					me._product_image15.style.height='250px';
+					me._product_image15.style.left = 'calc(50% - (250px / 2))';
+					me._product_image15.style.top = 'calc(50% - (250px / 2))';
+					skin.updateSize(me._product_image15);
 				}
 				else {
-					me._product_image17.style.width='450px';
-					me._product_image17.style.height='450px';
-					me._product_image17.style.left = 'calc(50% - (450px / 2))';
-					me._product_image17.style.top = 'calc(50% - (450px / 2))';
-					skin.updateSize(me._product_image17);
+					me._product_image15.style.width='450px';
+					me._product_image15.style.height='450px';
+					me._product_image15.style.left = 'calc(50% - (450px / 2))';
+					me._product_image15.style.top = 'calc(50% - (450px / 2))';
+					skin.updateSize(me._product_image15);
 				}
 			}
 		}
-		me._product_image17.logicBlock_size();
-		me._product_image17.ggUpdatePosition=function (useTransition) {
+		me._product_image15.logicBlock_size();
+		me._product_image15.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_17.appendChild(me._product_image17);
+		me._background_17.appendChild(me._product_image15);
 		me._kohler_purist_faucet.appendChild(me._background_17);
-		el=me._info_ob17=document.createElement('div');
-		els=me._info_ob17__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob17';
+		el=me._info_ob15=document.createElement('div');
+		els=me._info_ob15__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob15';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -54807,7 +54646,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob17.ggIsActive=function() {
+		me._info_ob15.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -54819,7 +54658,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob17.logicBlock_size = function() {
+		me._info_ob15.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -54837,34 +54676,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob17.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob17.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob17.ggCurrentLogicStateSize == 0) {
-					me._info_ob17.style.width='40px';
-					me._info_ob17.style.height='40px';
-					me._info_ob17.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob17.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob17);
+			if (me._info_ob15.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob15.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob15.ggCurrentLogicStateSize == 0) {
+					me._info_ob15.style.width='40px';
+					me._info_ob15.style.height='40px';
+					me._info_ob15.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob15.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob15);
 				}
-				else if (me._info_ob17.ggCurrentLogicStateSize == 1) {
-					me._info_ob17.style.width='30px';
-					me._info_ob17.style.height='30px';
-					me._info_ob17.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob17.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob17);
+				else if (me._info_ob15.ggCurrentLogicStateSize == 1) {
+					me._info_ob15.style.width='30px';
+					me._info_ob15.style.height='30px';
+					me._info_ob15.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob15.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob15);
 				}
 				else {
-					me._info_ob17.style.width='40px';
-					me._info_ob17.style.height='40px';
-					me._info_ob17.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob17.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob17);
+					me._info_ob15.style.width='40px';
+					me._info_ob15.style.height='40px';
+					me._info_ob15.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob15.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob15);
 				}
 			}
 		}
-		me._info_ob17.logicBlock_size();
-		me._info_ob17.logicBlock_scaling = function() {
+		me._info_ob15.logicBlock_size();
+		me._info_ob15.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohler_purist_faucet'] == true))
@@ -54875,25 +54714,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob17.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob17.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob17.ggCurrentLogicStateScaling == 0) {
-					me._info_ob17.ggParameter.sx = 1.3;
-					me._info_ob17.ggParameter.sy = 1.3;
-					me._info_ob17.style.transform=parameterToTransform(me._info_ob17.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob17);}, 850);
+			if (me._info_ob15.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob15.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob15.ggCurrentLogicStateScaling == 0) {
+					me._info_ob15.ggParameter.sx = 1.3;
+					me._info_ob15.ggParameter.sy = 1.3;
+					me._info_ob15.style.transform=parameterToTransform(me._info_ob15.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob15);}, 850);
 				}
 				else {
-					me._info_ob17.ggParameter.sx = 1;
-					me._info_ob17.ggParameter.sy = 1;
-					me._info_ob17.style.transform=parameterToTransform(me._info_ob17.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob17);}, 850);
+					me._info_ob15.ggParameter.sx = 1;
+					me._info_ob15.ggParameter.sy = 1;
+					me._info_ob15.style.transform=parameterToTransform(me._info_ob15.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob15);}, 850);
 				}
 			}
 		}
-		me._info_ob17.logicBlock_scaling();
-		me._info_ob17.logicBlock_visible = function() {
+		me._info_ob15.logicBlock_scaling();
+		me._info_ob15.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("17")))
@@ -54910,25 +54749,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob17.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob17.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob17.ggCurrentLogicStateVisible == 0) {
-					me._info_ob17.style.visibility=(Number(me._info_ob17.style.opacity)>0||!me._info_ob17.style.opacity)?'inherit':'hidden';
-					me._info_ob17.ggVisible=true;
+			if (me._info_ob15.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob15.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob15.ggCurrentLogicStateVisible == 0) {
+					me._info_ob15.style.visibility=(Number(me._info_ob15.style.opacity)>0||!me._info_ob15.style.opacity)?'inherit':'hidden';
+					me._info_ob15.ggVisible=true;
 				}
-				else if (me._info_ob17.ggCurrentLogicStateVisible == 1) {
-					me._info_ob17.style.visibility="hidden";
-					me._info_ob17.ggVisible=false;
+				else if (me._info_ob15.ggCurrentLogicStateVisible == 1) {
+					me._info_ob15.style.visibility="hidden";
+					me._info_ob15.ggVisible=false;
 				}
 				else {
-					me._info_ob17.style.visibility=(Number(me._info_ob17.style.opacity)>0||!me._info_ob17.style.opacity)?'inherit':'hidden';
-					me._info_ob17.ggVisible=true;
+					me._info_ob15.style.visibility=(Number(me._info_ob15.style.opacity)>0||!me._info_ob15.style.opacity)?'inherit':'hidden';
+					me._info_ob15.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob17.logicBlock_visible();
-		me._info_ob17.onclick=function (e) {
+		me._info_ob15.logicBlock_visible();
+		me._info_ob15.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_17.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -55016,19 +54855,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("17.00"));
-			me._info_ob17.style.transition='none';
-			me._info_ob17.style.visibility='hidden';
-			me._info_ob17.ggVisible=false;
-			me._info_cb17.style.transition='none';
-			me._info_cb17.style.visibility=(Number(me._info_cb17.style.opacity)>0||!me._info_cb17.style.opacity)?'inherit':'hidden';
-			me._info_cb17.ggVisible=true;
+			me._info_ob15.style.transition='none';
+			me._info_ob15.style.visibility='hidden';
+			me._info_ob15.ggVisible=false;
+			me._info_cb15.style.transition='none';
+			me._info_cb15.style.visibility=(Number(me._info_cb15.style.opacity)>0||!me._info_cb15.style.opacity)?'inherit':'hidden';
+			me._info_cb15.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob17.ggUpdatePosition=function (useTransition) {
+		me._info_ob15.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohler_purist_faucet.appendChild(me._info_ob17);
-		el=me._info_cb17=document.createElement('div');
-		els=me._info_cb17__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb17';
+		me._kohler_purist_faucet.appendChild(me._info_ob15);
+		el=me._info_cb15=document.createElement('div');
+		els=me._info_cb15__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb15';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -55068,7 +54912,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb17.ggIsActive=function() {
+		me._info_cb15.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -55080,7 +54924,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb17.logicBlock_size = function() {
+		me._info_cb15.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -55098,34 +54942,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb17.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb17.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb17.ggCurrentLogicStateSize == 0) {
-					me._info_cb17.style.width='40px';
-					me._info_cb17.style.height='40px';
-					me._info_cb17.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb17.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb17);
+			if (me._info_cb15.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb15.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb15.ggCurrentLogicStateSize == 0) {
+					me._info_cb15.style.width='40px';
+					me._info_cb15.style.height='40px';
+					me._info_cb15.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb15.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb15);
 				}
-				else if (me._info_cb17.ggCurrentLogicStateSize == 1) {
-					me._info_cb17.style.width='30px';
-					me._info_cb17.style.height='30px';
-					me._info_cb17.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb17.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb17);
+				else if (me._info_cb15.ggCurrentLogicStateSize == 1) {
+					me._info_cb15.style.width='30px';
+					me._info_cb15.style.height='30px';
+					me._info_cb15.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb15.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb15);
 				}
 				else {
-					me._info_cb17.style.width='40px';
-					me._info_cb17.style.height='40px';
-					me._info_cb17.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb17.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb17);
+					me._info_cb15.style.width='40px';
+					me._info_cb15.style.height='40px';
+					me._info_cb15.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb15.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb15);
 				}
 			}
 		}
-		me._info_cb17.logicBlock_size();
-		me._info_cb17.logicBlock_scaling = function() {
+		me._info_cb15.logicBlock_size();
+		me._info_cb15.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohler_purist_faucet'] == true))
@@ -55136,25 +54980,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb17.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb17.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb17.ggCurrentLogicStateScaling == 0) {
-					me._info_cb17.ggParameter.sx = 1.3;
-					me._info_cb17.ggParameter.sy = 1.3;
-					me._info_cb17.style.transform=parameterToTransform(me._info_cb17.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb17);}, 850);
+			if (me._info_cb15.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb15.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb15.ggCurrentLogicStateScaling == 0) {
+					me._info_cb15.ggParameter.sx = 1.3;
+					me._info_cb15.ggParameter.sy = 1.3;
+					me._info_cb15.style.transform=parameterToTransform(me._info_cb15.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb15);}, 850);
 				}
 				else {
-					me._info_cb17.ggParameter.sx = 1;
-					me._info_cb17.ggParameter.sy = 1;
-					me._info_cb17.style.transform=parameterToTransform(me._info_cb17.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb17);}, 850);
+					me._info_cb15.ggParameter.sx = 1;
+					me._info_cb15.ggParameter.sy = 1;
+					me._info_cb15.style.transform=parameterToTransform(me._info_cb15.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb15);}, 850);
 				}
 			}
 		}
-		me._info_cb17.logicBlock_scaling();
-		me._info_cb17.logicBlock_visible = function() {
+		me._info_cb15.logicBlock_scaling();
+		me._info_cb15.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("17")))
@@ -55171,93 +55015,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb17.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb17.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb17.ggCurrentLogicStateVisible == 0) {
-					me._info_cb17.style.visibility=(Number(me._info_cb17.style.opacity)>0||!me._info_cb17.style.opacity)?'inherit':'hidden';
-					me._info_cb17.ggVisible=true;
+			if (me._info_cb15.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb15.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb15.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb15.ggCurrentLogicStateVisible == 0) {
+					me._info_cb15.style.visibility=(Number(me._info_cb15.style.opacity)>0||!me._info_cb15.style.opacity)?'inherit':'hidden';
+					me._info_cb15.ggVisible=true;
 				}
-				else if (me._info_cb17.ggCurrentLogicStateVisible == 1) {
-					me._info_cb17.style.visibility="hidden";
-					me._info_cb17.ggVisible=false;
+				else if (me._info_cb15.ggCurrentLogicStateVisible == 1) {
+					me._info_cb15.style.visibility="hidden";
+					me._info_cb15.ggVisible=false;
 				}
 				else {
-					me._info_cb17.style.visibility="hidden";
-					me._info_cb17.ggVisible=false;
+					me._info_cb15.style.visibility="hidden";
+					me._info_cb15.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb17.logicBlock_visible();
-		me._info_cb17.onclick=function (e) {
+		me._info_cb15.logicBlock_visible();
+		me._info_cb15.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb17.style.transition='none';
-			me._info_cb17.style.visibility='hidden';
-			me._info_cb17.ggVisible=false;
-			me._info_ob17.style.transition='none';
-			me._info_ob17.style.visibility=(Number(me._info_ob17.style.opacity)>0||!me._info_ob17.style.opacity)?'inherit':'hidden';
-			me._info_ob17.ggVisible=true;
+			me._info_cb15.style.transition='none';
+			me._info_cb15.style.visibility='hidden';
+			me._info_cb15.ggVisible=false;
+			me._info_ob15.style.transition='none';
+			me._info_ob15.style.visibility=(Number(me._info_ob15.style.opacity)>0||!me._info_ob15.style.opacity)?'inherit':'hidden';
+			me._info_ob15.ggVisible=true;
 		}
-		me._info_cb17.ggUpdatePosition=function (useTransition) {
+		me._info_cb15.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohler_purist_faucet.appendChild(me._info_cb17);
+		me._kohler_purist_faucet.appendChild(me._info_cb15);
 		me._kohler_purist_faucet.logicBlock_visible();
 		me.elementMouseOver['kohler_purist_faucet']=false;
 		me._background_17.logicBlock_size();
 		me._background_17.logicBlock_alpha();
-		me._close_info17.logicBlock_visible();
-		me._product_image17.logicBlock_size();
-		me._info_ob17.logicBlock_size();
-		me._info_ob17.logicBlock_scaling();
-		me._info_ob17.logicBlock_visible();
-		me._info_cb17.logicBlock_size();
-		me._info_cb17.logicBlock_scaling();
-		me._info_cb17.logicBlock_visible();
+		me._close_info15.logicBlock_visible();
+		me._product_image15.logicBlock_size();
+		me._info_ob15.logicBlock_size();
+		me._info_ob15.logicBlock_scaling();
+		me._info_ob15.logicBlock_visible();
+		me._info_cb15.logicBlock_size();
+		me._info_cb15.logicBlock_scaling();
+		me._info_cb15.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kohler_purist_faucet.logicBlock_visible();
 				me._background_17.logicBlock_size();
 				me._background_17.logicBlock_alpha();
-				me._close_info17.logicBlock_visible();
-				me._product_image17.logicBlock_size();
-				me._info_ob17.logicBlock_size();
-				me._info_ob17.logicBlock_visible();
-				me._info_cb17.logicBlock_size();
-				me._info_cb17.logicBlock_visible();
+				me._close_info15.logicBlock_visible();
+				me._product_image15.logicBlock_size();
+				me._info_ob15.logicBlock_size();
+				me._info_ob15.logicBlock_visible();
+				me._info_cb15.logicBlock_size();
+				me._info_cb15.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kohler_purist_faucet.logicBlock_visible();
 				me._background_17.logicBlock_size();
 				me._background_17.logicBlock_alpha();
-				me._close_info17.logicBlock_visible();
-				me._product_image17.logicBlock_size();
-				me._info_ob17.logicBlock_size();
-				me._info_ob17.logicBlock_visible();
-				me._info_cb17.logicBlock_size();
-				me._info_cb17.logicBlock_visible();
+				me._close_info15.logicBlock_visible();
+				me._product_image15.logicBlock_size();
+				me._info_ob15.logicBlock_size();
+				me._info_ob15.logicBlock_visible();
+				me._info_cb15.logicBlock_size();
+				me._info_cb15.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_17.logicBlock_size();
-				me._close_info17.logicBlock_visible();
-				me._product_image17.logicBlock_size();
-				me._info_ob17.logicBlock_size();
-				me._info_cb17.logicBlock_size();
+				me._close_info15.logicBlock_visible();
+				me._product_image15.logicBlock_size();
+				me._info_ob15.logicBlock_size();
+				me._info_cb15.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_17.logicBlock_alpha();
-				me._info_ob17.logicBlock_visible();
-				me._info_cb17.logicBlock_visible();
+				me._info_ob15.logicBlock_visible();
+				me._info_cb15.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info17.logicBlock_visible();
+				me._close_info15.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kohler_purist_faucet.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_17.logicBlock_size();
-				me._product_image17.logicBlock_size();
-				me._info_ob17.logicBlock_size();
-				me._info_cb17.logicBlock_size();
+				me._product_image15.logicBlock_size();
+				me._info_ob15.logicBlock_size();
+				me._info_cb15.logicBlock_size();
 			};
 			me.__div = me._kohler_purist_faucet;
 	};
@@ -55351,15 +55195,15 @@ me._map_pin_active.style.transform=hs; });
 		me._kohler_purist_floor_tub_filler_w_hand_shower.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['kohler_purist_floor_tub_filler_w_hand_shower']=true;
-			me._info_ob18.logicBlock_scaling();
-			me._info_cb18.logicBlock_scaling();
+			me._info_ob16.logicBlock_scaling();
+			me._info_cb16.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohler_purist_floor_tub_filler_w_hand_shower.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['kohler_purist_floor_tub_filler_w_hand_shower']=false;
-			me._info_ob18.logicBlock_scaling();
-			me._info_cb18.logicBlock_scaling();
+			me._info_ob16.logicBlock_scaling();
+			me._info_cb16.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._kohler_purist_floor_tub_filler_w_hand_shower.ggUpdatePosition=function (useTransition) {
@@ -55476,8 +55320,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_18.logicBlock_alpha();
 		me._background_18.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info18=document.createElement('div');
-		els=me._close_info18__text=document.createElement('div');
+		el=me._close_info16=document.createElement('div');
+		els=me._close_info16__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -55510,7 +55354,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info18.ggUpdateText=function() {
+		me._close_info16.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -55519,9 +55363,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info18.ggUpdateText();
+		me._close_info16.ggUpdateText();
 		el.appendChild(els);
-		me._close_info18.ggIsActive=function() {
+		me._close_info16.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -55533,7 +55377,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info18.logicBlock_visible = function() {
+		me._close_info16.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -55556,33 +55400,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info18.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info18.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info18.style.transition='';
-				if (me._close_info18.ggCurrentLogicStateVisible == 0) {
-					me._close_info18.style.visibility="hidden";
-					me._close_info18.ggVisible=false;
+			if (me._close_info16.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info16.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info16.style.transition='';
+				if (me._close_info16.ggCurrentLogicStateVisible == 0) {
+					me._close_info16.style.visibility="hidden";
+					me._close_info16.ggVisible=false;
 				}
-				else if (me._close_info18.ggCurrentLogicStateVisible == 1) {
-					me._close_info18.style.visibility=(Number(me._close_info18.style.opacity)>0||!me._close_info18.style.opacity)?'inherit':'hidden';
-					me._close_info18.ggVisible=true;
+				else if (me._close_info16.ggCurrentLogicStateVisible == 1) {
+					me._close_info16.style.visibility=(Number(me._close_info16.style.opacity)>0||!me._close_info16.style.opacity)?'inherit':'hidden';
+					me._close_info16.ggVisible=true;
 				}
-				else if (me._close_info18.ggCurrentLogicStateVisible == 2) {
-					me._close_info18.style.visibility="hidden";
-					me._close_info18.ggVisible=false;
+				else if (me._close_info16.ggCurrentLogicStateVisible == 2) {
+					me._close_info16.style.visibility="hidden";
+					me._close_info16.ggVisible=false;
 				}
 				else {
-					me._close_info18.style.visibility=(Number(me._close_info18.style.opacity)>0||!me._close_info18.style.opacity)?'inherit':'hidden';
-					me._close_info18.ggVisible=true;
+					me._close_info16.style.visibility=(Number(me._close_info16.style.opacity)>0||!me._close_info16.style.opacity)?'inherit':'hidden';
+					me._close_info16.ggVisible=true;
 				}
 			}
 		}
-		me._close_info18.logicBlock_visible();
-		me._close_info18.ggUpdatePosition=function (useTransition) {
+		me._close_info16.logicBlock_visible();
+		me._close_info16.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_18.appendChild(me._close_info18);
-		el=me._product_name18=document.createElement('div');
-		els=me._product_name18__text=document.createElement('div');
+		me._background_18.appendChild(me._close_info16);
+		el=me._product_name16=document.createElement('div');
+		els=me._product_name16__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -55615,18 +55459,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name18.ggUpdateText=function() {
+		me._product_name16.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Kohler\nPurist Faucet", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>KOHLER<\/strong><br \/>\nPurist Faucet<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name18.ggUpdateText();
+		me._product_name16.ggUpdateText();
 		el.appendChild(els);
-		me._product_name18.ggIsActive=function() {
+		me._product_name16.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -55638,13 +55482,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name18.ggUpdatePosition=function (useTransition) {
+		me._product_name16.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_18.appendChild(me._product_name18);
-		el=me._product_image18=document.createElement('div');
-		els=me._product_image18__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image18';
-		hs=basePath + 'images/product_image18.png';
+		me._background_18.appendChild(me._product_name16);
+		el=me._product_image16=document.createElement('div');
+		els=me._product_image16__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image16';
+		hs=basePath + 'images/product_image16.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -55672,7 +55516,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image18.ggIsActive=function() {
+		me._product_image16.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -55684,7 +55528,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image18.logicBlock_size = function() {
+		me._product_image16.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -55702,40 +55546,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image18.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image18.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image18.style.transition='width 0s, height 0s';
-				if (me._product_image18.ggCurrentLogicStateSize == 0) {
-					me._product_image18.style.width='450px';
-					me._product_image18.style.height='450px';
-					me._product_image18.style.left = 'calc(50% - (450px / 2))';
-					me._product_image18.style.top = 'calc(50% - (450px / 2))';
-					skin.updateSize(me._product_image18);
+			if (me._product_image16.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image16.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image16.style.transition='width 0s, height 0s';
+				if (me._product_image16.ggCurrentLogicStateSize == 0) {
+					me._product_image16.style.width='450px';
+					me._product_image16.style.height='450px';
+					me._product_image16.style.left = 'calc(50% - (450px / 2))';
+					me._product_image16.style.top = 'calc(50% - (450px / 2))';
+					skin.updateSize(me._product_image16);
 				}
-				else if (me._product_image18.ggCurrentLogicStateSize == 1) {
-					me._product_image18.style.width='250px';
-					me._product_image18.style.height='250px';
-					me._product_image18.style.left = 'calc(50% - (250px / 2))';
-					me._product_image18.style.top = 'calc(50% - (250px / 2))';
-					skin.updateSize(me._product_image18);
+				else if (me._product_image16.ggCurrentLogicStateSize == 1) {
+					me._product_image16.style.width='250px';
+					me._product_image16.style.height='250px';
+					me._product_image16.style.left = 'calc(50% - (250px / 2))';
+					me._product_image16.style.top = 'calc(50% - (250px / 2))';
+					skin.updateSize(me._product_image16);
 				}
 				else {
-					me._product_image18.style.width='450px';
-					me._product_image18.style.height='450px';
-					me._product_image18.style.left = 'calc(50% - (450px / 2))';
-					me._product_image18.style.top = 'calc(50% - (450px / 2))';
-					skin.updateSize(me._product_image18);
+					me._product_image16.style.width='450px';
+					me._product_image16.style.height='450px';
+					me._product_image16.style.left = 'calc(50% - (450px / 2))';
+					me._product_image16.style.top = 'calc(50% - (450px / 2))';
+					skin.updateSize(me._product_image16);
 				}
 			}
 		}
-		me._product_image18.logicBlock_size();
-		me._product_image18.ggUpdatePosition=function (useTransition) {
+		me._product_image16.logicBlock_size();
+		me._product_image16.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_18.appendChild(me._product_image18);
+		me._background_18.appendChild(me._product_image16);
 		me._kohler_purist_floor_tub_filler_w_hand_shower.appendChild(me._background_18);
-		el=me._info_ob18=document.createElement('div');
-		els=me._info_ob18__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob18';
+		el=me._info_ob16=document.createElement('div');
+		els=me._info_ob16__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob16';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -55774,7 +55618,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob18.ggIsActive=function() {
+		me._info_ob16.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -55786,7 +55630,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob18.logicBlock_size = function() {
+		me._info_ob16.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -55804,34 +55648,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob18.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob18.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob18.ggCurrentLogicStateSize == 0) {
-					me._info_ob18.style.width='40px';
-					me._info_ob18.style.height='40px';
-					me._info_ob18.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob18.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob18);
+			if (me._info_ob16.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob16.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob16.ggCurrentLogicStateSize == 0) {
+					me._info_ob16.style.width='40px';
+					me._info_ob16.style.height='40px';
+					me._info_ob16.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob16.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob16);
 				}
-				else if (me._info_ob18.ggCurrentLogicStateSize == 1) {
-					me._info_ob18.style.width='30px';
-					me._info_ob18.style.height='30px';
-					me._info_ob18.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob18.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob18);
+				else if (me._info_ob16.ggCurrentLogicStateSize == 1) {
+					me._info_ob16.style.width='30px';
+					me._info_ob16.style.height='30px';
+					me._info_ob16.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob16.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob16);
 				}
 				else {
-					me._info_ob18.style.width='40px';
-					me._info_ob18.style.height='40px';
-					me._info_ob18.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob18.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob18);
+					me._info_ob16.style.width='40px';
+					me._info_ob16.style.height='40px';
+					me._info_ob16.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob16.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob16);
 				}
 			}
 		}
-		me._info_ob18.logicBlock_size();
-		me._info_ob18.logicBlock_scaling = function() {
+		me._info_ob16.logicBlock_size();
+		me._info_ob16.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohler_purist_floor_tub_filler_w_hand_shower'] == true))
@@ -55842,25 +55686,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob18.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob18.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob18.ggCurrentLogicStateScaling == 0) {
-					me._info_ob18.ggParameter.sx = 1.3;
-					me._info_ob18.ggParameter.sy = 1.3;
-					me._info_ob18.style.transform=parameterToTransform(me._info_ob18.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob18);}, 850);
+			if (me._info_ob16.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob16.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob16.ggCurrentLogicStateScaling == 0) {
+					me._info_ob16.ggParameter.sx = 1.3;
+					me._info_ob16.ggParameter.sy = 1.3;
+					me._info_ob16.style.transform=parameterToTransform(me._info_ob16.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob16);}, 850);
 				}
 				else {
-					me._info_ob18.ggParameter.sx = 1;
-					me._info_ob18.ggParameter.sy = 1;
-					me._info_ob18.style.transform=parameterToTransform(me._info_ob18.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob18);}, 850);
+					me._info_ob16.ggParameter.sx = 1;
+					me._info_ob16.ggParameter.sy = 1;
+					me._info_ob16.style.transform=parameterToTransform(me._info_ob16.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob16);}, 850);
 				}
 			}
 		}
-		me._info_ob18.logicBlock_scaling();
-		me._info_ob18.logicBlock_visible = function() {
+		me._info_ob16.logicBlock_scaling();
+		me._info_ob16.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("18")))
@@ -55877,25 +55721,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob18.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob18.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob18.ggCurrentLogicStateVisible == 0) {
-					me._info_ob18.style.visibility=(Number(me._info_ob18.style.opacity)>0||!me._info_ob18.style.opacity)?'inherit':'hidden';
-					me._info_ob18.ggVisible=true;
+			if (me._info_ob16.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob16.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob16.ggCurrentLogicStateVisible == 0) {
+					me._info_ob16.style.visibility=(Number(me._info_ob16.style.opacity)>0||!me._info_ob16.style.opacity)?'inherit':'hidden';
+					me._info_ob16.ggVisible=true;
 				}
-				else if (me._info_ob18.ggCurrentLogicStateVisible == 1) {
-					me._info_ob18.style.visibility="hidden";
-					me._info_ob18.ggVisible=false;
+				else if (me._info_ob16.ggCurrentLogicStateVisible == 1) {
+					me._info_ob16.style.visibility="hidden";
+					me._info_ob16.ggVisible=false;
 				}
 				else {
-					me._info_ob18.style.visibility=(Number(me._info_ob18.style.opacity)>0||!me._info_ob18.style.opacity)?'inherit':'hidden';
-					me._info_ob18.ggVisible=true;
+					me._info_ob16.style.visibility=(Number(me._info_ob16.style.opacity)>0||!me._info_ob16.style.opacity)?'inherit':'hidden';
+					me._info_ob16.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob18.logicBlock_visible();
-		me._info_ob18.onclick=function (e) {
+		me._info_ob16.logicBlock_visible();
+		me._info_ob16.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_18.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -55983,19 +55827,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("18.00"));
-			me._info_ob18.style.transition='none';
-			me._info_ob18.style.visibility='hidden';
-			me._info_ob18.ggVisible=false;
-			me._info_cb18.style.transition='none';
-			me._info_cb18.style.visibility=(Number(me._info_cb18.style.opacity)>0||!me._info_cb18.style.opacity)?'inherit':'hidden';
-			me._info_cb18.ggVisible=true;
+			me._info_ob16.style.transition='none';
+			me._info_ob16.style.visibility='hidden';
+			me._info_ob16.ggVisible=false;
+			me._info_cb16.style.transition='none';
+			me._info_cb16.style.visibility=(Number(me._info_cb16.style.opacity)>0||!me._info_cb16.style.opacity)?'inherit':'hidden';
+			me._info_cb16.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob18.ggUpdatePosition=function (useTransition) {
+		me._info_ob16.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohler_purist_floor_tub_filler_w_hand_shower.appendChild(me._info_ob18);
-		el=me._info_cb18=document.createElement('div');
-		els=me._info_cb18__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb18';
+		me._kohler_purist_floor_tub_filler_w_hand_shower.appendChild(me._info_ob16);
+		el=me._info_cb16=document.createElement('div');
+		els=me._info_cb16__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb16';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -56035,7 +55884,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb18.ggIsActive=function() {
+		me._info_cb16.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -56047,7 +55896,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb18.logicBlock_size = function() {
+		me._info_cb16.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -56065,34 +55914,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb18.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb18.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb18.ggCurrentLogicStateSize == 0) {
-					me._info_cb18.style.width='40px';
-					me._info_cb18.style.height='40px';
-					me._info_cb18.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb18.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb18);
+			if (me._info_cb16.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb16.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb16.ggCurrentLogicStateSize == 0) {
+					me._info_cb16.style.width='40px';
+					me._info_cb16.style.height='40px';
+					me._info_cb16.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb16.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb16);
 				}
-				else if (me._info_cb18.ggCurrentLogicStateSize == 1) {
-					me._info_cb18.style.width='30px';
-					me._info_cb18.style.height='30px';
-					me._info_cb18.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb18.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb18);
+				else if (me._info_cb16.ggCurrentLogicStateSize == 1) {
+					me._info_cb16.style.width='30px';
+					me._info_cb16.style.height='30px';
+					me._info_cb16.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb16.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb16);
 				}
 				else {
-					me._info_cb18.style.width='40px';
-					me._info_cb18.style.height='40px';
-					me._info_cb18.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb18.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb18);
+					me._info_cb16.style.width='40px';
+					me._info_cb16.style.height='40px';
+					me._info_cb16.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb16.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb16);
 				}
 			}
 		}
-		me._info_cb18.logicBlock_size();
-		me._info_cb18.logicBlock_scaling = function() {
+		me._info_cb16.logicBlock_size();
+		me._info_cb16.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['kohler_purist_floor_tub_filler_w_hand_shower'] == true))
@@ -56103,25 +55952,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb18.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb18.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb18.ggCurrentLogicStateScaling == 0) {
-					me._info_cb18.ggParameter.sx = 1.3;
-					me._info_cb18.ggParameter.sy = 1.3;
-					me._info_cb18.style.transform=parameterToTransform(me._info_cb18.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb18);}, 850);
+			if (me._info_cb16.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb16.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb16.ggCurrentLogicStateScaling == 0) {
+					me._info_cb16.ggParameter.sx = 1.3;
+					me._info_cb16.ggParameter.sy = 1.3;
+					me._info_cb16.style.transform=parameterToTransform(me._info_cb16.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb16);}, 850);
 				}
 				else {
-					me._info_cb18.ggParameter.sx = 1;
-					me._info_cb18.ggParameter.sy = 1;
-					me._info_cb18.style.transform=parameterToTransform(me._info_cb18.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb18);}, 850);
+					me._info_cb16.ggParameter.sx = 1;
+					me._info_cb16.ggParameter.sy = 1;
+					me._info_cb16.style.transform=parameterToTransform(me._info_cb16.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb16);}, 850);
 				}
 			}
 		}
-		me._info_cb18.logicBlock_scaling();
-		me._info_cb18.logicBlock_visible = function() {
+		me._info_cb16.logicBlock_scaling();
+		me._info_cb16.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("18")))
@@ -56138,93 +55987,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb18.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb18.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb18.ggCurrentLogicStateVisible == 0) {
-					me._info_cb18.style.visibility=(Number(me._info_cb18.style.opacity)>0||!me._info_cb18.style.opacity)?'inherit':'hidden';
-					me._info_cb18.ggVisible=true;
+			if (me._info_cb16.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb16.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb16.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb16.ggCurrentLogicStateVisible == 0) {
+					me._info_cb16.style.visibility=(Number(me._info_cb16.style.opacity)>0||!me._info_cb16.style.opacity)?'inherit':'hidden';
+					me._info_cb16.ggVisible=true;
 				}
-				else if (me._info_cb18.ggCurrentLogicStateVisible == 1) {
-					me._info_cb18.style.visibility="hidden";
-					me._info_cb18.ggVisible=false;
+				else if (me._info_cb16.ggCurrentLogicStateVisible == 1) {
+					me._info_cb16.style.visibility="hidden";
+					me._info_cb16.ggVisible=false;
 				}
 				else {
-					me._info_cb18.style.visibility="hidden";
-					me._info_cb18.ggVisible=false;
+					me._info_cb16.style.visibility="hidden";
+					me._info_cb16.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb18.logicBlock_visible();
-		me._info_cb18.onclick=function (e) {
+		me._info_cb16.logicBlock_visible();
+		me._info_cb16.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb18.style.transition='none';
-			me._info_cb18.style.visibility='hidden';
-			me._info_cb18.ggVisible=false;
-			me._info_ob18.style.transition='none';
-			me._info_ob18.style.visibility=(Number(me._info_ob18.style.opacity)>0||!me._info_ob18.style.opacity)?'inherit':'hidden';
-			me._info_ob18.ggVisible=true;
+			me._info_cb16.style.transition='none';
+			me._info_cb16.style.visibility='hidden';
+			me._info_cb16.ggVisible=false;
+			me._info_ob16.style.transition='none';
+			me._info_ob16.style.visibility=(Number(me._info_ob16.style.opacity)>0||!me._info_ob16.style.opacity)?'inherit':'hidden';
+			me._info_ob16.ggVisible=true;
 		}
-		me._info_cb18.ggUpdatePosition=function (useTransition) {
+		me._info_cb16.ggUpdatePosition=function (useTransition) {
 		}
-		me._kohler_purist_floor_tub_filler_w_hand_shower.appendChild(me._info_cb18);
+		me._kohler_purist_floor_tub_filler_w_hand_shower.appendChild(me._info_cb16);
 		me._kohler_purist_floor_tub_filler_w_hand_shower.logicBlock_visible();
 		me.elementMouseOver['kohler_purist_floor_tub_filler_w_hand_shower']=false;
 		me._background_18.logicBlock_size();
 		me._background_18.logicBlock_alpha();
-		me._close_info18.logicBlock_visible();
-		me._product_image18.logicBlock_size();
-		me._info_ob18.logicBlock_size();
-		me._info_ob18.logicBlock_scaling();
-		me._info_ob18.logicBlock_visible();
-		me._info_cb18.logicBlock_size();
-		me._info_cb18.logicBlock_scaling();
-		me._info_cb18.logicBlock_visible();
+		me._close_info16.logicBlock_visible();
+		me._product_image16.logicBlock_size();
+		me._info_ob16.logicBlock_size();
+		me._info_ob16.logicBlock_scaling();
+		me._info_ob16.logicBlock_visible();
+		me._info_cb16.logicBlock_size();
+		me._info_cb16.logicBlock_scaling();
+		me._info_cb16.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._kohler_purist_floor_tub_filler_w_hand_shower.logicBlock_visible();
 				me._background_18.logicBlock_size();
 				me._background_18.logicBlock_alpha();
-				me._close_info18.logicBlock_visible();
-				me._product_image18.logicBlock_size();
-				me._info_ob18.logicBlock_size();
-				me._info_ob18.logicBlock_visible();
-				me._info_cb18.logicBlock_size();
-				me._info_cb18.logicBlock_visible();
+				me._close_info16.logicBlock_visible();
+				me._product_image16.logicBlock_size();
+				me._info_ob16.logicBlock_size();
+				me._info_ob16.logicBlock_visible();
+				me._info_cb16.logicBlock_size();
+				me._info_cb16.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._kohler_purist_floor_tub_filler_w_hand_shower.logicBlock_visible();
 				me._background_18.logicBlock_size();
 				me._background_18.logicBlock_alpha();
-				me._close_info18.logicBlock_visible();
-				me._product_image18.logicBlock_size();
-				me._info_ob18.logicBlock_size();
-				me._info_ob18.logicBlock_visible();
-				me._info_cb18.logicBlock_size();
-				me._info_cb18.logicBlock_visible();
+				me._close_info16.logicBlock_visible();
+				me._product_image16.logicBlock_size();
+				me._info_ob16.logicBlock_size();
+				me._info_ob16.logicBlock_visible();
+				me._info_cb16.logicBlock_size();
+				me._info_cb16.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_18.logicBlock_size();
-				me._close_info18.logicBlock_visible();
-				me._product_image18.logicBlock_size();
-				me._info_ob18.logicBlock_size();
-				me._info_cb18.logicBlock_size();
+				me._close_info16.logicBlock_visible();
+				me._product_image16.logicBlock_size();
+				me._info_ob16.logicBlock_size();
+				me._info_cb16.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_18.logicBlock_alpha();
-				me._info_ob18.logicBlock_visible();
-				me._info_cb18.logicBlock_visible();
+				me._info_ob16.logicBlock_visible();
+				me._info_cb16.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info18.logicBlock_visible();
+				me._close_info16.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._kohler_purist_floor_tub_filler_w_hand_shower.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_18.logicBlock_size();
-				me._product_image18.logicBlock_size();
-				me._info_ob18.logicBlock_size();
-				me._info_cb18.logicBlock_size();
+				me._product_image16.logicBlock_size();
+				me._info_ob16.logicBlock_size();
+				me._info_cb16.logicBlock_size();
 			};
 			me.__div = me._kohler_purist_floor_tub_filler_w_hand_shower;
 	};
@@ -56318,15 +56167,15 @@ me._map_pin_active.style.transform=hs; });
 		me._arbor_dc_ceiling_fan.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['arbor_dc_ceiling_fan']=true;
-			me._info_ob19.logicBlock_scaling();
-			me._info_cb19.logicBlock_scaling();
+			me._info_ob17.logicBlock_scaling();
+			me._info_cb17.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._arbor_dc_ceiling_fan.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['arbor_dc_ceiling_fan']=false;
-			me._info_ob19.logicBlock_scaling();
-			me._info_cb19.logicBlock_scaling();
+			me._info_ob17.logicBlock_scaling();
+			me._info_cb17.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._arbor_dc_ceiling_fan.ggUpdatePosition=function (useTransition) {
@@ -56443,8 +56292,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_19.logicBlock_alpha();
 		me._background_19.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info19=document.createElement('div');
-		els=me._close_info19__text=document.createElement('div');
+		el=me._close_info17=document.createElement('div');
+		els=me._close_info17__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -56477,7 +56326,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info19.ggUpdateText=function() {
+		me._close_info17.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -56486,9 +56335,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info19.ggUpdateText();
+		me._close_info17.ggUpdateText();
 		el.appendChild(els);
-		me._close_info19.ggIsActive=function() {
+		me._close_info17.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -56500,7 +56349,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info19.logicBlock_visible = function() {
+		me._close_info17.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -56523,33 +56372,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info19.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info19.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info19.style.transition='';
-				if (me._close_info19.ggCurrentLogicStateVisible == 0) {
-					me._close_info19.style.visibility="hidden";
-					me._close_info19.ggVisible=false;
+			if (me._close_info17.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info17.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info17.style.transition='';
+				if (me._close_info17.ggCurrentLogicStateVisible == 0) {
+					me._close_info17.style.visibility="hidden";
+					me._close_info17.ggVisible=false;
 				}
-				else if (me._close_info19.ggCurrentLogicStateVisible == 1) {
-					me._close_info19.style.visibility=(Number(me._close_info19.style.opacity)>0||!me._close_info19.style.opacity)?'inherit':'hidden';
-					me._close_info19.ggVisible=true;
+				else if (me._close_info17.ggCurrentLogicStateVisible == 1) {
+					me._close_info17.style.visibility=(Number(me._close_info17.style.opacity)>0||!me._close_info17.style.opacity)?'inherit':'hidden';
+					me._close_info17.ggVisible=true;
 				}
-				else if (me._close_info19.ggCurrentLogicStateVisible == 2) {
-					me._close_info19.style.visibility="hidden";
-					me._close_info19.ggVisible=false;
+				else if (me._close_info17.ggCurrentLogicStateVisible == 2) {
+					me._close_info17.style.visibility="hidden";
+					me._close_info17.ggVisible=false;
 				}
 				else {
-					me._close_info19.style.visibility=(Number(me._close_info19.style.opacity)>0||!me._close_info19.style.opacity)?'inherit':'hidden';
-					me._close_info19.ggVisible=true;
+					me._close_info17.style.visibility=(Number(me._close_info17.style.opacity)>0||!me._close_info17.style.opacity)?'inherit':'hidden';
+					me._close_info17.ggVisible=true;
 				}
 			}
 		}
-		me._close_info19.logicBlock_visible();
-		me._close_info19.ggUpdatePosition=function (useTransition) {
+		me._close_info17.logicBlock_visible();
+		me._close_info17.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_19.appendChild(me._close_info19);
-		el=me._product_name19=document.createElement('div');
-		els=me._product_name19__text=document.createElement('div');
+		me._background_19.appendChild(me._close_info17);
+		el=me._product_name17=document.createElement('div');
+		els=me._product_name17__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -56582,18 +56431,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name19.ggUpdateText=function() {
+		me._product_name17.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Arbor DC Ceiling Fan", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>LIGHTOLOGY<\/strong><br \/>\nArbor DC Ceiling Fan<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name19.ggUpdateText();
+		me._product_name17.ggUpdateText();
 		el.appendChild(els);
-		me._product_name19.ggIsActive=function() {
+		me._product_name17.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -56605,13 +56454,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name19.ggUpdatePosition=function (useTransition) {
+		me._product_name17.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_19.appendChild(me._product_name19);
-		el=me._product_image19=document.createElement('div');
-		els=me._product_image19__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image19';
-		hs=basePath + 'images/product_image19.png';
+		me._background_19.appendChild(me._product_name17);
+		el=me._product_image17=document.createElement('div');
+		els=me._product_image17__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image17';
+		hs=basePath + 'images/product_image17.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -56639,7 +56488,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image19.ggIsActive=function() {
+		me._product_image17.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -56651,7 +56500,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image19.logicBlock_size = function() {
+		me._product_image17.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -56669,40 +56518,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image19.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image19.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image19.style.transition='width 0s, height 0s';
-				if (me._product_image19.ggCurrentLogicStateSize == 0) {
-					me._product_image19.style.width='400px';
-					me._product_image19.style.height='400px';
-					me._product_image19.style.left = 'calc(50% - (400px / 2))';
-					me._product_image19.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image19);
+			if (me._product_image17.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image17.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image17.style.transition='width 0s, height 0s';
+				if (me._product_image17.ggCurrentLogicStateSize == 0) {
+					me._product_image17.style.width='400px';
+					me._product_image17.style.height='400px';
+					me._product_image17.style.left = 'calc(50% - (400px / 2))';
+					me._product_image17.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image17);
 				}
-				else if (me._product_image19.ggCurrentLogicStateSize == 1) {
-					me._product_image19.style.width='250px';
-					me._product_image19.style.height='250px';
-					me._product_image19.style.left = 'calc(50% - (250px / 2))';
-					me._product_image19.style.top = 'calc(50% - (250px / 2))';
-					skin.updateSize(me._product_image19);
+				else if (me._product_image17.ggCurrentLogicStateSize == 1) {
+					me._product_image17.style.width='250px';
+					me._product_image17.style.height='250px';
+					me._product_image17.style.left = 'calc(50% - (250px / 2))';
+					me._product_image17.style.top = 'calc(50% - (250px / 2))';
+					skin.updateSize(me._product_image17);
 				}
 				else {
-					me._product_image19.style.width='400px';
-					me._product_image19.style.height='400px';
-					me._product_image19.style.left = 'calc(50% - (400px / 2))';
-					me._product_image19.style.top = 'calc(50% - (400px / 2))';
-					skin.updateSize(me._product_image19);
+					me._product_image17.style.width='400px';
+					me._product_image17.style.height='400px';
+					me._product_image17.style.left = 'calc(50% - (400px / 2))';
+					me._product_image17.style.top = 'calc(50% - (400px / 2))';
+					skin.updateSize(me._product_image17);
 				}
 			}
 		}
-		me._product_image19.logicBlock_size();
-		me._product_image19.ggUpdatePosition=function (useTransition) {
+		me._product_image17.logicBlock_size();
+		me._product_image17.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_19.appendChild(me._product_image19);
+		me._background_19.appendChild(me._product_image17);
 		me._arbor_dc_ceiling_fan.appendChild(me._background_19);
-		el=me._info_ob19=document.createElement('div');
-		els=me._info_ob19__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob19';
+		el=me._info_ob17=document.createElement('div');
+		els=me._info_ob17__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob17';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -56744,7 +56593,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob19.ggIsActive=function() {
+		me._info_ob17.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -56756,7 +56605,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob19.logicBlock_size = function() {
+		me._info_ob17.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -56774,34 +56623,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob19.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob19.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob19.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob19.ggCurrentLogicStateSize == 0) {
-					me._info_ob19.style.width='40px';
-					me._info_ob19.style.height='40px';
-					me._info_ob19.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob19.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob19);
+			if (me._info_ob17.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob17.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob17.ggCurrentLogicStateSize == 0) {
+					me._info_ob17.style.width='40px';
+					me._info_ob17.style.height='40px';
+					me._info_ob17.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob17.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob17);
 				}
-				else if (me._info_ob19.ggCurrentLogicStateSize == 1) {
-					me._info_ob19.style.width='30px';
-					me._info_ob19.style.height='30px';
-					me._info_ob19.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob19.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob19);
+				else if (me._info_ob17.ggCurrentLogicStateSize == 1) {
+					me._info_ob17.style.width='30px';
+					me._info_ob17.style.height='30px';
+					me._info_ob17.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob17.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob17);
 				}
 				else {
-					me._info_ob19.style.width='40px';
-					me._info_ob19.style.height='40px';
-					me._info_ob19.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob19.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob19);
+					me._info_ob17.style.width='40px';
+					me._info_ob17.style.height='40px';
+					me._info_ob17.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob17.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob17);
 				}
 			}
 		}
-		me._info_ob19.logicBlock_size();
-		me._info_ob19.logicBlock_scaling = function() {
+		me._info_ob17.logicBlock_size();
+		me._info_ob17.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['arbor_dc_ceiling_fan'] == true))
@@ -56812,25 +56661,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob19.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob19.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob19.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob19.ggCurrentLogicStateScaling == 0) {
-					me._info_ob19.ggParameter.sx = 1.3;
-					me._info_ob19.ggParameter.sy = 1.3;
-					me._info_ob19.style.transform=parameterToTransform(me._info_ob19.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob19);}, 850);
+			if (me._info_ob17.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob17.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob17.ggCurrentLogicStateScaling == 0) {
+					me._info_ob17.ggParameter.sx = 1.3;
+					me._info_ob17.ggParameter.sy = 1.3;
+					me._info_ob17.style.transform=parameterToTransform(me._info_ob17.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob17);}, 850);
 				}
 				else {
-					me._info_ob19.ggParameter.sx = 1;
-					me._info_ob19.ggParameter.sy = 1;
-					me._info_ob19.style.transform=parameterToTransform(me._info_ob19.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob19);}, 850);
+					me._info_ob17.ggParameter.sx = 1;
+					me._info_ob17.ggParameter.sy = 1;
+					me._info_ob17.style.transform=parameterToTransform(me._info_ob17.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob17);}, 850);
 				}
 			}
 		}
-		me._info_ob19.logicBlock_scaling();
-		me._info_ob19.logicBlock_visible = function() {
+		me._info_ob17.logicBlock_scaling();
+		me._info_ob17.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("19")))
@@ -56847,25 +56696,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob19.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob19.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob19.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob19.ggCurrentLogicStateVisible == 0) {
-					me._info_ob19.style.visibility=(Number(me._info_ob19.style.opacity)>0||!me._info_ob19.style.opacity)?'inherit':'hidden';
-					me._info_ob19.ggVisible=true;
+			if (me._info_ob17.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob17.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob17.ggCurrentLogicStateVisible == 0) {
+					me._info_ob17.style.visibility=(Number(me._info_ob17.style.opacity)>0||!me._info_ob17.style.opacity)?'inherit':'hidden';
+					me._info_ob17.ggVisible=true;
 				}
-				else if (me._info_ob19.ggCurrentLogicStateVisible == 1) {
-					me._info_ob19.style.visibility="hidden";
-					me._info_ob19.ggVisible=false;
+				else if (me._info_ob17.ggCurrentLogicStateVisible == 1) {
+					me._info_ob17.style.visibility="hidden";
+					me._info_ob17.ggVisible=false;
 				}
 				else {
-					me._info_ob19.style.visibility=(Number(me._info_ob19.style.opacity)>0||!me._info_ob19.style.opacity)?'inherit':'hidden';
-					me._info_ob19.ggVisible=true;
+					me._info_ob17.style.visibility=(Number(me._info_ob17.style.opacity)>0||!me._info_ob17.style.opacity)?'inherit':'hidden';
+					me._info_ob17.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob19.logicBlock_visible();
-		me._info_ob19.onclick=function (e) {
+		me._info_ob17.logicBlock_visible();
+		me._info_ob17.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_19.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -56953,19 +56802,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("19.00"));
-			me._info_ob19.style.transition='none';
-			me._info_ob19.style.visibility='hidden';
-			me._info_ob19.ggVisible=false;
-			me._info_cb19.style.transition='none';
-			me._info_cb19.style.visibility=(Number(me._info_cb19.style.opacity)>0||!me._info_cb19.style.opacity)?'inherit':'hidden';
-			me._info_cb19.ggVisible=true;
+			me._info_ob17.style.transition='none';
+			me._info_ob17.style.visibility='hidden';
+			me._info_ob17.ggVisible=false;
+			me._info_cb17.style.transition='none';
+			me._info_cb17.style.visibility=(Number(me._info_cb17.style.opacity)>0||!me._info_cb17.style.opacity)?'inherit':'hidden';
+			me._info_cb17.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob19.ggUpdatePosition=function (useTransition) {
+		me._info_ob17.ggUpdatePosition=function (useTransition) {
 		}
-		me._arbor_dc_ceiling_fan.appendChild(me._info_ob19);
-		el=me._info_cb19=document.createElement('div');
-		els=me._info_cb19__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb19';
+		me._arbor_dc_ceiling_fan.appendChild(me._info_ob17);
+		el=me._info_cb17=document.createElement('div');
+		els=me._info_cb17__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb17';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
 			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
 			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
@@ -57008,7 +56862,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb19.ggIsActive=function() {
+		me._info_cb17.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -57020,7 +56874,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb19.logicBlock_size = function() {
+		me._info_cb17.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -57038,34 +56892,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb19.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb19.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb19.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb19.ggCurrentLogicStateSize == 0) {
-					me._info_cb19.style.width='40px';
-					me._info_cb19.style.height='40px';
-					me._info_cb19.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb19.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb19);
+			if (me._info_cb17.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb17.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb17.ggCurrentLogicStateSize == 0) {
+					me._info_cb17.style.width='40px';
+					me._info_cb17.style.height='40px';
+					me._info_cb17.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb17.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb17);
 				}
-				else if (me._info_cb19.ggCurrentLogicStateSize == 1) {
-					me._info_cb19.style.width='30px';
-					me._info_cb19.style.height='30px';
-					me._info_cb19.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb19.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb19);
+				else if (me._info_cb17.ggCurrentLogicStateSize == 1) {
+					me._info_cb17.style.width='30px';
+					me._info_cb17.style.height='30px';
+					me._info_cb17.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb17.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb17);
 				}
 				else {
-					me._info_cb19.style.width='40px';
-					me._info_cb19.style.height='40px';
-					me._info_cb19.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb19.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb19);
+					me._info_cb17.style.width='40px';
+					me._info_cb17.style.height='40px';
+					me._info_cb17.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb17.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb17);
 				}
 			}
 		}
-		me._info_cb19.logicBlock_size();
-		me._info_cb19.logicBlock_scaling = function() {
+		me._info_cb17.logicBlock_size();
+		me._info_cb17.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['arbor_dc_ceiling_fan'] == true))
@@ -57076,25 +56930,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb19.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb19.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb19.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb19.ggCurrentLogicStateScaling == 0) {
-					me._info_cb19.ggParameter.sx = 1.3;
-					me._info_cb19.ggParameter.sy = 1.3;
-					me._info_cb19.style.transform=parameterToTransform(me._info_cb19.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb19);}, 850);
+			if (me._info_cb17.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb17.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb17.ggCurrentLogicStateScaling == 0) {
+					me._info_cb17.ggParameter.sx = 1.3;
+					me._info_cb17.ggParameter.sy = 1.3;
+					me._info_cb17.style.transform=parameterToTransform(me._info_cb17.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb17);}, 850);
 				}
 				else {
-					me._info_cb19.ggParameter.sx = 1;
-					me._info_cb19.ggParameter.sy = 1;
-					me._info_cb19.style.transform=parameterToTransform(me._info_cb19.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb19);}, 850);
+					me._info_cb17.ggParameter.sx = 1;
+					me._info_cb17.ggParameter.sy = 1;
+					me._info_cb17.style.transform=parameterToTransform(me._info_cb17.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb17);}, 850);
 				}
 			}
 		}
-		me._info_cb19.logicBlock_scaling();
-		me._info_cb19.logicBlock_visible = function() {
+		me._info_cb17.logicBlock_scaling();
+		me._info_cb17.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("19")))
@@ -57111,93 +56965,93 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb19.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb19.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb19.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb19.ggCurrentLogicStateVisible == 0) {
-					me._info_cb19.style.visibility=(Number(me._info_cb19.style.opacity)>0||!me._info_cb19.style.opacity)?'inherit':'hidden';
-					me._info_cb19.ggVisible=true;
+			if (me._info_cb17.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb17.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb17.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb17.ggCurrentLogicStateVisible == 0) {
+					me._info_cb17.style.visibility=(Number(me._info_cb17.style.opacity)>0||!me._info_cb17.style.opacity)?'inherit':'hidden';
+					me._info_cb17.ggVisible=true;
 				}
-				else if (me._info_cb19.ggCurrentLogicStateVisible == 1) {
-					me._info_cb19.style.visibility="hidden";
-					me._info_cb19.ggVisible=false;
+				else if (me._info_cb17.ggCurrentLogicStateVisible == 1) {
+					me._info_cb17.style.visibility="hidden";
+					me._info_cb17.ggVisible=false;
 				}
 				else {
-					me._info_cb19.style.visibility="hidden";
-					me._info_cb19.ggVisible=false;
+					me._info_cb17.style.visibility="hidden";
+					me._info_cb17.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb19.logicBlock_visible();
-		me._info_cb19.onclick=function (e) {
+		me._info_cb17.logicBlock_visible();
+		me._info_cb17.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb19.style.transition='none';
-			me._info_cb19.style.visibility='hidden';
-			me._info_cb19.ggVisible=false;
-			me._info_ob19.style.transition='none';
-			me._info_ob19.style.visibility=(Number(me._info_ob19.style.opacity)>0||!me._info_ob19.style.opacity)?'inherit':'hidden';
-			me._info_ob19.ggVisible=true;
+			me._info_cb17.style.transition='none';
+			me._info_cb17.style.visibility='hidden';
+			me._info_cb17.ggVisible=false;
+			me._info_ob17.style.transition='none';
+			me._info_ob17.style.visibility=(Number(me._info_ob17.style.opacity)>0||!me._info_ob17.style.opacity)?'inherit':'hidden';
+			me._info_ob17.ggVisible=true;
 		}
-		me._info_cb19.ggUpdatePosition=function (useTransition) {
+		me._info_cb17.ggUpdatePosition=function (useTransition) {
 		}
-		me._arbor_dc_ceiling_fan.appendChild(me._info_cb19);
+		me._arbor_dc_ceiling_fan.appendChild(me._info_cb17);
 		me._arbor_dc_ceiling_fan.logicBlock_visible();
 		me.elementMouseOver['arbor_dc_ceiling_fan']=false;
 		me._background_19.logicBlock_size();
 		me._background_19.logicBlock_alpha();
-		me._close_info19.logicBlock_visible();
-		me._product_image19.logicBlock_size();
-		me._info_ob19.logicBlock_size();
-		me._info_ob19.logicBlock_scaling();
-		me._info_ob19.logicBlock_visible();
-		me._info_cb19.logicBlock_size();
-		me._info_cb19.logicBlock_scaling();
-		me._info_cb19.logicBlock_visible();
+		me._close_info17.logicBlock_visible();
+		me._product_image17.logicBlock_size();
+		me._info_ob17.logicBlock_size();
+		me._info_ob17.logicBlock_scaling();
+		me._info_ob17.logicBlock_visible();
+		me._info_cb17.logicBlock_size();
+		me._info_cb17.logicBlock_scaling();
+		me._info_cb17.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._arbor_dc_ceiling_fan.logicBlock_visible();
 				me._background_19.logicBlock_size();
 				me._background_19.logicBlock_alpha();
-				me._close_info19.logicBlock_visible();
-				me._product_image19.logicBlock_size();
-				me._info_ob19.logicBlock_size();
-				me._info_ob19.logicBlock_visible();
-				me._info_cb19.logicBlock_size();
-				me._info_cb19.logicBlock_visible();
+				me._close_info17.logicBlock_visible();
+				me._product_image17.logicBlock_size();
+				me._info_ob17.logicBlock_size();
+				me._info_ob17.logicBlock_visible();
+				me._info_cb17.logicBlock_size();
+				me._info_cb17.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._arbor_dc_ceiling_fan.logicBlock_visible();
 				me._background_19.logicBlock_size();
 				me._background_19.logicBlock_alpha();
-				me._close_info19.logicBlock_visible();
-				me._product_image19.logicBlock_size();
-				me._info_ob19.logicBlock_size();
-				me._info_ob19.logicBlock_visible();
-				me._info_cb19.logicBlock_size();
-				me._info_cb19.logicBlock_visible();
+				me._close_info17.logicBlock_visible();
+				me._product_image17.logicBlock_size();
+				me._info_ob17.logicBlock_size();
+				me._info_ob17.logicBlock_visible();
+				me._info_cb17.logicBlock_size();
+				me._info_cb17.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_19.logicBlock_size();
-				me._close_info19.logicBlock_visible();
-				me._product_image19.logicBlock_size();
-				me._info_ob19.logicBlock_size();
-				me._info_cb19.logicBlock_size();
+				me._close_info17.logicBlock_visible();
+				me._product_image17.logicBlock_size();
+				me._info_ob17.logicBlock_size();
+				me._info_cb17.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_19.logicBlock_alpha();
-				me._info_ob19.logicBlock_visible();
-				me._info_cb19.logicBlock_visible();
+				me._info_ob17.logicBlock_visible();
+				me._info_cb17.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info19.logicBlock_visible();
+				me._close_info17.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._arbor_dc_ceiling_fan.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_19.logicBlock_size();
-				me._product_image19.logicBlock_size();
-				me._info_ob19.logicBlock_size();
-				me._info_cb19.logicBlock_size();
+				me._product_image17.logicBlock_size();
+				me._info_ob17.logicBlock_size();
+				me._info_cb17.logicBlock_size();
 			};
 			me.__div = me._arbor_dc_ceiling_fan;
 	};
@@ -57291,15 +57145,15 @@ me._map_pin_active.style.transform=hs; });
 		me._signature_hardwareboyce_free_standing_tub.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
 			me.elementMouseOver['signature_hardwareboyce_free_standing_tub']=true;
-			me._info_ob20.logicBlock_scaling();
-			me._info_cb20.logicBlock_scaling();
+			me._info_ob18.logicBlock_scaling();
+			me._info_cb18.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._signature_hardwareboyce_free_standing_tub.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
 			me.elementMouseOver['signature_hardwareboyce_free_standing_tub']=false;
-			me._info_ob20.logicBlock_scaling();
-			me._info_cb20.logicBlock_scaling();
+			me._info_ob18.logicBlock_scaling();
+			me._info_cb18.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
 		me._signature_hardwareboyce_free_standing_tub.ggUpdatePosition=function (useTransition) {
@@ -57416,8 +57270,8 @@ me._map_pin_active.style.transform=hs; });
 		me._background_20.logicBlock_alpha();
 		me._background_20.ggUpdatePosition=function (useTransition) {
 		}
-		el=me._close_info20=document.createElement('div');
-		els=me._close_info20__text=document.createElement('div');
+		el=me._close_info18=document.createElement('div');
+		els=me._close_info18__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="close info";
@@ -57450,7 +57304,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._close_info20.ggUpdateText=function() {
+		me._close_info18.ggUpdateText=function() {
 			var params = [];
 			var hs = player._("Double tap outside to close", params);
 			if (hs!=this.ggText) {
@@ -57459,9 +57313,9 @@ me._map_pin_active.style.transform=hs; });
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._close_info20.ggUpdateText();
+		me._close_info18.ggUpdateText();
 		el.appendChild(els);
-		me._close_info20.ggIsActive=function() {
+		me._close_info18.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -57473,7 +57327,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._close_info20.logicBlock_visible = function() {
+		me._close_info18.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -57496,33 +57350,33 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._close_info20.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info20.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info20.style.transition='';
-				if (me._close_info20.ggCurrentLogicStateVisible == 0) {
-					me._close_info20.style.visibility="hidden";
-					me._close_info20.ggVisible=false;
+			if (me._close_info18.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._close_info18.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._close_info18.style.transition='';
+				if (me._close_info18.ggCurrentLogicStateVisible == 0) {
+					me._close_info18.style.visibility="hidden";
+					me._close_info18.ggVisible=false;
 				}
-				else if (me._close_info20.ggCurrentLogicStateVisible == 1) {
-					me._close_info20.style.visibility=(Number(me._close_info20.style.opacity)>0||!me._close_info20.style.opacity)?'inherit':'hidden';
-					me._close_info20.ggVisible=true;
+				else if (me._close_info18.ggCurrentLogicStateVisible == 1) {
+					me._close_info18.style.visibility=(Number(me._close_info18.style.opacity)>0||!me._close_info18.style.opacity)?'inherit':'hidden';
+					me._close_info18.ggVisible=true;
 				}
-				else if (me._close_info20.ggCurrentLogicStateVisible == 2) {
-					me._close_info20.style.visibility="hidden";
-					me._close_info20.ggVisible=false;
+				else if (me._close_info18.ggCurrentLogicStateVisible == 2) {
+					me._close_info18.style.visibility="hidden";
+					me._close_info18.ggVisible=false;
 				}
 				else {
-					me._close_info20.style.visibility=(Number(me._close_info20.style.opacity)>0||!me._close_info20.style.opacity)?'inherit':'hidden';
-					me._close_info20.ggVisible=true;
+					me._close_info18.style.visibility=(Number(me._close_info18.style.opacity)>0||!me._close_info18.style.opacity)?'inherit':'hidden';
+					me._close_info18.ggVisible=true;
 				}
 			}
 		}
-		me._close_info20.logicBlock_visible();
-		me._close_info20.ggUpdatePosition=function (useTransition) {
+		me._close_info18.logicBlock_visible();
+		me._close_info18.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_20.appendChild(me._close_info20);
-		el=me._product_name20=document.createElement('div');
-		els=me._product_name20__text=document.createElement('div');
+		me._background_20.appendChild(me._close_info18);
+		el=me._product_name18=document.createElement('div');
+		els=me._product_name18__text=document.createElement('div');
 		el.className='ggskin ggskin_textdiv';
 		el.ggTextDiv=els;
 		el.ggId="Product name";
@@ -57555,18 +57409,18 @@ me._map_pin_active.style.transform=hs; });
 		hs+='padding: 0px;';
 		hs+='overflow: hidden;';
 		els.setAttribute('style',hs);
-		me._product_name20.ggUpdateText=function() {
+		me._product_name18.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("Signature Hardware\nBoyce free standing tub", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HARDWARE<\/strong><br \/>\nBoyce free standing tub<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
 				if (this.ggUpdatePosition) this.ggUpdatePosition();
 			}
 		}
-		me._product_name20.ggUpdateText();
+		me._product_name18.ggUpdateText();
 		el.appendChild(els);
-		me._product_name20.ggIsActive=function() {
+		me._product_name18.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -57578,13 +57432,13 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_name20.ggUpdatePosition=function (useTransition) {
+		me._product_name18.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_20.appendChild(me._product_name20);
-		el=me._product_image20=document.createElement('div');
-		els=me._product_image20__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image20';
-		hs=basePath + 'images/product_image20.png';
+		me._background_20.appendChild(me._product_name18);
+		el=me._product_image18=document.createElement('div');
+		els=me._product_image18__img=document.createElement('img');
+		els.className='ggskin ggskin_product_image18';
+		hs=basePath + 'images/product_image18.png';
 		els.setAttribute('src',hs);
 		els.ggNormalSrc=hs;
 		hs ='';
@@ -57612,7 +57466,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._product_image20.ggIsActive=function() {
+		me._product_image18.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -57624,7 +57478,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._product_image20.logicBlock_size = function() {
+		me._product_image18.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -57642,40 +57496,40 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._product_image20.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image20.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image20.style.transition='width 0s, height 0s';
-				if (me._product_image20.ggCurrentLogicStateSize == 0) {
-					me._product_image20.style.width='400px';
-					me._product_image20.style.height='400px';
-					me._product_image20.style.left = 'calc(50% - (400px / 2))';
-					me._product_image20.style.top = 'calc(50% - (400px / 2) - (0px / 2) + 2px)';
-					skin.updateSize(me._product_image20);
+			if (me._product_image18.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._product_image18.ggCurrentLogicStateSize = newLogicStateSize;
+				me._product_image18.style.transition='width 0s, height 0s';
+				if (me._product_image18.ggCurrentLogicStateSize == 0) {
+					me._product_image18.style.width='400px';
+					me._product_image18.style.height='400px';
+					me._product_image18.style.left = 'calc(50% - (400px / 2))';
+					me._product_image18.style.top = 'calc(50% - (400px / 2) - (0px / 2) + 2px)';
+					skin.updateSize(me._product_image18);
 				}
-				else if (me._product_image20.ggCurrentLogicStateSize == 1) {
-					me._product_image20.style.width='250px';
-					me._product_image20.style.height='250px';
-					me._product_image20.style.left = 'calc(50% - (250px / 2))';
-					me._product_image20.style.top = 'calc(50% - (250px / 2) - (0px / 2) + 2px)';
-					skin.updateSize(me._product_image20);
+				else if (me._product_image18.ggCurrentLogicStateSize == 1) {
+					me._product_image18.style.width='250px';
+					me._product_image18.style.height='250px';
+					me._product_image18.style.left = 'calc(50% - (250px / 2))';
+					me._product_image18.style.top = 'calc(50% - (250px / 2) - (0px / 2) + 2px)';
+					skin.updateSize(me._product_image18);
 				}
 				else {
-					me._product_image20.style.width='400px';
-					me._product_image20.style.height='400px';
-					me._product_image20.style.left = 'calc(50% - (400px / 2))';
-					me._product_image20.style.top = 'calc(50% - (400px / 2) - (0px / 2) + 2px)';
-					skin.updateSize(me._product_image20);
+					me._product_image18.style.width='400px';
+					me._product_image18.style.height='400px';
+					me._product_image18.style.left = 'calc(50% - (400px / 2))';
+					me._product_image18.style.top = 'calc(50% - (400px / 2) - (0px / 2) + 2px)';
+					skin.updateSize(me._product_image18);
 				}
 			}
 		}
-		me._product_image20.logicBlock_size();
-		me._product_image20.ggUpdatePosition=function (useTransition) {
+		me._product_image18.logicBlock_size();
+		me._product_image18.ggUpdatePosition=function (useTransition) {
 		}
-		me._background_20.appendChild(me._product_image20);
+		me._background_20.appendChild(me._product_image18);
 		me._signature_hardwareboyce_free_standing_tub.appendChild(me._background_20);
-		el=me._info_ob20=document.createElement('div');
-		els=me._info_ob20__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob20';
+		el=me._info_ob18=document.createElement('div');
+		els=me._info_ob18__img=document.createElement('img');
+		els.className='ggskin ggskin_info_ob18';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -57714,7 +57568,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_ob20.ggIsActive=function() {
+		me._info_ob18.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -57726,7 +57580,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_ob20.logicBlock_size = function() {
+		me._info_ob18.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -57744,34 +57598,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_ob20.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob20.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob20.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob20.ggCurrentLogicStateSize == 0) {
-					me._info_ob20.style.width='40px';
-					me._info_ob20.style.height='40px';
-					me._info_ob20.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob20.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob20);
+			if (me._info_ob18.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_ob18.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_ob18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob18.ggCurrentLogicStateSize == 0) {
+					me._info_ob18.style.width='40px';
+					me._info_ob18.style.height='40px';
+					me._info_ob18.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob18.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob18);
 				}
-				else if (me._info_ob20.ggCurrentLogicStateSize == 1) {
-					me._info_ob20.style.width='30px';
-					me._info_ob20.style.height='30px';
-					me._info_ob20.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob20.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob20);
+				else if (me._info_ob18.ggCurrentLogicStateSize == 1) {
+					me._info_ob18.style.width='30px';
+					me._info_ob18.style.height='30px';
+					me._info_ob18.style.left = 'calc(50% - (30px / 2))';
+					me._info_ob18.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_ob18);
 				}
 				else {
-					me._info_ob20.style.width='40px';
-					me._info_ob20.style.height='40px';
-					me._info_ob20.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob20.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob20);
+					me._info_ob18.style.width='40px';
+					me._info_ob18.style.height='40px';
+					me._info_ob18.style.left = 'calc(50% - (40px / 2))';
+					me._info_ob18.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_ob18);
 				}
 			}
 		}
-		me._info_ob20.logicBlock_size();
-		me._info_ob20.logicBlock_scaling = function() {
+		me._info_ob18.logicBlock_size();
+		me._info_ob18.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['signature_hardwareboyce_free_standing_tub'] == true))
@@ -57782,25 +57636,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_ob20.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob20.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob20.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob20.ggCurrentLogicStateScaling == 0) {
-					me._info_ob20.ggParameter.sx = 1.3;
-					me._info_ob20.ggParameter.sy = 1.3;
-					me._info_ob20.style.transform=parameterToTransform(me._info_ob20.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob20);}, 850);
+			if (me._info_ob18.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_ob18.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_ob18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob18.ggCurrentLogicStateScaling == 0) {
+					me._info_ob18.ggParameter.sx = 1.3;
+					me._info_ob18.ggParameter.sy = 1.3;
+					me._info_ob18.style.transform=parameterToTransform(me._info_ob18.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob18);}, 850);
 				}
 				else {
-					me._info_ob20.ggParameter.sx = 1;
-					me._info_ob20.ggParameter.sy = 1;
-					me._info_ob20.style.transform=parameterToTransform(me._info_ob20.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob20);}, 850);
+					me._info_ob18.ggParameter.sx = 1;
+					me._info_ob18.ggParameter.sy = 1;
+					me._info_ob18.style.transform=parameterToTransform(me._info_ob18.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_ob18);}, 850);
 				}
 			}
 		}
-		me._info_ob20.logicBlock_scaling();
-		me._info_ob20.logicBlock_visible = function() {
+		me._info_ob18.logicBlock_scaling();
+		me._info_ob18.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') != Number("20")))
@@ -57817,25 +57671,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_ob20.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob20.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob20.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob20.ggCurrentLogicStateVisible == 0) {
-					me._info_ob20.style.visibility=(Number(me._info_ob20.style.opacity)>0||!me._info_ob20.style.opacity)?'inherit':'hidden';
-					me._info_ob20.ggVisible=true;
+			if (me._info_ob18.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_ob18.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_ob18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_ob18.ggCurrentLogicStateVisible == 0) {
+					me._info_ob18.style.visibility=(Number(me._info_ob18.style.opacity)>0||!me._info_ob18.style.opacity)?'inherit':'hidden';
+					me._info_ob18.ggVisible=true;
 				}
-				else if (me._info_ob20.ggCurrentLogicStateVisible == 1) {
-					me._info_ob20.style.visibility="hidden";
-					me._info_ob20.ggVisible=false;
+				else if (me._info_ob18.ggCurrentLogicStateVisible == 1) {
+					me._info_ob18.style.visibility="hidden";
+					me._info_ob18.ggVisible=false;
 				}
 				else {
-					me._info_ob20.style.visibility=(Number(me._info_ob20.style.opacity)>0||!me._info_ob20.style.opacity)?'inherit':'hidden';
-					me._info_ob20.ggVisible=true;
+					me._info_ob18.style.visibility=(Number(me._info_ob18.style.opacity)>0||!me._info_ob18.style.opacity)?'inherit':'hidden';
+					me._info_ob18.ggVisible=true;
 				}
 			}
 		}
-		me._info_ob20.logicBlock_visible();
-		me._info_ob20.onclick=function (e) {
+		me._info_ob18.logicBlock_visible();
+		me._info_ob18.onclick=function (e) {
 			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
 			var flag=me._background_20.ggOpacitiyActive;
 			if (player.transitionsDisabled) {
@@ -57923,19 +57777,24 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 			player.setVariableValue('ProductNum', Number("20.00"));
-			me._info_ob20.style.transition='none';
-			me._info_ob20.style.visibility='hidden';
-			me._info_ob20.ggVisible=false;
-			me._info_cb20.style.transition='none';
-			me._info_cb20.style.visibility=(Number(me._info_cb20.style.opacity)>0||!me._info_cb20.style.opacity)?'inherit':'hidden';
-			me._info_cb20.ggVisible=true;
+			me._info_ob18.style.transition='none';
+			me._info_ob18.style.visibility='hidden';
+			me._info_ob18.ggVisible=false;
+			me._info_cb18.style.transition='none';
+			me._info_cb18.style.visibility=(Number(me._info_cb18.style.opacity)>0||!me._info_cb18.style.opacity)?'inherit':'hidden';
+			me._info_cb18.ggVisible=true;
+			player.setVariableValue('Room_visibility_1F', false);
+			player.setVariableValue('Room_visibility_2F', false);
+			player.setVariableValue('Room_visibility_3F', false);
+			player.setVariableValue('Floor_Visibility', false);
+			player.setVariableValue('contactpanel', false);
 		}
-		me._info_ob20.ggUpdatePosition=function (useTransition) {
+		me._info_ob18.ggUpdatePosition=function (useTransition) {
 		}
-		me._signature_hardwareboyce_free_standing_tub.appendChild(me._info_ob20);
-		el=me._info_cb20=document.createElement('div');
-		els=me._info_cb20__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb20';
+		me._signature_hardwareboyce_free_standing_tub.appendChild(me._info_ob18);
+		el=me._info_cb18=document.createElement('div');
+		els=me._info_cb18__img=document.createElement('img');
+		els.className='ggskin ggskin_info_cb18';
 		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
 			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
 			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
@@ -57975,7 +57834,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._info_cb20.ggIsActive=function() {
+		me._info_cb18.ggIsActive=function() {
 			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
 				return this.parentNode.ggIsActive();
 			}
@@ -57987,7 +57846,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			return me.ggNodeId;
 		}
-		me._info_cb20.logicBlock_size = function() {
+		me._info_cb18.logicBlock_size = function() {
 			var newLogicStateSize;
 			if (
 				((player.getVariableValue('Desktop') == true))
@@ -58005,34 +57864,34 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateSize = -1;
 			}
-			if (me._info_cb20.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb20.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb20.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb20.ggCurrentLogicStateSize == 0) {
-					me._info_cb20.style.width='40px';
-					me._info_cb20.style.height='40px';
-					me._info_cb20.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb20.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb20);
+			if (me._info_cb18.ggCurrentLogicStateSize != newLogicStateSize) {
+				me._info_cb18.ggCurrentLogicStateSize = newLogicStateSize;
+				me._info_cb18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb18.ggCurrentLogicStateSize == 0) {
+					me._info_cb18.style.width='40px';
+					me._info_cb18.style.height='40px';
+					me._info_cb18.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb18.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb18);
 				}
-				else if (me._info_cb20.ggCurrentLogicStateSize == 1) {
-					me._info_cb20.style.width='30px';
-					me._info_cb20.style.height='30px';
-					me._info_cb20.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb20.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb20);
+				else if (me._info_cb18.ggCurrentLogicStateSize == 1) {
+					me._info_cb18.style.width='30px';
+					me._info_cb18.style.height='30px';
+					me._info_cb18.style.left = 'calc(50% - (30px / 2))';
+					me._info_cb18.style.top = 'calc(50% - (30px / 2))';
+					skin.updateSize(me._info_cb18);
 				}
 				else {
-					me._info_cb20.style.width='40px';
-					me._info_cb20.style.height='40px';
-					me._info_cb20.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb20.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb20);
+					me._info_cb18.style.width='40px';
+					me._info_cb18.style.height='40px';
+					me._info_cb18.style.left = 'calc(50% - (40px / 2))';
+					me._info_cb18.style.top = 'calc(50% - (40px / 2))';
+					skin.updateSize(me._info_cb18);
 				}
 			}
 		}
-		me._info_cb20.logicBlock_size();
-		me._info_cb20.logicBlock_scaling = function() {
+		me._info_cb18.logicBlock_size();
+		me._info_cb18.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
 				((me.elementMouseOver['signature_hardwareboyce_free_standing_tub'] == true))
@@ -58043,25 +57902,25 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateScaling = -1;
 			}
-			if (me._info_cb20.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb20.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb20.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb20.ggCurrentLogicStateScaling == 0) {
-					me._info_cb20.ggParameter.sx = 1.3;
-					me._info_cb20.ggParameter.sy = 1.3;
-					me._info_cb20.style.transform=parameterToTransform(me._info_cb20.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb20);}, 850);
+			if (me._info_cb18.ggCurrentLogicStateScaling != newLogicStateScaling) {
+				me._info_cb18.ggCurrentLogicStateScaling = newLogicStateScaling;
+				me._info_cb18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb18.ggCurrentLogicStateScaling == 0) {
+					me._info_cb18.ggParameter.sx = 1.3;
+					me._info_cb18.ggParameter.sy = 1.3;
+					me._info_cb18.style.transform=parameterToTransform(me._info_cb18.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb18);}, 850);
 				}
 				else {
-					me._info_cb20.ggParameter.sx = 1;
-					me._info_cb20.ggParameter.sy = 1;
-					me._info_cb20.style.transform=parameterToTransform(me._info_cb20.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb20);}, 850);
+					me._info_cb18.ggParameter.sx = 1;
+					me._info_cb18.ggParameter.sy = 1;
+					me._info_cb18.style.transform=parameterToTransform(me._info_cb18.ggParameter);
+					setTimeout(function() {skin.updateSize(me._info_cb18);}, 850);
 				}
 			}
 		}
-		me._info_cb20.logicBlock_scaling();
-		me._info_cb20.logicBlock_visible = function() {
+		me._info_cb18.logicBlock_scaling();
+		me._info_cb18.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('ProductNum') == Number("20")))
@@ -58078,2082 +57937,98 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._info_cb20.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb20.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb20.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb20.ggCurrentLogicStateVisible == 0) {
-					me._info_cb20.style.visibility=(Number(me._info_cb20.style.opacity)>0||!me._info_cb20.style.opacity)?'inherit':'hidden';
-					me._info_cb20.ggVisible=true;
+			if (me._info_cb18.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._info_cb18.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._info_cb18.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
+				if (me._info_cb18.ggCurrentLogicStateVisible == 0) {
+					me._info_cb18.style.visibility=(Number(me._info_cb18.style.opacity)>0||!me._info_cb18.style.opacity)?'inherit':'hidden';
+					me._info_cb18.ggVisible=true;
 				}
-				else if (me._info_cb20.ggCurrentLogicStateVisible == 1) {
-					me._info_cb20.style.visibility="hidden";
-					me._info_cb20.ggVisible=false;
+				else if (me._info_cb18.ggCurrentLogicStateVisible == 1) {
+					me._info_cb18.style.visibility="hidden";
+					me._info_cb18.ggVisible=false;
 				}
 				else {
-					me._info_cb20.style.visibility="hidden";
-					me._info_cb20.ggVisible=false;
+					me._info_cb18.style.visibility="hidden";
+					me._info_cb18.ggVisible=false;
 				}
 			}
 		}
-		me._info_cb20.logicBlock_visible();
-		me._info_cb20.onclick=function (e) {
+		me._info_cb18.logicBlock_visible();
+		me._info_cb18.onclick=function (e) {
 			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb20.style.transition='none';
-			me._info_cb20.style.visibility='hidden';
-			me._info_cb20.ggVisible=false;
-			me._info_ob20.style.transition='none';
-			me._info_ob20.style.visibility=(Number(me._info_ob20.style.opacity)>0||!me._info_ob20.style.opacity)?'inherit':'hidden';
-			me._info_ob20.ggVisible=true;
+			me._info_cb18.style.transition='none';
+			me._info_cb18.style.visibility='hidden';
+			me._info_cb18.ggVisible=false;
+			me._info_ob18.style.transition='none';
+			me._info_ob18.style.visibility=(Number(me._info_ob18.style.opacity)>0||!me._info_ob18.style.opacity)?'inherit':'hidden';
+			me._info_ob18.ggVisible=true;
 		}
-		me._info_cb20.ggUpdatePosition=function (useTransition) {
+		me._info_cb18.ggUpdatePosition=function (useTransition) {
 		}
-		me._signature_hardwareboyce_free_standing_tub.appendChild(me._info_cb20);
+		me._signature_hardwareboyce_free_standing_tub.appendChild(me._info_cb18);
 		me._signature_hardwareboyce_free_standing_tub.logicBlock_visible();
 		me.elementMouseOver['signature_hardwareboyce_free_standing_tub']=false;
 		me._background_20.logicBlock_size();
 		me._background_20.logicBlock_alpha();
-		me._close_info20.logicBlock_visible();
-		me._product_image20.logicBlock_size();
-		me._info_ob20.logicBlock_size();
-		me._info_ob20.logicBlock_scaling();
-		me._info_ob20.logicBlock_visible();
-		me._info_cb20.logicBlock_size();
-		me._info_cb20.logicBlock_scaling();
-		me._info_cb20.logicBlock_visible();
+		me._close_info18.logicBlock_visible();
+		me._product_image18.logicBlock_size();
+		me._info_ob18.logicBlock_size();
+		me._info_ob18.logicBlock_scaling();
+		me._info_ob18.logicBlock_visible();
+		me._info_cb18.logicBlock_size();
+		me._info_cb18.logicBlock_scaling();
+		me._info_cb18.logicBlock_visible();
 			me.ggEvent_changenode=function() {
 				me._signature_hardwareboyce_free_standing_tub.logicBlock_visible();
 				me._background_20.logicBlock_size();
 				me._background_20.logicBlock_alpha();
-				me._close_info20.logicBlock_visible();
-				me._product_image20.logicBlock_size();
-				me._info_ob20.logicBlock_size();
-				me._info_ob20.logicBlock_visible();
-				me._info_cb20.logicBlock_size();
-				me._info_cb20.logicBlock_visible();
+				me._close_info18.logicBlock_visible();
+				me._product_image18.logicBlock_size();
+				me._info_ob18.logicBlock_size();
+				me._info_ob18.logicBlock_visible();
+				me._info_cb18.logicBlock_size();
+				me._info_cb18.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
 				me._signature_hardwareboyce_free_standing_tub.logicBlock_visible();
 				me._background_20.logicBlock_size();
 				me._background_20.logicBlock_alpha();
-				me._close_info20.logicBlock_visible();
-				me._product_image20.logicBlock_size();
-				me._info_ob20.logicBlock_size();
-				me._info_ob20.logicBlock_visible();
-				me._info_cb20.logicBlock_size();
-				me._info_cb20.logicBlock_visible();
+				me._close_info18.logicBlock_visible();
+				me._product_image18.logicBlock_size();
+				me._info_ob18.logicBlock_size();
+				me._info_ob18.logicBlock_visible();
+				me._info_cb18.logicBlock_size();
+				me._info_cb18.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_Desktop=function() {
 				me._background_20.logicBlock_size();
-				me._close_info20.logicBlock_visible();
-				me._product_image20.logicBlock_size();
-				me._info_ob20.logicBlock_size();
-				me._info_cb20.logicBlock_size();
+				me._close_info18.logicBlock_visible();
+				me._product_image18.logicBlock_size();
+				me._info_ob18.logicBlock_size();
+				me._info_cb18.logicBlock_size();
 			};
 			me.ggEvent_varchanged_ProductNum=function() {
 				me._background_20.logicBlock_alpha();
-				me._info_ob20.logicBlock_visible();
-				me._info_cb20.logicBlock_visible();
+				me._info_ob18.logicBlock_visible();
+				me._info_cb18.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info20.logicBlock_visible();
+				me._close_info18.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
 				me._signature_hardwareboyce_free_standing_tub.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_20.logicBlock_size();
-				me._product_image20.logicBlock_size();
-				me._info_ob20.logicBlock_size();
-				me._info_cb20.logicBlock_size();
+				me._product_image18.logicBlock_size();
+				me._info_ob18.logicBlock_size();
+				me._info_cb18.logicBlock_size();
 			};
 			me.__div = me._signature_hardwareboyce_free_standing_tub;
 	};
-	function SkinHotspotClass_sample(parentScope,hotspot) {
-		var me=this;
-		var flag=false;
-		var hs='';
-		me.parentScope=parentScope;
-		me.hotspot=hotspot;
-		var nodeId=String(hotspot.url);
-		nodeId=(nodeId.charAt(0)=='{')?nodeId.substr(1, nodeId.length - 2):''; // }
-		me.ggUserdata=skin.player.getNodeUserdata(nodeId);
-		me.elementMouseDown={};
-		me.elementMouseOver={};
-		me.findElements=function(id,regex) {
-			return skin.findElements(id,regex);
-		}
-		el=me._sample=document.createElement('div');
-		el.ggId="Sample";
-		el.ggDx=42;
-		el.ggDy=45;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=false;
-		el.className="ggskin ggskin_hotspot ";
-		el.ggType='hotspot';
-		hs ='';
-		hs+='height : 0px;';
-		hs+='left : calc(50% - ((0px + 0px) / 2) + 42px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((0px + 0px) / 2) + 45px);';
-		hs+='visibility : hidden;';
-		hs+='width : 0px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._sample.ggIsActive=function() {
-			return player.getCurrentNode()==this.ggElementNodeId();
-		}
-		el.ggElementNodeId=function() {
-			if (me.hotspot.url!='' && me.hotspot.url.charAt(0)=='{') { // }
-				return me.hotspot.url.substr(1, me.hotspot.url.length - 2);
-			} else {
-				if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-					return this.parentNode.ggElementNodeId();
-				} else {
-					return player.getCurrentNode();
-				}
-			}
-		}
-		me._sample.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('product_hotspot') == true))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('product_hotspot') == false))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._sample.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._sample.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._sample.style.transition='';
-				if (me._sample.ggCurrentLogicStateVisible == 0) {
-					me._sample.style.visibility=(Number(me._sample.style.opacity)>0||!me._sample.style.opacity)?'inherit':'hidden';
-					me._sample.ggVisible=true;
-				}
-				else if (me._sample.ggCurrentLogicStateVisible == 1) {
-					me._sample.style.visibility="hidden";
-					me._sample.ggVisible=false;
-				}
-				else {
-					me._sample.style.visibility="hidden";
-					me._sample.ggVisible=false;
-				}
-			}
-		}
-		me._sample.logicBlock_visible();
-		me._sample.onclick=function (e) {
-			player.triggerEvent('hsproxyclick', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample.ondblclick=function (e) {
-			player.triggerEvent('hsproxydblclick', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample.onmouseenter=function (e) {
-			player.setActiveHotspot(me.hotspot);
-			me.elementMouseOver['sample']=true;
-			me._info_ob.logicBlock_scaling();
-			me._info_cb.logicBlock_scaling();
-			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample.onmouseleave=function (e) {
-			player.setActiveHotspot(null);
-			me.elementMouseOver['sample']=false;
-			me._info_ob.logicBlock_scaling();
-			me._info_cb.logicBlock_scaling();
-			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample.ggUpdatePosition=function (useTransition) {
-		}
-		el=me._background_100=document.createElement('div');
-		el.ggId="Background 100";
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_rectangle ";
-		el.ggType='rectangle';
-		hs ='';
-		hs+='z-index: -5;';
-		hs+=cssPrefix + 'background-clip : padding-box;';
-		hs+='background-clip : padding-box;';
-		hs+='background : rgba(26,26,26,0.392157);';
-		hs+='border : 3px solid rgba(79,79,79,0.392157);';
-		hs+='border-radius : 5px;';
-		hs+='height : 250px;';
-		hs+='left : 30px;';
-		hs+='opacity : 0;';
-		hs+='position : absolute;';
-		hs+='top : -22px;';
-		hs+='visibility : hidden;';
-		hs+='width : 250px;';
-		hs+='pointer-events:auto;';
-		hs+='backdrop-filter: blur(50px) grayscale(0%); -webkit-backdrop-filter: blur(50px) grayscale(0%);';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._background_100.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._background_100.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "mobile")) || 
-				((player.getVariableValue('ui_mode') == "tablet"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._background_100.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._background_100.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_100.style.transition='width 0s, height 0s, opacity 0s';
-				if (me._background_100.ggCurrentLogicStateSize == 0) {
-					me._background_100.style.width='400px';
-					me._background_100.style.height='400px';
-					skin.updateSize(me._background_100);
-				}
-				else if (me._background_100.ggCurrentLogicStateSize == 1) {
-					me._background_100.style.width='250px';
-					me._background_100.style.height='250px';
-					skin.updateSize(me._background_100);
-				}
-				else {
-					me._background_100.style.width='250px';
-					me._background_100.style.height='250px';
-					skin.updateSize(me._background_100);
-				}
-			}
-		}
-		me._background_100.logicBlock_size();
-		me._background_100.logicBlock_alpha = function() {
-			var newLogicStateAlpha;
-			if (
-				((player.getVariableValue('ProductNum') == Number("1")))
-			)
-			{
-				newLogicStateAlpha = 0;
-			}
-			else if (
-				((player.getVariableValue('ProductNum') != Number("1")))
-			)
-			{
-				newLogicStateAlpha = 1;
-			}
-			else {
-				newLogicStateAlpha = -1;
-			}
-			if (me._background_100.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
-				me._background_100.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_100.style.transition='width 0s, height 0s, opacity 0s';
-				if (me._background_100.ggCurrentLogicStateAlpha == 0) {
-					me._background_100.style.visibility=me._background_100.ggVisible?'inherit':'hidden';
-					me._background_100.style.opacity=1;
-				}
-				else if (me._background_100.ggCurrentLogicStateAlpha == 1) {
-					me._background_100.style.visibility="hidden";
-					me._background_100.style.opacity=0;
-				}
-				else {
-					me._background_100.style.visibility="hidden";
-					me._background_100.style.opacity=0;
-				}
-			}
-		}
-		me._background_100.logicBlock_alpha();
-		me._background_100.ggUpdatePosition=function (useTransition) {
-		}
-		el=me._close_info=document.createElement('div');
-		els=me._close_info__text=document.createElement('div');
-		el.className='ggskin ggskin_textdiv';
-		el.ggTextDiv=els;
-		el.ggId="close info";
-		el.ggDx=0;
-		el.ggDy=120;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_text tooltip";
-		el.ggType='text';
-		hs ='';
-		hs+='border : 0px solid #000000;';
-		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 20px;';
-		hs+='left : calc(50% - ((250px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((20px + 0px) / 2) + 120px);';
-		hs+='visibility : inherit;';
-		hs+='width : 250px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		hs ='';
-		hs += 'box-sizing: border-box;';
-		hs+='width: 100%;';
-		hs+='height: 100%;';
-		hs+='font-size: 12px;';
-		hs+='font-weight: 500;';
-		hs+='text-align: center;';
-		hs+='white-space: pre;';
-		hs+='padding: 0px;';
-		hs+='overflow: hidden;';
-		els.setAttribute('style',hs);
-		me._close_info.ggUpdateText=function() {
-			var params = [];
-			var hs = player._("Double tap outside to close", params);
-			if (hs!=this.ggText) {
-				this.ggText=hs;
-				this.ggTextDiv.innerHTML=hs;
-				if (this.ggUpdatePosition) this.ggUpdatePosition();
-			}
-		}
-		me._close_info.ggUpdateText();
-		el.appendChild(els);
-		me._close_info.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._close_info.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('closeinfo') <= Number("1")))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else if (
-				((player.getVariableValue('closeinfo') > Number("1")))
-			)
-			{
-				newLogicStateVisible = 2;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._close_info.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info.style.transition='';
-				if (me._close_info.ggCurrentLogicStateVisible == 0) {
-					me._close_info.style.visibility="hidden";
-					me._close_info.ggVisible=false;
-				}
-				else if (me._close_info.ggCurrentLogicStateVisible == 1) {
-					me._close_info.style.visibility=(Number(me._close_info.style.opacity)>0||!me._close_info.style.opacity)?'inherit':'hidden';
-					me._close_info.ggVisible=true;
-				}
-				else if (me._close_info.ggCurrentLogicStateVisible == 2) {
-					me._close_info.style.visibility="hidden";
-					me._close_info.ggVisible=false;
-				}
-				else {
-					me._close_info.style.visibility=(Number(me._close_info.style.opacity)>0||!me._close_info.style.opacity)?'inherit':'hidden';
-					me._close_info.ggVisible=true;
-				}
-			}
-		}
-		me._close_info.logicBlock_visible();
-		me._close_info.ggUpdatePosition=function (useTransition) {
-		}
-		me._background_100.appendChild(me._close_info);
-		el=me._product_name=document.createElement('div');
-		els=me._product_name__text=document.createElement('div');
-		el.className='ggskin ggskin_textdiv';
-		el.ggTextDiv=els;
-		el.ggId="Product name";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_text tooltip";
-		el.ggType='text';
-		hs ='';
-		hs+='border : 0px solid #000000;';
-		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
-		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='visibility : inherit;';
-		hs+='width : 200px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		hs ='';
-		hs += 'box-sizing: border-box;';
-		hs+='width: 100%;';
-		hs+='height: 100%;';
-		hs+='font-size: 14px;';
-		hs+='font-weight: 500;';
-		hs+='text-align: center;';
-		hs+='white-space: pre;';
-		hs+='padding: 0px;';
-		hs+='overflow: hidden;';
-		els.setAttribute('style',hs);
-		me._product_name.ggUpdateText=function() {
-			var params = [];
-			var hs = player._("Visual Comfort\nWimberly", params);
-			if (hs!=this.ggText) {
-				this.ggText=hs;
-				this.ggTextDiv.innerHTML=hs;
-				if (this.ggUpdatePosition) this.ggUpdatePosition();
-			}
-		}
-		me._product_name.ggUpdateText();
-		el.appendChild(els);
-		me._product_name.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._product_name.ggUpdatePosition=function (useTransition) {
-		}
-		me._background_100.appendChild(me._product_name);
-		el=me._product_image=document.createElement('div');
-		els=me._product_image__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image';
-		hs=basePath + 'images/product_image.png';
-		els.setAttribute('src',hs);
-		els.ggNormalSrc=hs;
-		hs ='';
-		hs += 'position: absolute;top: 0px;left: 0px;width: 100%;height: 100%;-webkit-user-drag:none;pointer-events:none;;';
-		els.setAttribute('style', hs);
-		els.className='ggskin ggskin_image';
-		els['ondragstart']=function() { return false; };
-		player.checkLoaded.push(els);
-		el.appendChild(els);
-		el.ggSubElement = els;
-		el.ggId="Product image";
-		el.ggDx=0;
-		el.ggDy=50;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_image ";
-		el.ggType='image';
-		hs ='';
-		hs+='height : 280px;';
-		hs+='left : calc(50% - ((280px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((280px + 0px) / 2) + 50px);';
-		hs+='visibility : inherit;';
-		hs+='width : 280px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._product_image.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._product_image.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "tablet")) || 
-				((player.getVariableValue('ui_mode') == "Mobile"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._product_image.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image.style.transition='width 0s, height 0s';
-				if (me._product_image.ggCurrentLogicStateSize == 0) {
-					me._product_image.style.width='280px';
-					me._product_image.style.height='280px';
-					me._product_image.style.left = 'calc(50% - (280px / 2))';
-					me._product_image.style.top = 'calc(50% - (280px / 2) - (0px / 2) + 50px)';
-					skin.updateSize(me._product_image);
-				}
-				else if (me._product_image.ggCurrentLogicStateSize == 1) {
-					me._product_image.style.width='170px';
-					me._product_image.style.height='170px';
-					me._product_image.style.left = 'calc(50% - (170px / 2))';
-					me._product_image.style.top = 'calc(50% - (170px / 2) - (0px / 2) + 50px)';
-					skin.updateSize(me._product_image);
-				}
-				else {
-					me._product_image.style.width='280px';
-					me._product_image.style.height='280px';
-					me._product_image.style.left = 'calc(50% - (280px / 2))';
-					me._product_image.style.top = 'calc(50% - (280px / 2) - (0px / 2) + 50px)';
-					skin.updateSize(me._product_image);
-				}
-			}
-		}
-		me._product_image.logicBlock_size();
-		me._product_image.ggUpdatePosition=function (useTransition) {
-		}
-		me._background_100.appendChild(me._product_image);
-		me._sample.appendChild(me._background_100);
-		el=me._info_ob=document.createElement('div');
-		els=me._info_ob__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob';
-		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
-			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
-			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
-			'Wtra0Lv/766yWwTpCEYZqDZQ42waTGJ598UnfHHXdowvvoo48KHn300TaCJAQfURWz4BRh4gOmTZtWQpCkMPWEYBaM2I2pFoxZMGIztwJGM2cELAcidsJrDf0BEdthlRAjMoIeLJAgiB0wh1RTFowgdoJ9wePk8uXLIat1JD6mQUlh8yR20rFw4cLiH3/8cTl8FixYUExsorm5+btff/21Fz6wTmwCel32799fB9931apVZUROjDKg55lnntE2hoaGeo8fP/4VkYxgMLiCNQpfu3ZtePXq1bsPHTp0iSgIiI/vgQGqqqq2/fnnn8NEIhobG2tLKLAufRnQ5/PlsfVJkyZN/Pjjj+vstIR2YSU+WeFnBPXKXgPeuXOnaW4TFUUYTXxtbW1HZbN+ANSCDW8Y2CGzBdy0aVMnvAh+n0oijCW+9evXSzmxED8zgxKhOeBF'+
-			'qChCFcUHmGLD8DtkRjURqio+gI0J0fwB9R3KiBCW9fX1VWwfiPDFF1+spDXjgyRFoKmntra2tLy8vGTmzJl3QsVnypQpJmH09/eH+vr6QoODg8MdHR29nZ2dl7744osLJEUCgUCliuITyeGnvFcBKxGm8uN66qmnSpcsWVJGrWc5iDje+SBIJso5c+Zo7XPvvPMOiLGbCud0smK8evWqqXKhmviU9ohmL6q6uroMLNLbb7+d8It79dVXy5944on777vvvlIyTkC4NA33w2fjxo2hHTt2HH3//fdPJ3Ltu+++23X33XcXzp49u/TLL788QStbXUQR+OBERkM0bcTtpb9W6Rqi0wVYPCqSxzLdzgbddskIUUWamppq6f95rCEacGt/MLUyE2Fg0ZYtW2xp5IVnrFu37rHvv/++zsWDmcKs2OfqMSFg9fbu3VvPymx2Mm'+
-			'vWrFKo5UKWT1xIRHQst0HLVJW0M38+ySLMGk6fPr2QCvEocQ8eoxKibxE3QctfVU8//fQ84hBYWlwkQvOwTDeV/5wmPgakCdJGXAAzeK4rA0J5y4niY0DaNm/eXEEUZ3R01MN6Qlzjkg81zrVr12a1zJcIzz//fM2yZcvG3QbpZCIGJbkBqHEm0qPhBFpaWh6D5iGiOIYFVL0MCGUrmRw5Ia2098axRYV04Jr4gJD1OrncF43HH3+8UuGseGy+YNXLf2+99Za0NcuXX35Z1Vqx4Y7l5WO1qQZYv/nz50vb0wC9JSpaQXBGMLJgY4CwV73cWGbrx6C9NZVEMUzxAZkSVbSADzzwgPTWo7y8vFS1GnHEjOkqig8cDVQYwghNRy+99NIsohDQEB0xU5Jq0Jrv/UQRHn74YaXKga4I0Ttz5kxlwubSbHgaUQuP0lkwlJmm'+
-			'T5+uzMB0yIZVcl41DctUsfxXU1OjXGiOqqoqpb4TK/bl8K4xqlBUVKRcPyotUihjASPmigNUsoT0ZeUTxSgtLS0k6mDUgh3rkg/NKH6/P+6vft++fRe6urpMASILCwuVs4AFBQV54j4o665YscIf79qzZ8+GxjNIPt3wAbFynDhVFziOwliJRM5ds2bNMBVrmyhC1YFKCRVVfaIuZpWVlYdbWlocNbbYcEZwmgBhYHii58ILWLx4sdIOnFbAd07Gv9FJbYm65jyGP6DT6Ozs7E3m/L179zome8kUoVDoOr/d3d2dlMXv6OhwWhas5cGOzIJfeeWVYz09PSHa9BD3V/v555+fPnnypOllwLVEMcRYMbt27bowZcqUPY888kipVfmQ58yZM31OzH6N2DBORA9dkVL4ioGBgetEMWgZt0/ct23btm74EAlRuifk999/V8'+
-			'4C9vf3K/OjUn5Y5i+//KKcAI8cOaJM5H++2KdkVxwE7v7jjz+UeWG9vb19MgYjj4alQ6pq0IpJUjVpJ/Pzzz8rV8s3lQFVFOG3334rZeHcCpW+i44RnEhZj2hopoCZk4jkQEBL+C5ELcLKW0Dgm2++6SSSQytUyhQlODwRASpVtIIQZ5lITjLxrSUCxKZZPWOqLhWtINQcDx8+LG0s5vb29lNiL48iGA6BykdGoN167TKWBaHsp6j1M+FV1foxwAqKExrKAEzNoKj1A8JGQ7QbYgPChIa0Q16amiRMgq3SvCAi+jwh5jKg6jQ3Nx+AbI04HEhjIBBIeVoxiXBHGZAB2RkV4XdOLg9C2pqamnYrnPVqmLriVC8D8hw6dOjSm2++uYc4FNpsdFB18TGMhmhVQ7NFA3oVaPlqj9Ms4ZYtWw7I6tuXAu6eJwRe9G+//XYF'+
-			'5hLOdtxo+CGsXr16N1hn4h7Uig0DwxOpmObv37+/btWqVQlNuwUvfNmyZW3ZrJjAs5MRH8xbDPPatba2LlQhVIfWHbd8+XKtTWZoaKj3+PHj0s2WCeKj2WodHwumqqpqW6L+cw8++GDBp59+Wmd3KDcQXzIVDvieP/zwQxOz2HD9s88+u1vG4aj0ey8oLi6+E9alrgVbiQ+orq5OOI4KCACEYKclTFZ8wF133ZXHFxfgBwNTT8huCaXNgqOJDzyhk3VfAiFs3rz5ALGJVJpawNKJ/dqyihAaok0zJclGLPHV1dXtJilgl88dWL9Um1oaGxsPqCBCaAc03LFkaweMJ76LFy8qM3bCChVEaIoRLVs7oJvFx4glQhkCmvNTg0iVBUPQItnFl67adjQRbtiwQYrZNiPiA8pAUVGRKQSF2yyfiJUI8/PzpQlNJ93A9A8//P'+
-			'BMMBjUuqvAZSnd4rOjKSbdXYAgwj179mhjX+B/8sEHH0gxDkbKrjhoXH7yyScz5kxw6tSpXtqGmNHpHX766ae09/e+8MIL7XTRTiRC+YlqUuGzzz7L+PgRiOZFXI7ukDqWBbvNGSEa0BbIsrNMAIOMFBzjmzTMH9A1E1Ynw8aNG4+xcmY6gfJZIBA4QhADtIAWsHImLcynxYUfKh1tbW1HFy1a9JVba+siLAsGcvQdBDEDATLhA/P1lpWVpdR2B2F0aTPJJRSeGX6GVlc6pCYDltkyQtg0TwhaQMROIuYLdtu4ECS7RMwXDGA2jNiF5VxxCGIXUAs2WUDMfhE74QemG7VgzILNgOvX2rVr54932Ca0Je7YseOoPu8JwqF8gMrx8Nxzz1WlY8ww+OiBkAliAsuAcfD5fHkkTQwODio3c9N44HNcFGAUtm7d2p6urrjt'+
-			'27cfJYgBs35aTwhmvdawrjiCZAxjvmAEsRtjxnSCWIK14MwR0Q6IVjASrAVnDtYTojmkqjxNw3jAWnDmMFlAViXGyogZrAVnDt7YoTtWFLAWnFHMASox+0VsxsOKfUpOWI04G1NDNFo/xG5YeDYAe0KQrKE1w6AFRLLA2FRd2haKELEXyHa1bBibYRDbYTGiAVdN1YU4gwh/QLSAiJ0wvRnuWGgBETvB6FhIVtENnkfKaRoQ+dE9sMwTVqMIERsxT9cKYDaM2AhzCAzn8B3DCGIXRhYMf7AmjNjMWIRUo0HQ65VmghNEbsToWGdhY8KECShAxBYKCwsn67luDwgwCDtzc3ML8vPzpZ8GHnE2JSUlt+fk5GgDvqgAz4MA/8sO3nPPPeUEQTJITU3NbKKPCaECbPXedttt2+n6AOyg6qxEK4hkCrB+9957r5+MVUKOTA'+
-			'gGg9cqKiom0Y1aWhHJKS4uLvvrr79Oj46OjhAESRM+ny+3vr5+ES3q5YZvDQz+52uvvfbdBDg4b968EyMjI0vo6lSojEydOvUfAwMD3dcpBEHGCVg+EB8VoQ+2ofLx+uuvr9TW2UkNDQ1+ujhID/pZuyAV4anu7u5jIQpBkCQB4c2ZM8dfXl4+i1Y8WK/beZrTLl2/fn0PbJhan5kIqRX0C/caHhoauqRdMNZuaBy02sfvFxu6+XV2jVWfNH+deC/eiSJWmqyezV8f7bli+gDWeMVdY9V9FObuE761MJ/H9zrpaQlz6xE3FK4PC9+duTZZPSds1cGgX2+6p/h8i+8Wq6vM9Byqtdw8Cq1f+IT7d9HPSiY+bZ/V3RobG1voiZusXormQiO8aCuRiMeAaGITz491PNYzxf1WwouXxljP0AnrDamWwuKHHOpLXjBRBcLu'+
-			'SYSXyc7h7yFsR9yXS5dJrFbXwAmi4RCeaXoen454YuV+TP+j52ydOHHivwKBwBVTWkkUwBrShNWCYunST3f59YdZvmjeoiQqnGQFKJ5jtR+w+oGIaYyVLqu0GP9Z1ofp9Ua1fvxLFq/3cL0A4jWiZRKFKx63ErWVGCxEGI5x/thF+nGL/4Fhua3SoG/30MNg8dqp8P4jCo/xf90MyzoYxicXAAAAAElFTkSuQmCC';
-		els.setAttribute('src',hs);
-		els.ggNormalSrc=hs;
-		hs ='';
-		hs += 'position: absolute;top: 0px;left: 0px;width: 100%;height: 100%;-webkit-user-drag:none;pointer-events:none;;';
-		els.setAttribute('style', hs);
-		els.className='ggskin ggskin_image';
-		els['ondragstart']=function() { return false; };
-		player.checkLoaded.push(els);
-		el.appendChild(els);
-		el.ggSubElement = els;
-		el.ggId="info_OB";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_image ";
-		el.ggType='image';
-		hs ='';
-		hs+='z-index: -6;';
-		hs+='height : 40px;';
-		hs+='left : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='visibility : inherit;';
-		hs+='width : 40px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._info_ob.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._info_ob.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "mobile")) || 
-				((player.getVariableValue('ui_mode') == "tablet"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._info_ob.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob.ggCurrentLogicStateSize == 0) {
-					me._info_ob.style.width='40px';
-					me._info_ob.style.height='40px';
-					me._info_ob.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob);
-				}
-				else if (me._info_ob.ggCurrentLogicStateSize == 1) {
-					me._info_ob.style.width='30px';
-					me._info_ob.style.height='30px';
-					me._info_ob.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob);
-				}
-				else {
-					me._info_ob.style.width='40px';
-					me._info_ob.style.height='40px';
-					me._info_ob.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob);
-				}
-			}
-		}
-		me._info_ob.logicBlock_size();
-		me._info_ob.logicBlock_scaling = function() {
-			var newLogicStateScaling;
-			if (
-				((me.elementMouseOver['sample'] == true))
-			)
-			{
-				newLogicStateScaling = 0;
-			}
-			else {
-				newLogicStateScaling = -1;
-			}
-			if (me._info_ob.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob.ggCurrentLogicStateScaling == 0) {
-					me._info_ob.ggParameter.sx = 1.3;
-					me._info_ob.ggParameter.sy = 1.3;
-					me._info_ob.style.transform=parameterToTransform(me._info_ob.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob);}, 850);
-				}
-				else {
-					me._info_ob.ggParameter.sx = 1;
-					me._info_ob.ggParameter.sy = 1;
-					me._info_ob.style.transform=parameterToTransform(me._info_ob.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob);}, 850);
-				}
-			}
-		}
-		me._info_ob.logicBlock_scaling();
-		me._info_ob.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('ProductNum') != Number("1")))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('ProductNum') == Number("1")))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._info_ob.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob.ggCurrentLogicStateVisible == 0) {
-					me._info_ob.style.visibility=(Number(me._info_ob.style.opacity)>0||!me._info_ob.style.opacity)?'inherit':'hidden';
-					me._info_ob.ggVisible=true;
-				}
-				else if (me._info_ob.ggCurrentLogicStateVisible == 1) {
-					me._info_ob.style.visibility="hidden";
-					me._info_ob.ggVisible=false;
-				}
-				else {
-					me._info_ob.style.visibility=(Number(me._info_ob.style.opacity)>0||!me._info_ob.style.opacity)?'inherit':'hidden';
-					me._info_ob.ggVisible=true;
-				}
-			}
-		}
-		me._info_ob.logicBlock_visible();
-		me._info_ob.onclick=function (e) {
-			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
-			if (
-				(
-					((player.getVariableValue('ProductNum') != Number("1")))
-				)
-			) {
-				if (player.transitionsDisabled) {
-					me._background_100.style.transition='none';
-				} else {
-					me._background_100.style.transition='all 500ms ease 0ms';
-				}
-				me._background_100.style.opacity='1';
-				me._background_100.style.visibility=me._background_100.ggVisible?'inherit':'hidden';
-			}
-			if (
-				(
-					((player.getVariableValue('ProductNum') != Number("1")))
-				)
-			) {
-				player.moveTo(me.hotspot.pan,me.hotspot.tilt,"100","1.0000");
-			}
-			if (
-				(
-					((player.getVariableValue('Desktop') == true))
-				)
-			) {
-				var list=me.findElements("Product image",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=50;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('ui_mode') == "mobile")) || 
-					((player.getVariableValue('ui_mode') == "tablet"))
-				)
-			) {
-				var list=me.findElements("Product image",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=35;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('Desktop') == true))
-				)
-			) {
-				var list=me.findElements("Product name",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=-150;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('ui_mode') == "tablet")) || 
-					((player.getVariableValue('ui_mode') == "mobile"))
-				)
-			) {
-				var list=me.findElements("Product name",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=-80;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			player.setVariableValue('ProductNum', Number("1.00"));
-			me._info_ob.style.transition='none';
-			me._info_ob.style.visibility='hidden';
-			me._info_ob.ggVisible=false;
-			me._info_cb.style.transition='none';
-			me._info_cb.style.visibility=(Number(me._info_cb.style.opacity)>0||!me._info_cb.style.opacity)?'inherit':'hidden';
-			me._info_cb.ggVisible=true;
-		}
-		me._info_ob.ggUpdatePosition=function (useTransition) {
-		}
-		me._sample.appendChild(me._info_ob);
-		el=me._info_cb=document.createElement('div');
-		els=me._info_cb__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb';
-		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAABAVSURBVHgB7Z17bBTVHsfPLm3BtQ+wVbGAbJMrVUyLEZpoaUKREElMLESLTYsSSRDUZIvig5iQQmKi8SbiX4arCQl45VYbg2hUIAKXSPEPsCytRMBogVoSpdBeFlsKtHvPb5gzPXN29tnd2Tlnfp9kO++Zs53v/s7rd37HQ6KwdOnSyfn5+Svpaq3H43mILv10qR2DJVsXt63OiXc83vmJnhdrH38s3nGG1+s1HdcJ82nht8PhsLGPW3rCcODW+Zbn8jfnz9HPC1s9P0aa+GcY5+qrEc8Un2d1bbR0CffwcPeFZQ895Txdto6OjrZv2LDhvNVzPOIOEJ7P51'+
-			'tHb9pMNycn+oKTEUAi5/HnJHO/WMJNJa3s5bH9nCDYC+L/8eKLEsVi2tbfoaUAozxT2xTEF/Ue4jFOhCaRsh8aQMWiLWEfLzK6HbZ6ptU9+WPcd3jvjTfeeE+4h1mADQ0NfvqgXXT1If2mWkJu3rw5PDIyEqKf4WgvVtyOZU3E663uEe8cuB8vDisxRVtnS/4fH+1a/hwrolkQjnjWJpr1MqWFF6F4zOLeYeHlawLirSCnLeP8KMc0RAGy9OjPibigsLBwci5FSOt5qqGlvDU0joD46OIgPdkPF9BfwvDFixc7L1y4cPrq1ashgiBJMmPGjMlz586dRZd+Ltfo4UXIC7AbxAfrN27cCJ08eXI3Cg9JByUlJbfTol0tLdr5YJvqrCsvL29pIBC4ouUvVHyb6MIP6yC+jo6ONhQfki76+vr+3rlz575BCmzTbLlieHh4'+
-			'Dax7IOulO7pZGSoYDP4bxYdkArCE9fX1i6FsSLU2QK3gXLCAtXAQCov9/f2nUHxIpgBLeIYC67SOUXT9+vUGqBqthB1g/c6dO3eMIEgGOXHixDlY6pWSai+reEATC1o/JNOAFaT1jBuQ40JZ0EtNoR8OUHPYRxDEBoaGhv7WV2d4+dZ+BLEDsIB6FyXxEgSxn7D+uSVAtH6InUAvHiy1rk62giJE7IJ5z5iyYAsPCwTJFJoHkWEBAbSAiI0Y7lqGAOO5HSFIujCVAZnlQwuIZAMvVkAQu+E1h/kuklVQgEhWYFbQi9kvYjf8+BMvtv8hdmMarMZW0BIiNjI23JOtoCVE7IK1AwJYCUGyBrpjIVmDFfly2A7MghG74KNYoDsWYjt89y+2AyJZAwxfDma9iN14xiLWoUs+khU8pjIggmQLFCCSFVjcQK9VsEMkPhUVFQ'+
-			'Wtra0Lv/766yWwTpCEYZqDZQ42waTGJ598UnfHHXdowvvoo48KHn300TaCJAQfURWz4BRh4gOmTZtWQpCkMPWEYBaM2I2pFoxZMGIztwJGM2cELAcidsJrDf0BEdthlRAjMoIeLJAgiB0wh1RTFowgdoJ9wePk8uXLIat1JD6mQUlh8yR20rFw4cLiH3/8cTl8FixYUExsorm5+btff/21Fz6wTmwCel32799fB9931apVZUROjDKg55lnntE2hoaGeo8fP/4VkYxgMLiCNQpfu3ZtePXq1bsPHTp0iSgIiI/vgQGqqqq2/fnnn8NEIhobG2tLKLAufRnQ5/PlsfVJkyZN/Pjjj+vstIR2YSU+WeFnBPXKXgPeuXOnaW4TFUUYTXxtbW1HZbN+ANSCDW8Y2CGzBdy0aVMnvAh+n0oijCW+9evXSzmxED8zgxKhOeBF'+
-			'qChCFcUHmGLD8DtkRjURqio+gI0J0fwB9R3KiBCW9fX1VWwfiPDFF1+spDXjgyRFoKmntra2tLy8vGTmzJl3QsVnypQpJmH09/eH+vr6QoODg8MdHR29nZ2dl7744osLJEUCgUCliuITyeGnvFcBKxGm8uN66qmnSpcsWVJGrWc5iDje+SBIJso5c+Zo7XPvvPMOiLGbCud0smK8evWqqXKhmviU9ohmL6q6uroMLNLbb7+d8It79dVXy5944on777vvvlIyTkC4NA33w2fjxo2hHTt2HH3//fdPJ3Ltu+++23X33XcXzp49u/TLL788QStbXUQR+OBERkM0bcTtpb9W6Rqi0wVYPCqSxzLdzgbddskIUUWamppq6f95rCEacGt/MLUyE2Fg0ZYtW2xp5IVnrFu37rHvv/++zsWDmcKs2OfqMSFg9fbu3VvPymx2Mm'+
-			'vWrFKo5UKWT1xIRHQst0HLVJW0M38+ySLMGk6fPr2QCvEocQ8eoxKibxE3QctfVU8//fQ84hBYWlwkQvOwTDeV/5wmPgakCdJGXAAzeK4rA0J5y4niY0DaNm/eXEEUZ3R01MN6Qlzjkg81zrVr12a1zJcIzz//fM2yZcvG3QbpZCIGJbkBqHEm0qPhBFpaWh6D5iGiOIYFVL0MCGUrmRw5Ia2098axRYV04Jr4gJD1OrncF43HH3+8UuGseGy+YNXLf2+99Za0NcuXX35Z1Vqx4Y7l5WO1qQZYv/nz50vb0wC9JSpaQXBGMLJgY4CwV73cWGbrx6C9NZVEMUzxAZkSVbSADzzwgPTWo7y8vFS1GnHEjOkqig8cDVQYwghNRy+99NIsohDQEB0xU5Jq0Jrv/UQRHn74YaXKga4I0Ttz5kxlwubSbHgaUQuP0lkwlJmm'+
-			'T5+uzMB0yIZVcl41DctUsfxXU1OjXGiOqqoqpb4TK/bl8K4xqlBUVKRcPyotUihjASPmigNUsoT0ZeUTxSgtLS0k6mDUgh3rkg/NKH6/P+6vft++fRe6urpMASILCwuVs4AFBQV54j4o665YscIf79qzZ8+GxjNIPt3wAbFynDhVFziOwliJRM5ds2bNMBVrmyhC1YFKCRVVfaIuZpWVlYdbWlocNbbYcEZwmgBhYHii58ILWLx4sdIOnFbAd07Gv9FJbYm65jyGP6DT6Ozs7E3m/L179zome8kUoVDoOr/d3d2dlMXv6OhwWhas5cGOzIJfeeWVYz09PSHa9BD3V/v555+fPnnypOllwLVEMcRYMbt27bowZcqUPY888kipVfmQ58yZM31OzH6N2DBORA9dkVL4ioGBgetEMWgZt0/ct23btm74EAlRuifk999/V8'+
-			'4C9vf3K/OjUn5Y5i+//KKcAI8cOaJM5H++2KdkVxwE7v7jjz+UeWG9vb19MgYjj4alQ6pq0IpJUjVpJ/Pzzz8rV8s3lQFVFOG3334rZeHcCpW+i44RnEhZj2hopoCZk4jkQEBL+C5ELcLKW0Dgm2++6SSSQytUyhQlODwRASpVtIIQZ5lITjLxrSUCxKZZPWOqLhWtINQcDx8+LG0s5vb29lNiL48iGA6BykdGoN167TKWBaHsp6j1M+FV1foxwAqKExrKAEzNoKj1A8JGQ7QbYgPChIa0Q16amiRMgq3SvCAi+jwh5jKg6jQ3Nx+AbI04HEhjIBBIeVoxiXBHGZAB2RkV4XdOLg9C2pqamnYrnPVqmLriVC8D8hw6dOjSm2++uYc4FNpsdFB18TGMhmhVQ7NFA3oVaPlqj9Ms4ZYtWw7I6tuXAu6eJwRe9G+//XYF'+
-			'5hLOdtxo+CGsXr16N1hn4h7Uig0DwxOpmObv37+/btWqVQlNuwUvfNmyZW3ZrJjAs5MRH8xbDPPatba2LlQhVIfWHbd8+XKtTWZoaKj3+PHj0s2WCeKj2WodHwumqqpqW6L+cw8++GDBp59+Wmd3KDcQXzIVDvieP/zwQxOz2HD9s88+u1vG4aj0ey8oLi6+E9alrgVbiQ+orq5OOI4KCACEYKclTFZ8wF133ZXHFxfgBwNTT8huCaXNgqOJDzyhk3VfAiFs3rz5ALGJVJpawNKJ/dqyihAaok0zJclGLPHV1dXtJilgl88dWL9Um1oaGxsPqCBCaAc03LFkaweMJ76LFy8qM3bCChVEaIoRLVs7oJvFx4glQhkCmvNTg0iVBUPQItnFl67adjQRbtiwQYrZNiPiA8pAUVGRKQSF2yyfiJUI8/PzpQlNJ93A9A8//P'+
-			'BMMBjUuqvAZSnd4rOjKSbdXYAgwj179mhjX+B/8sEHH0gxDkbKrjhoXH7yyScz5kxw6tSpXtqGmNHpHX766ae09/e+8MIL7XTRTiRC+YlqUuGzzz7L+PgRiOZFXI7ukDqWBbvNGSEa0BbIsrNMAIOMFBzjmzTMH9A1E1Ynw8aNG4+xcmY6gfJZIBA4QhADtIAWsHImLcynxYUfKh1tbW1HFy1a9JVba+siLAsGcvQdBDEDATLhA/P1lpWVpdR2B2F0aTPJJRSeGX6GVlc6pCYDltkyQtg0TwhaQMROIuYLdtu4ECS7RMwXDGA2jNiF5VxxCGIXUAs2WUDMfhE74QemG7VgzILNgOvX2rVr54932Ca0Je7YseOoPu8JwqF8gMrx8Nxzz1WlY8ww+OiBkAliAsuAcfD5fHkkTQwODio3c9N44HNcFGAUtm7d2p6urrjt'+
-			'27cfJYgBs35aTwhmvdawrjiCZAxjvmAEsRtjxnSCWIK14MwR0Q6IVjASrAVnDtYTojmkqjxNw3jAWnDmMFlAViXGyogZrAVnDt7YoTtWFLAWnFHMASox+0VsxsOKfUpOWI04G1NDNFo/xG5YeDYAe0KQrKE1w6AFRLLA2FRd2haKELEXyHa1bBibYRDbYTGiAVdN1YU4gwh/QLSAiJ0wvRnuWGgBETvB6FhIVtENnkfKaRoQ+dE9sMwTVqMIERsxT9cKYDaM2AhzCAzn8B3DCGIXRhYMf7AmjNjMWIRUo0HQ65VmghNEbsToWGdhY8KECShAxBYKCwsn67luDwgwCDtzc3ML8vPzpZ8GHnE2JSUlt+fk5GgDvqgAz4MA/8sO3nPPPeUEQTJITU3NbKKPCaECbPXedttt2+n6AOyg6qxEK4hkCrB+9957r5+MVUKOTA'+
-			'gGg9cqKiom0Y1aWhHJKS4uLvvrr79Oj46OjhAESRM+ny+3vr5+ES3q5YZvDQz+52uvvfbdBDg4b968EyMjI0vo6lSojEydOvUfAwMD3dcpBEHGCVg+EB8VoQ+2ofLx+uuvr9TW2UkNDQ1+ujhID/pZuyAV4anu7u5jIQpBkCQB4c2ZM8dfXl4+i1Y8WK/beZrTLl2/fn0PbJhan5kIqRX0C/caHhoauqRdMNZuaBy02sfvFxu6+XV2jVWfNH+deC/eiSJWmqyezV8f7bli+gDWeMVdY9V9FObuE761MJ/H9zrpaQlz6xE3FK4PC9+duTZZPSds1cGgX2+6p/h8i+8Wq6vM9Byqtdw8Cq1f+IT7d9HPSiY+bZ/V3RobG1voiZusXormQiO8aCuRiMeAaGITz491PNYzxf1WwouXxljP0AnrDamWwuKHHOpLXjBRBcLu'+
-			'SYSXyc7h7yFsR9yXS5dJrFbXwAmi4RCeaXoen454YuV+TP+j52ydOHHivwKBwBVTWkkUwBrShNWCYunST3f59YdZvmjeoiQqnGQFKJ5jtR+w+oGIaYyVLqu0GP9Z1ofp9Ua1fvxLFq/3cL0A4jWiZRKFKx63ErWVGCxEGI5x/thF+nGL/4Fhua3SoG/30MNg8dqp8P4jCo/xf90MyzoYxicXAAAAAElFTkSuQmCC';
-		els.setAttribute('src',hs);
-		els.ggNormalSrc=hs;
-		hs ='';
-		hs += 'position: absolute;top: 0px;left: 0px;width: 100%;height: 100%;-webkit-user-drag:none;pointer-events:none;;';
-		els.setAttribute('style', hs);
-		els.className='ggskin ggskin_image';
-		els['ondragstart']=function() { return false; };
-		player.checkLoaded.push(els);
-		el.appendChild(els);
-		el.ggSubElement = els;
-		el.ggId="info_CB";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=false;
-		el.className="ggskin ggskin_image ";
-		el.ggType='image';
-		hs ='';
-		hs+='z-index: -6;';
-		hs+='height : 40px;';
-		hs+='left : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='opacity : 0.8;';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='visibility : hidden;';
-		hs+='width : 40px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._info_cb.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._info_cb.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "mobile")) || 
-				((player.getVariableValue('ui_mode') == "tablet"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._info_cb.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb.ggCurrentLogicStateSize == 0) {
-					me._info_cb.style.width='40px';
-					me._info_cb.style.height='40px';
-					me._info_cb.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb);
-				}
-				else if (me._info_cb.ggCurrentLogicStateSize == 1) {
-					me._info_cb.style.width='30px';
-					me._info_cb.style.height='30px';
-					me._info_cb.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb);
-				}
-				else {
-					me._info_cb.style.width='40px';
-					me._info_cb.style.height='40px';
-					me._info_cb.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb);
-				}
-			}
-		}
-		me._info_cb.logicBlock_size();
-		me._info_cb.logicBlock_scaling = function() {
-			var newLogicStateScaling;
-			if (
-				((me.elementMouseOver['sample'] == true))
-			)
-			{
-				newLogicStateScaling = 0;
-			}
-			else {
-				newLogicStateScaling = -1;
-			}
-			if (me._info_cb.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb.ggCurrentLogicStateScaling == 0) {
-					me._info_cb.ggParameter.sx = 1.3;
-					me._info_cb.ggParameter.sy = 1.3;
-					me._info_cb.style.transform=parameterToTransform(me._info_cb.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb);}, 850);
-				}
-				else {
-					me._info_cb.ggParameter.sx = 1;
-					me._info_cb.ggParameter.sy = 1;
-					me._info_cb.style.transform=parameterToTransform(me._info_cb.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb);}, 850);
-				}
-			}
-		}
-		me._info_cb.logicBlock_scaling();
-		me._info_cb.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('ProductNum') == Number("1")))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('ProductNum') != Number("1")))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._info_cb.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb.ggCurrentLogicStateVisible == 0) {
-					me._info_cb.style.visibility=(Number(me._info_cb.style.opacity)>0||!me._info_cb.style.opacity)?'inherit':'hidden';
-					me._info_cb.ggVisible=true;
-				}
-				else if (me._info_cb.ggCurrentLogicStateVisible == 1) {
-					me._info_cb.style.visibility="hidden";
-					me._info_cb.ggVisible=false;
-				}
-				else {
-					me._info_cb.style.visibility="hidden";
-					me._info_cb.ggVisible=false;
-				}
-			}
-		}
-		me._info_cb.logicBlock_visible();
-		me._info_cb.onclick=function (e) {
-			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_cb.style.transition='none';
-			me._info_cb.style.visibility='hidden';
-			me._info_cb.ggVisible=false;
-			me._info_ob.style.transition='none';
-			me._info_ob.style.visibility=(Number(me._info_ob.style.opacity)>0||!me._info_ob.style.opacity)?'inherit':'hidden';
-			me._info_ob.ggVisible=true;
-		}
-		me._info_cb.ggUpdatePosition=function (useTransition) {
-		}
-		me._sample.appendChild(me._info_cb);
-		me._sample.logicBlock_visible();
-		me.elementMouseOver['sample']=false;
-		me._background_100.logicBlock_size();
-		me._background_100.logicBlock_alpha();
-		me._close_info.logicBlock_visible();
-		me._product_image.logicBlock_size();
-		me._info_ob.logicBlock_size();
-		me._info_ob.logicBlock_scaling();
-		me._info_ob.logicBlock_visible();
-		me._info_cb.logicBlock_size();
-		me._info_cb.logicBlock_scaling();
-		me._info_cb.logicBlock_visible();
-			me.ggEvent_changenode=function() {
-				me._sample.logicBlock_visible();
-				me._background_100.logicBlock_size();
-				me._background_100.logicBlock_alpha();
-				me._close_info.logicBlock_visible();
-				me._product_image.logicBlock_size();
-				me._info_ob.logicBlock_size();
-				me._info_ob.logicBlock_visible();
-				me._info_cb.logicBlock_size();
-				me._info_cb.logicBlock_visible();
-			};
-			me.ggEvent_configloaded=function() {
-				me._sample.logicBlock_visible();
-				me._background_100.logicBlock_size();
-				me._background_100.logicBlock_alpha();
-				me._close_info.logicBlock_visible();
-				me._product_image.logicBlock_size();
-				me._info_ob.logicBlock_size();
-				me._info_ob.logicBlock_visible();
-				me._info_cb.logicBlock_size();
-				me._info_cb.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_Desktop=function() {
-				me._background_100.logicBlock_size();
-				me._close_info.logicBlock_visible();
-				me._product_image.logicBlock_size();
-				me._info_ob.logicBlock_size();
-				me._info_cb.logicBlock_size();
-			};
-			me.ggEvent_varchanged_ProductNum=function() {
-				me._background_100.logicBlock_alpha();
-				me._info_ob.logicBlock_visible();
-				me._info_cb.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_product_hotspot=function() {
-				me._sample.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_ui_mode=function() {
-				me._background_100.logicBlock_size();
-				me._product_image.logicBlock_size();
-				me._info_ob.logicBlock_size();
-				me._info_cb.logicBlock_size();
-			};
-			me.__div = me._sample;
-	};
-	function SkinHotspotClass_sample_2(parentScope,hotspot) {
-		var me=this;
-		var flag=false;
-		var hs='';
-		me.parentScope=parentScope;
-		me.hotspot=hotspot;
-		var nodeId=String(hotspot.url);
-		nodeId=(nodeId.charAt(0)=='{')?nodeId.substr(1, nodeId.length - 2):''; // }
-		me.ggUserdata=skin.player.getNodeUserdata(nodeId);
-		me.elementMouseDown={};
-		me.elementMouseOver={};
-		me.findElements=function(id,regex) {
-			return skin.findElements(id,regex);
-		}
-		el=me._sample_2=document.createElement('div');
-		el.ggId="Sample 2";
-		el.ggDx=42;
-		el.ggDy=45;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=false;
-		el.className="ggskin ggskin_hotspot ";
-		el.ggType='hotspot';
-		hs ='';
-		hs+='height : 0px;';
-		hs+='left : calc(50% - ((0px + 0px) / 2) + 42px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((0px + 0px) / 2) + 45px);';
-		hs+='visibility : hidden;';
-		hs+='width : 0px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._sample_2.ggIsActive=function() {
-			return player.getCurrentNode()==this.ggElementNodeId();
-		}
-		el.ggElementNodeId=function() {
-			if (me.hotspot.url!='' && me.hotspot.url.charAt(0)=='{') { // }
-				return me.hotspot.url.substr(1, me.hotspot.url.length - 2);
-			} else {
-				if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-					return this.parentNode.ggElementNodeId();
-				} else {
-					return player.getCurrentNode();
-				}
-			}
-		}
-		me._sample_2.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('product_hotspot') == true))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('product_hotspot') == false))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._sample_2.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._sample_2.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._sample_2.style.transition='';
-				if (me._sample_2.ggCurrentLogicStateVisible == 0) {
-					me._sample_2.style.visibility=(Number(me._sample_2.style.opacity)>0||!me._sample_2.style.opacity)?'inherit':'hidden';
-					me._sample_2.ggVisible=true;
-				}
-				else if (me._sample_2.ggCurrentLogicStateVisible == 1) {
-					me._sample_2.style.visibility="hidden";
-					me._sample_2.ggVisible=false;
-				}
-				else {
-					me._sample_2.style.visibility="hidden";
-					me._sample_2.ggVisible=false;
-				}
-			}
-		}
-		me._sample_2.logicBlock_visible();
-		me._sample_2.onclick=function (e) {
-			player.triggerEvent('hsproxyclick', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample_2.ondblclick=function (e) {
-			player.triggerEvent('hsproxydblclick', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample_2.onmouseenter=function (e) {
-			player.setActiveHotspot(me.hotspot);
-			me.elementMouseOver['sample_2']=true;
-			me._info_ob0.logicBlock_scaling();
-			me._info_cb0.logicBlock_scaling();
-			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample_2.onmouseleave=function (e) {
-			player.setActiveHotspot(null);
-			me.elementMouseOver['sample_2']=false;
-			me._info_ob0.logicBlock_scaling();
-			me._info_cb0.logicBlock_scaling();
-			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
-		}
-		me._sample_2.ggUpdatePosition=function (useTransition) {
-		}
-		el=me._background_200=document.createElement('div');
-		el.ggId="Background 200";
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_rectangle ";
-		el.ggType='rectangle';
-		hs ='';
-		hs+='z-index: -5;';
-		hs+=cssPrefix + 'background-clip : padding-box;';
-		hs+='background-clip : padding-box;';
-		hs+='background : rgba(26,26,26,0.392157);';
-		hs+='border : 3px solid rgba(79,79,79,0.392157);';
-		hs+='border-radius : 5px;';
-		hs+='height : 250px;';
-		hs+='left : 30px;';
-		hs+='opacity : 0;';
-		hs+='position : absolute;';
-		hs+='top : -22px;';
-		hs+='visibility : hidden;';
-		hs+='width : 250px;';
-		hs+='pointer-events:auto;';
-		hs+='backdrop-filter: blur(50px) grayscale(0%); -webkit-backdrop-filter: blur(50px) grayscale(0%);';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._background_200.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._background_200.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "mobile")) || 
-				((player.getVariableValue('ui_mode') == "tablet"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._background_200.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._background_200.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_200.style.transition='width 0s, height 0s, opacity 0s';
-				if (me._background_200.ggCurrentLogicStateSize == 0) {
-					me._background_200.style.width='400px';
-					me._background_200.style.height='400px';
-					skin.updateSize(me._background_200);
-				}
-				else if (me._background_200.ggCurrentLogicStateSize == 1) {
-					me._background_200.style.width='250px';
-					me._background_200.style.height='250px';
-					skin.updateSize(me._background_200);
-				}
-				else {
-					me._background_200.style.width='250px';
-					me._background_200.style.height='250px';
-					skin.updateSize(me._background_200);
-				}
-			}
-		}
-		me._background_200.logicBlock_size();
-		me._background_200.logicBlock_alpha = function() {
-			var newLogicStateAlpha;
-			if (
-				((player.getVariableValue('ProductNum') == Number("2")))
-			)
-			{
-				newLogicStateAlpha = 0;
-			}
-			else if (
-				((player.getVariableValue('ProductNum') != Number("2")))
-			)
-			{
-				newLogicStateAlpha = 1;
-			}
-			else {
-				newLogicStateAlpha = -1;
-			}
-			if (me._background_200.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
-				me._background_200.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_200.style.transition='width 0s, height 0s, opacity 0s';
-				if (me._background_200.ggCurrentLogicStateAlpha == 0) {
-					me._background_200.style.visibility=me._background_200.ggVisible?'inherit':'hidden';
-					me._background_200.style.opacity=1;
-				}
-				else if (me._background_200.ggCurrentLogicStateAlpha == 1) {
-					me._background_200.style.visibility="hidden";
-					me._background_200.style.opacity=0;
-				}
-				else {
-					me._background_200.style.visibility="hidden";
-					me._background_200.style.opacity=0;
-				}
-			}
-		}
-		me._background_200.logicBlock_alpha();
-		me._background_200.ggUpdatePosition=function (useTransition) {
-		}
-		el=me._close_info0=document.createElement('div');
-		els=me._close_info0__text=document.createElement('div');
-		el.className='ggskin ggskin_textdiv';
-		el.ggTextDiv=els;
-		el.ggId="close info";
-		el.ggDx=0;
-		el.ggDy=140;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=false;
-		el.className="ggskin ggskin_text tooltip";
-		el.ggType='text';
-		hs ='';
-		hs+='border : 0px solid #000000;';
-		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 20px;';
-		hs+='left : calc(50% - ((250px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((20px + 0px) / 2) + 140px);';
-		hs+='visibility : hidden;';
-		hs+='width : 250px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		hs ='';
-		hs += 'box-sizing: border-box;';
-		hs+='width: 100%;';
-		hs+='height: 100%;';
-		hs+='font-size: 15px;';
-		hs+='font-weight: lighter;';
-		hs+='text-align: center;';
-		hs+='white-space: pre;';
-		hs+='padding: 0px;';
-		hs+='overflow: hidden;';
-		els.setAttribute('style',hs);
-		me._close_info0.ggUpdateText=function() {
-			var params = [];
-			var hs = player._("Double tap outside to close", params);
-			if (hs!=this.ggText) {
-				this.ggText=hs;
-				this.ggTextDiv.innerHTML=hs;
-				if (this.ggUpdatePosition) this.ggUpdatePosition();
-			}
-		}
-		me._close_info0.ggUpdateText();
-		el.appendChild(els);
-		me._close_info0.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._close_info0.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('closeinfo') <= Number("1")))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else if (
-				((player.getVariableValue('closeinfo') > Number("1")))
-			)
-			{
-				newLogicStateVisible = 2;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._close_info0.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._close_info0.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._close_info0.style.transition='';
-				if (me._close_info0.ggCurrentLogicStateVisible == 0) {
-					me._close_info0.style.visibility="hidden";
-					me._close_info0.ggVisible=false;
-				}
-				else if (me._close_info0.ggCurrentLogicStateVisible == 1) {
-					me._close_info0.style.visibility=(Number(me._close_info0.style.opacity)>0||!me._close_info0.style.opacity)?'inherit':'hidden';
-					me._close_info0.ggVisible=true;
-				}
-				else if (me._close_info0.ggCurrentLogicStateVisible == 2) {
-					me._close_info0.style.visibility="hidden";
-					me._close_info0.ggVisible=false;
-				}
-				else {
-					me._close_info0.style.visibility="hidden";
-					me._close_info0.ggVisible=false;
-				}
-			}
-		}
-		me._close_info0.logicBlock_visible();
-		me._close_info0.ggUpdatePosition=function (useTransition) {
-		}
-		me._background_200.appendChild(me._close_info0);
-		el=me._product_name0=document.createElement('div');
-		els=me._product_name0__text=document.createElement('div');
-		el.className='ggskin ggskin_textdiv';
-		el.ggTextDiv=els;
-		el.ggId="Product name";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_text tooltip";
-		el.ggType='text';
-		hs ='';
-		hs+='border : 0px solid #000000;';
-		hs+='color : rgba(255,255,255,1);';
-		hs+='height : 40px;';
-		hs+='left : calc(50% - ((200px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='visibility : inherit;';
-		hs+='width : 200px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		hs ='';
-		hs += 'box-sizing: border-box;';
-		hs+='width: 100%;';
-		hs+='height: 100%;';
-		hs+='font-size: 14px;';
-		hs+='font-weight: 500;';
-		hs+='text-align: center;';
-		hs+='white-space: pre;';
-		hs+='padding: 0px;';
-		hs+='overflow: hidden;';
-		els.setAttribute('style',hs);
-		me._product_name0.ggUpdateText=function() {
-			var params = [];
-			var hs = player._("Kohler\nwidespread bridge", params);
-			if (hs!=this.ggText) {
-				this.ggText=hs;
-				this.ggTextDiv.innerHTML=hs;
-				if (this.ggUpdatePosition) this.ggUpdatePosition();
-			}
-		}
-		me._product_name0.ggUpdateText();
-		el.appendChild(els);
-		me._product_name0.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._product_name0.ggUpdatePosition=function (useTransition) {
-		}
-		me._background_200.appendChild(me._product_name0);
-		el=me._product_image0=document.createElement('div');
-		els=me._product_image0__img=document.createElement('img');
-		els.className='ggskin ggskin_product_image0';
-		hs=basePath + 'images/product_image0.png';
-		els.setAttribute('src',hs);
-		els.ggNormalSrc=hs;
-		hs ='';
-		hs += 'position: absolute;top: 0px;left: 0px;width: 100%;height: 100%;-webkit-user-drag:none;pointer-events:none;;';
-		els.setAttribute('style', hs);
-		els.className='ggskin ggskin_image';
-		els['ondragstart']=function() { return false; };
-		player.checkLoaded.push(els);
-		el.appendChild(els);
-		el.ggSubElement = els;
-		el.ggId="Product image";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_image ";
-		el.ggType='image';
-		hs ='';
-		hs+='height : 170px;';
-		hs+='left : calc(50% - ((170px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((170px + 0px) / 2) + 0px);';
-		hs+='visibility : inherit;';
-		hs+='width : 170px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._product_image0.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._product_image0.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "tablet")) || 
-				((player.getVariableValue('ui_mode') == "mobile"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._product_image0.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._product_image0.ggCurrentLogicStateSize = newLogicStateSize;
-				me._product_image0.style.transition='width 0s, height 0s';
-				if (me._product_image0.ggCurrentLogicStateSize == 0) {
-					me._product_image0.style.width='350px';
-					me._product_image0.style.height='350px';
-					me._product_image0.style.left = 'calc(50% - (350px / 2))';
-					me._product_image0.style.top = 'calc(50% - (350px / 2))';
-					skin.updateSize(me._product_image0);
-				}
-				else if (me._product_image0.ggCurrentLogicStateSize == 1) {
-					me._product_image0.style.width='220px';
-					me._product_image0.style.height='220px';
-					me._product_image0.style.left = 'calc(50% - (220px / 2))';
-					me._product_image0.style.top = 'calc(50% - (220px / 2))';
-					skin.updateSize(me._product_image0);
-				}
-				else {
-					me._product_image0.style.width='170px';
-					me._product_image0.style.height='170px';
-					me._product_image0.style.left = 'calc(50% - (170px / 2))';
-					me._product_image0.style.top = 'calc(50% - (170px / 2))';
-					skin.updateSize(me._product_image0);
-				}
-			}
-		}
-		me._product_image0.logicBlock_size();
-		me._product_image0.ggUpdatePosition=function (useTransition) {
-		}
-		me._background_200.appendChild(me._product_image0);
-		me._sample_2.appendChild(me._background_200);
-		el=me._info_ob0=document.createElement('div');
-		els=me._info_ob0__img=document.createElement('img');
-		els.className='ggskin ggskin_info_ob0';
-		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
-			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
-			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
-			'QD1VhawSiCgWLGA0YLZwTUA4FKZK3BGUExCxcuLF2xYkVZLBYb6e7uLsh4jKIRog/F0Y4RLJABdyDRbd26taqlpeWb5cuXV4nzvb29zw4cOPD/QhOicEglzaER4iKNjY1VmzdvXrp27dra2bNnl9rTSYxnz579ftOmTT+/fPkywQoISysY1i97rF+/vnLbtm1fcYtX5yQ6O/Pnzy9vb2+vO3jwYMHE55YNXpG81BWYHlTE7tu3r6a+vv4ruYidLMuWLatkhcVEHRDCmx4kOi64Si68b6cjOplAIJDRUuYT48vMjesOdcApkqleNx0uX758nxUQ8oqgRaj/Zaaurq68tbX168nW66bC06dPB8+cOVNQAiQLKKp+sIAp+NJ6XSY+fvyYuHTp0t3Tp093swJDXpkBdUCJbNbrnCDRXb9+/f6VK1ciFy5ceMYKFDk2DLph'+
-			'mDv1OgFEl4w8J8QsggtNhG7W6yC6yVNQ/YBu1usguqlhqQPms/Vzs14H0U0POThR3nrDuFWvg+i+HNnomQLMByso6nUbNmyonTdvXjnLEhBd1tEsIyG5zqFDh2q3bNnydbaL2K6urkcdHR3dN27cGBwYGCgobxW3sXRE5zq7du36lrxKWJY5fvz4r4XqNOoyPnNapnHEAFCIdVomxoOBSoTBy5siGOQWY2NjPkt0LBTBQCXypCRERgCeYTZCUAcEqkF8QOAl5nrBeTEWfPv27Uh5eXkJyzL9/f0jDLjBhDuWHKstV9m7d+9NBnIGMSnJEiXf70dpDNRgiQ8oKoNoiABVJK2YDvEBlVBHdNJKSQCoAiF6gdf48io40dWrV78PhUJZd8fauXPnL3DHyj6WaZn5sExDZWVleTY9oIH7mB7RsmsMACpIWiuOQEsYKMSXV3'+
-			'NC3KKxsXHpxo0bPZkLMjQ0NPLo0aO3165dG2R5hhwSOi/qgG6xZ8+e75jHvHr1Kn7x4sW758+fj+Rbg0j3B0R01JkNTbaiPwSKJc23S1keYGjOZ/oDgpkPCfHkyZObT506VcdyHKMI1stgPxofuUVra2v9jh07sh46TjXmUByK39zjxIkTf2U5DpwRchijXhhmOYrc94w6YI7Ci+FalqPIPS+oA+Yo1dXVf2Y5iuwNgxjROQBF5/rw4cPI4ODg2/7+/jhn5N69ezGWwyBK/gzASVjPnz9/++bNm5FIJBJ/8OBBnCZG5WFkLnNOCIKUuwSNYAwPDyceP34cI2G9f/8+0dfXF89zYU2W5CDlYHIIYXHxxElUL168iJOwaOz21q1bsQIX1mRJdkaAFUymo6PjZjQajT98+PAtLTDd09MD59TsQGIjBWpFsncqsJKPDgAz'+
-			'BN0h0HRGAMArdAuISekzB1pWYsGCBSU1NTXl4XC4PBgMllRVVQUp9MjcuXNLQ6FQMBAIlNB3W7Vq1Y8sN9GSXPKBd5Cb1f79+7+byrwWagyxHMVYJ8RaBwTeUVFRUVKAk6rG3bFgAYFqLBPT4ZIPvMB0x8r3teLAjATrhABPQWwY4D1maA7gLTSO3Nvb+/tUriHvGZYHoB9wBsDHnCP0wwoQREYAyqGO6KT1ggFQBfUDWuaEoBgGKrHEiEY/IFCNvDQIumGAJyTFBwRANZiYDjwDQ3HAUxAbBniG4ZA6UQTDAgKVCH9ALFgNPAUWEHiCKIIJWECgHHmFVoTmAF6gWUJzwAIClSStF4zxYKCSpPWCCRTDQBWOa8UBoIrxuER5VAeMRqMxijLKsgzF+mMg61hiRBsncroI3r59+38ZyDks3jBohACVoA4IPEMucSFAoB'+
-			'xh/fSREBS9wCsQohd4BuqAwDOS+gFhBYFKLCMhxurVECFQhmwB/aJJjMYIUIVs7OCQCrzAGqASxS9QjE9U+7BgNVCOpSMa1g+oRg7PhpEQ4Bn6vGBYQOABYqkuNEKAJ1CxqxfDmBUHlCPHiEaIXqCcJH9AWECgEqE30x0LFhCoBNGxgKcYBs9njoTAAgKVGB5Y1gWrIUKgEHO5VnOlJBTDQCHCIVArkgeGAVCFWQTTP2gJA8WYYjO9Yfx+fykDQAH26FiP6WDWrFkQIFBCMBisMErdPhJgJ50sLi4uLysrK2cAuEgoFJpbVFRUQvtcgFES4HWRuHjx4loGgIvU19evYMacEC7An/xz5sz5N98fohNcnd/ACgK3IOu3ZMmSMJtohPw6q7Oz82NdXd1sfrCON0SKKisrl/b3998fGxsbZQBkiUAgUNzU1LSBV/WKtfGJ'+
-			'wf84cuTIlVmUuGbNmq7R0dHNfHcRNUYWLVq0bGhoKDLCYQB8IWT5SHxchAE6psbH0aNHd+v7IlNzc3OYb67xxLDoF+QivBeJRH6LcxgAU4SEt3LlynBtbW0Nb3iIUbcoL2kbDh8+3EcHlt5nIUJuBcO2eyWGh4cH9Qsm+g3NRKdz8nl7R7dlZrxxjdOYtHyd/V6yE0W6d3J6tnx9qufa348QnVfSNU7DR5p0H218Y80njzoZ76JJ+0k3tF2v2f7vwrXJ6Tma0wCDcb3lnvbnO/zf0g2VWZ7DtVZcwuHti4Dt/t38Z7cQn37O6W4tLS0neMaTTh9Fd6GxfWgnkdjTiFRis+dPl57umfbzTsLL9I7pnmGgGR2pjsKSpxwaW1kwKQUi7slsH1Pkke9hO066r/ReFrE6XUMZ7IbD9kzL8+T3yCRW6Y/pDc/zz9LS0n+1tb'+
-			'VZgsmnHH8ja8hfbB0plm/D/FTYeJjjh5YtymSFM1UB2vM4nSec/kDs75juvZzexfzNijFMvz+l9ZM/sv16nzQKYL/GbpnswrWnO4naSQwOItTS5J+4yEh3+B2YltvpHYzjPp5MFu8mF95/7MIT/AHTXXg4VTlQ2wAAAABJRU5ErkJggg==';
-		els.setAttribute('src',hs);
-		els.ggNormalSrc=hs;
-		hs ='';
-		hs += 'position: absolute;top: 0px;left: 0px;width: 100%;height: 100%;-webkit-user-drag:none;pointer-events:none;;';
-		els.setAttribute('style', hs);
-		els.className='ggskin ggskin_image';
-		els['ondragstart']=function() { return false; };
-		player.checkLoaded.push(els);
-		el.appendChild(els);
-		el.ggSubElement = els;
-		el.ggId="info_OB";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=true;
-		el.className="ggskin ggskin_image ";
-		el.ggType='image';
-		hs ='';
-		hs+='z-index: -6;';
-		hs+='height : 40px;';
-		hs+='left : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='visibility : inherit;';
-		hs+='width : 40px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._info_ob0.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._info_ob0.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "mobile")) || 
-				((player.getVariableValue('ui_mode') == "tablet"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._info_ob0.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_ob0.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_ob0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob0.ggCurrentLogicStateSize == 0) {
-					me._info_ob0.style.width='40px';
-					me._info_ob0.style.height='40px';
-					me._info_ob0.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob0.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob0);
-				}
-				else if (me._info_ob0.ggCurrentLogicStateSize == 1) {
-					me._info_ob0.style.width='30px';
-					me._info_ob0.style.height='30px';
-					me._info_ob0.style.left = 'calc(50% - (30px / 2))';
-					me._info_ob0.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_ob0);
-				}
-				else {
-					me._info_ob0.style.width='40px';
-					me._info_ob0.style.height='40px';
-					me._info_ob0.style.left = 'calc(50% - (40px / 2))';
-					me._info_ob0.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_ob0);
-				}
-			}
-		}
-		me._info_ob0.logicBlock_size();
-		me._info_ob0.logicBlock_scaling = function() {
-			var newLogicStateScaling;
-			if (
-				((me.elementMouseOver['sample_2'] == true))
-			)
-			{
-				newLogicStateScaling = 0;
-			}
-			else {
-				newLogicStateScaling = -1;
-			}
-			if (me._info_ob0.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_ob0.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_ob0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob0.ggCurrentLogicStateScaling == 0) {
-					me._info_ob0.ggParameter.sx = 1.3;
-					me._info_ob0.ggParameter.sy = 1.3;
-					me._info_ob0.style.transform=parameterToTransform(me._info_ob0.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob0);}, 850);
-				}
-				else {
-					me._info_ob0.ggParameter.sx = 1;
-					me._info_ob0.ggParameter.sy = 1;
-					me._info_ob0.style.transform=parameterToTransform(me._info_ob0.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_ob0);}, 850);
-				}
-			}
-		}
-		me._info_ob0.logicBlock_scaling();
-		me._info_ob0.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('ProductNum') != Number("2")))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('ProductNum') == Number("2")))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._info_ob0.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_ob0.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_ob0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_ob0.ggCurrentLogicStateVisible == 0) {
-					me._info_ob0.style.visibility=(Number(me._info_ob0.style.opacity)>0||!me._info_ob0.style.opacity)?'inherit':'hidden';
-					me._info_ob0.ggVisible=true;
-				}
-				else if (me._info_ob0.ggCurrentLogicStateVisible == 1) {
-					me._info_ob0.style.visibility="hidden";
-					me._info_ob0.ggVisible=false;
-				}
-				else {
-					me._info_ob0.style.visibility=(Number(me._info_ob0.style.opacity)>0||!me._info_ob0.style.opacity)?'inherit':'hidden';
-					me._info_ob0.ggVisible=true;
-				}
-			}
-		}
-		me._info_ob0.logicBlock_visible();
-		me._info_ob0.onclick=function (e) {
-			if (
-				(
-					((player.getVariableValue('ProductNum') == Number("2")))
-				)
-			) {
-				if (player.transitionsDisabled) {
-					me._background_200.style.transition='none';
-				} else {
-					me._background_200.style.transition='all 500ms ease-out 0ms';
-				}
-				me._background_200.style.opacity='0';
-				me._background_200.style.visibility='hidden';
-			}
-			player.setVariableValue('closeinfo', player.getVariableValue('closeinfo') + Number("1.00"));
-			if (
-				(
-					((player.getVariableValue('ProductNum') != Number("2")))
-				)
-			) {
-				if (player.transitionsDisabled) {
-					me._background_200.style.transition='none';
-				} else {
-					me._background_200.style.transition='all 500ms ease-out 0ms';
-				}
-				me._background_200.style.opacity='1';
-				me._background_200.style.visibility=me._background_200.ggVisible?'inherit':'hidden';
-			}
-			if (
-				(
-					((player.getVariableValue('ProductNum') != Number("2")))
-				)
-			) {
-				player.moveTo(me.hotspot.pan,me.hotspot.tilt,"100","1.0000");
-			}
-			if (
-				(
-					((player.getVariableValue('Desktop') == true))
-				)
-			) {
-				var list=me.findElements("Product image",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=50;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('ui_mode') == "mobile")) || 
-					((player.getVariableValue('ui_mode') == "tablet"))
-				)
-			) {
-				var list=me.findElements("Product image",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=35;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('Desktop') == true))
-				)
-			) {
-				var list=me.findElements("Product name",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=-150;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('ui_mode') == "tablet")) || 
-					((player.getVariableValue('ui_mode') == "mobile"))
-				)
-			) {
-				var list=me.findElements("Product name",true);
-				while(list.length>0) {
-					var e=list.pop();
-					if (player.transitionsDisabled) {
-						e.style.transition='none';
-					} else {
-						e.style.transition='all 0ms ease-out 0ms';
-					}
-					e.ggParameter.rx=0;e.ggParameter.ry=-80;
-					e.style.transform=parameterToTransform(e.ggParameter);
-				}
-			}
-			if (
-				(
-					((player.getVariableValue('ProductNum') != Number("2")))
-				)
-			) {
-				player.setVariableValue('ProductNum', Number("2.00"));
-			}
-			me._info_cb0.style.transition='none';
-			me._info_cb0.style.visibility=(Number(me._info_cb0.style.opacity)>0||!me._info_cb0.style.opacity)?'inherit':'hidden';
-			me._info_cb0.ggVisible=true;
-			me._info_ob0.style.transition='none';
-			me._info_ob0.style.visibility='hidden';
-			me._info_ob0.ggVisible=false;
-		}
-		me._info_ob0.ggUpdatePosition=function (useTransition) {
-		}
-		me._sample_2.appendChild(me._info_ob0);
-		el=me._info_cb0=document.createElement('div');
-		els=me._info_cb0__img=document.createElement('img');
-		els.className='ggskin ggskin_info_cb0';
-		hs='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAACXBIWXMAACxLAAAsSwGlPZapAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAv2SURBVHgB7Z1baBRZGsdPt7lom/RG0+slEGkHTQYho6DzshNQV1YFLxMJgRBEiQ8u+BDvEnxR32QWfN59CSwO7sAgOoi4LLj6oAPKIIkhoAZt7Theko5GW40dTWrOV6lTOVVd3Z3ErlPp7v8PYl3OqYupf75z+853fCwFDQ0NFWVlZbv57jqfz7eKb8N8q6fRVuzbj53yZErPlH+y+dKdk9MypQv8fr8l3UCT30U+1jTNPCdtfRoljOd3zCvfXM5j5NOcnp/mneRnmHmN3aRn2p/ndG2q97Ldwyfdl7Z9PEuUb38aGxu72d7eHnV6js9+goQXCAQO8Jvu54'+
-			'cVk/3AUxHAZPLJeaZyv3TCnc67io8nzkuCEB9I/sXbP5RdLJZj4xs6CjDFM/VDm/hS3sOeJonQIlLxh0ZwsehbOieLjB9rTs90uqecJv0ffjh27NgPtntYBdjc3BzmD7rAd1cZN9Vf5PPnz4nR0dE4/0mk+rD243TWxH690z0y5aH7yeJwElOqfbGVf/GprpXzOJHKgkhksjaprJflXWQR2tMc7q3ZPr4uINkKStoy86dI07ELULyP8ZykC4LBYEUxx/auUa6hBtkamikkPr65xjOH6QL+l5AYGBi4++zZs/vv3r2LMwCmSHV1dcXq1atr+DYslRp9sghlAUZIfLT/6dOneE9Pzy8QHsgGoVBoLq/areNVuwAdc511l5SUNLS1tb3VyxcuvpN8E6Z9Et+dO3d+hvhAtojFYu/PnTv3vw8cOubFcl0ikfg77fuo6OUn'+
-			'IqIO1dnZ+SPEB9yALGFTU9PfqG7ItTbEreBqsoDrKJEqi69fv74H8QG3IEv4gEP7vI3xp5GRkWZqGu2mE2T9njx58hsDwEW6urqe0NZolPzFLxoe1MUC6wfchqwgb2d8ohKX6oJ+bgrDlMDNYYwBoIDh4eH3xm61X+7tB0AFZAGNIUrmZwCoRzN+xgUI6wdUQqN4tNWHOsUORAhUIbxnLEWwg4cFAG6hexCZFpCABQQKMd21TAFmcjsCIFtY6oDC8sECAi/wowECVCNrDuUu8BQIEHiCsIJ+FL9ANfL8Ez/6/4BqLJPVxA4sIVDIxHRPsQNLCFQh+gEJNEKAZ8AdC3iGqPIViRMogoEq5CgWcMcCypGHf9EPCDyDDF8Ril6gGt9ExDq45ANP8FnqgAB4BQQIPEHEDfQ7BTsEwE2E5vRWMLpggGrkiKoogoEnWEZCUA'+
-			'QD1VhawSiCgWLGA0YLZwTUA4FKZK3BGUExCxcuLF2xYkVZLBYb6e7uLsh4jKIRog/F0Y4RLJABdyDRbd26taqlpeWb5cuXV4nzvb29zw4cOPD/QhOicEglzaER4iKNjY1VmzdvXrp27dra2bNnl9rTSYxnz579ftOmTT+/fPkywQoISysY1i97rF+/vnLbtm1fcYtX5yQ6O/Pnzy9vb2+vO3jwYMHE55YNXpG81BWYHlTE7tu3r6a+vv4ruYidLMuWLatkhcVEHRDCmx4kOi64Si68b6cjOplAIJDRUuYT48vMjesOdcApkqleNx0uX758nxUQ8oqgRaj/Zaaurq68tbX168nW66bC06dPB8+cOVNQAiQLKKp+sIAp+NJ6XSY+fvyYuHTp0t3Tp093swJDXpkBdUCJbNbrnCDRXb9+/f6VK1ciFy5ceMYKFDk2DLph'+
-			'mDv1OgFEl4w8J8QsggtNhG7W6yC6yVNQ/YBu1usguqlhqQPms/Vzs14H0U0POThR3nrDuFWvg+i+HNnomQLMByso6nUbNmyonTdvXjnLEhBd1tEsIyG5zqFDh2q3bNnydbaL2K6urkcdHR3dN27cGBwYGCgobxW3sXRE5zq7du36lrxKWJY5fvz4r4XqNOoyPnNapnHEAFCIdVomxoOBSoTBy5siGOQWY2NjPkt0LBTBQCXypCRERgCeYTZCUAcEqkF8QOAl5nrBeTEWfPv27Uh5eXkJyzL9/f0jDLjBhDuWHKstV9m7d+9NBnIGMSnJEiXf70dpDNRgiQ8oKoNoiABVJK2YDvEBlVBHdNJKSQCoAiF6gdf48io40dWrV78PhUJZd8fauXPnL3DHyj6WaZn5sExDZWVleTY9oIH7mB7RsmsMACpIWiuOQEsYKMSXV3'+
-			'NC3KKxsXHpxo0bPZkLMjQ0NPLo0aO3165dG2R5hhwSOi/qgG6xZ8+e75jHvHr1Kn7x4sW758+fj+Rbg0j3B0R01JkNTbaiPwSKJc23S1keYGjOZ/oDgpkPCfHkyZObT506VcdyHKMI1stgPxofuUVra2v9jh07sh46TjXmUByK39zjxIkTf2U5DpwRchijXhhmOYrc94w6YI7Ci+FalqPIPS+oA+Yo1dXVf2Y5iuwNgxjROQBF5/rw4cPI4ODg2/7+/jhn5N69ezGWwyBK/gzASVjPnz9/++bNm5FIJBJ/8OBBnCZG5WFkLnNOCIKUuwSNYAwPDyceP34cI2G9f/8+0dfXF89zYU2W5CDlYHIIYXHxxElUL168iJOwaOz21q1bsQIX1mRJdkaAFUymo6PjZjQajT98+PAtLTDd09MD59TsQGIjBWpFsncqsJKPDgAz'+
-			'BN0h0HRGAMArdAuISekzB1pWYsGCBSU1NTXl4XC4PBgMllRVVQUp9MjcuXNLQ6FQMBAIlNB3W7Vq1Y8sN9GSXPKBd5Cb1f79+7+byrwWagyxHMVYJ8RaBwTeUVFRUVKAk6rG3bFgAYFqLBPT4ZIPvMB0x8r3teLAjATrhABPQWwY4D1maA7gLTSO3Nvb+/tUriHvGZYHoB9wBsDHnCP0wwoQREYAyqGO6KT1ggFQBfUDWuaEoBgGKrHEiEY/IFCNvDQIumGAJyTFBwRANZiYDjwDQ3HAUxAbBniG4ZA6UQTDAgKVCH9ALFgNPAUWEHiCKIIJWECgHHmFVoTmAF6gWUJzwAIClSStF4zxYKCSpPWCCRTDQBWOa8UBoIrxuER5VAeMRqMxijLKsgzF+mMg61hiRBsncroI3r59+38ZyDks3jBohACVoA4IPEMucSFAoB'+
-			'xh/fSREBS9wCsQohd4BuqAwDOS+gFhBYFKLCMhxurVECFQhmwB/aJJjMYIUIVs7OCQCrzAGqASxS9QjE9U+7BgNVCOpSMa1g+oRg7PhpEQ4Bn6vGBYQOABYqkuNEKAJ1CxqxfDmBUHlCPHiEaIXqCcJH9AWECgEqE30x0LFhCoBNGxgKcYBs9njoTAAgKVGB5Y1gWrIUKgEHO5VnOlJBTDQCHCIVArkgeGAVCFWQTTP2gJA8WYYjO9Yfx+fykDQAH26FiP6WDWrFkQIFBCMBisMErdPhJgJ50sLi4uLysrK2cAuEgoFJpbVFRUQvtcgFES4HWRuHjx4loGgIvU19evYMacEC7An/xz5sz5N98fohNcnd/ACgK3IOu3ZMmSMJtohPw6q7Oz82NdXd1sfrCON0SKKisrl/b3998fGxsbZQBkiUAgUNzU1LSBV/WKtfGJ'+
-			'wf84cuTIlVmUuGbNmq7R0dHNfHcRNUYWLVq0bGhoKDLCYQB8IWT5SHxchAE6psbH0aNHd+v7IlNzc3OYb67xxLDoF+QivBeJRH6LcxgAU4SEt3LlynBtbW0Nb3iIUbcoL2kbDh8+3EcHlt5nIUJuBcO2eyWGh4cH9Qsm+g3NRKdz8nl7R7dlZrxxjdOYtHyd/V6yE0W6d3J6tnx9qufa348QnVfSNU7DR5p0H218Y80njzoZ76JJ+0k3tF2v2f7vwrXJ6Tma0wCDcb3lnvbnO/zf0g2VWZ7DtVZcwuHti4Dt/t38Z7cQn37O6W4tLS0neMaTTh9Fd6GxfWgnkdjTiFRis+dPl57umfbzTsLL9I7pnmGgGR2pjsKSpxwaW1kwKQUi7slsH1Pkke9hO066r/ReFrE6XUMZ7IbD9kzL8+T3yCRW6Y/pDc/zz9LS0n+1tb'+
-			'VZgsmnHH8ja8hfbB0plm/D/FTYeJjjh5YtymSFM1UB2vM4nSec/kDs75juvZzexfzNijFMvz+l9ZM/sv16nzQKYL/GbpnswrWnO4naSQwOItTS5J+4yEh3+B2YltvpHYzjPp5MFu8mF95/7MIT/AHTXXg4VTlQ2wAAAABJRU5ErkJggg==';
-		els.setAttribute('src',hs);
-		els.ggNormalSrc=hs;
-		hs ='';
-		hs += 'position: absolute;top: 0px;left: 0px;width: 100%;height: 100%;-webkit-user-drag:none;pointer-events:none;;';
-		els.setAttribute('style', hs);
-		els.className='ggskin ggskin_image';
-		els['ondragstart']=function() { return false; };
-		player.checkLoaded.push(els);
-		el.appendChild(els);
-		el.ggSubElement = els;
-		el.ggId="info_CB";
-		el.ggDx=0;
-		el.ggDy=0;
-		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
-		el.ggVisible=false;
-		el.className="ggskin ggskin_image ";
-		el.ggType='image';
-		hs ='';
-		hs+='z-index: -6;';
-		hs+='height : 40px;';
-		hs+='left : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='position : absolute;';
-		hs+='top : calc(50% - ((40px + 0px) / 2) + 0px);';
-		hs+='visibility : hidden;';
-		hs+='width : 40px;';
-		hs+='pointer-events:auto;';
-		el.setAttribute('style',hs);
-		el.style.transformOrigin='50% 50%';
-		me._info_cb0.ggIsActive=function() {
-			if ((this.parentNode) && (this.parentNode.ggIsActive)) {
-				return this.parentNode.ggIsActive();
-			}
-			return false;
-		}
-		el.ggElementNodeId=function() {
-			if ((this.parentNode) && (this.parentNode.ggElementNodeId)) {
-				return this.parentNode.ggElementNodeId();
-			}
-			return me.ggNodeId;
-		}
-		me._info_cb0.logicBlock_size = function() {
-			var newLogicStateSize;
-			if (
-				((player.getVariableValue('Desktop') == true))
-			)
-			{
-				newLogicStateSize = 0;
-			}
-			else if (
-				((player.getVariableValue('ui_mode') == "mobile")) || 
-				((player.getVariableValue('ui_mode') == "tablet"))
-			)
-			{
-				newLogicStateSize = 1;
-			}
-			else {
-				newLogicStateSize = -1;
-			}
-			if (me._info_cb0.ggCurrentLogicStateSize != newLogicStateSize) {
-				me._info_cb0.ggCurrentLogicStateSize = newLogicStateSize;
-				me._info_cb0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb0.ggCurrentLogicStateSize == 0) {
-					me._info_cb0.style.width='40px';
-					me._info_cb0.style.height='40px';
-					me._info_cb0.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb0.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb0);
-				}
-				else if (me._info_cb0.ggCurrentLogicStateSize == 1) {
-					me._info_cb0.style.width='30px';
-					me._info_cb0.style.height='30px';
-					me._info_cb0.style.left = 'calc(50% - (30px / 2))';
-					me._info_cb0.style.top = 'calc(50% - (30px / 2))';
-					skin.updateSize(me._info_cb0);
-				}
-				else {
-					me._info_cb0.style.width='40px';
-					me._info_cb0.style.height='40px';
-					me._info_cb0.style.left = 'calc(50% - (40px / 2))';
-					me._info_cb0.style.top = 'calc(50% - (40px / 2))';
-					skin.updateSize(me._info_cb0);
-				}
-			}
-		}
-		me._info_cb0.logicBlock_size();
-		me._info_cb0.logicBlock_scaling = function() {
-			var newLogicStateScaling;
-			if (
-				((me.elementMouseOver['sample_2'] == true))
-			)
-			{
-				newLogicStateScaling = 0;
-			}
-			else {
-				newLogicStateScaling = -1;
-			}
-			if (me._info_cb0.ggCurrentLogicStateScaling != newLogicStateScaling) {
-				me._info_cb0.ggCurrentLogicStateScaling = newLogicStateScaling;
-				me._info_cb0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb0.ggCurrentLogicStateScaling == 0) {
-					me._info_cb0.ggParameter.sx = 1.3;
-					me._info_cb0.ggParameter.sy = 1.3;
-					me._info_cb0.style.transform=parameterToTransform(me._info_cb0.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb0);}, 850);
-				}
-				else {
-					me._info_cb0.ggParameter.sx = 1;
-					me._info_cb0.ggParameter.sy = 1;
-					me._info_cb0.style.transform=parameterToTransform(me._info_cb0.ggParameter);
-					setTimeout(function() {skin.updateSize(me._info_cb0);}, 850);
-				}
-			}
-		}
-		me._info_cb0.logicBlock_scaling();
-		me._info_cb0.logicBlock_visible = function() {
-			var newLogicStateVisible;
-			if (
-				((player.getVariableValue('ProductNum') == Number("2")))
-			)
-			{
-				newLogicStateVisible = 0;
-			}
-			else if (
-				((player.getVariableValue('ProductNum') != Number("2")))
-			)
-			{
-				newLogicStateVisible = 1;
-			}
-			else {
-				newLogicStateVisible = -1;
-			}
-			if (me._info_cb0.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._info_cb0.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._info_cb0.style.transition='width 0s, height 0s, transform 800ms ease 0ms';
-				if (me._info_cb0.ggCurrentLogicStateVisible == 0) {
-					me._info_cb0.style.visibility=(Number(me._info_cb0.style.opacity)>0||!me._info_cb0.style.opacity)?'inherit':'hidden';
-					me._info_cb0.ggVisible=true;
-				}
-				else if (me._info_cb0.ggCurrentLogicStateVisible == 1) {
-					me._info_cb0.style.visibility="hidden";
-					me._info_cb0.ggVisible=false;
-				}
-				else {
-					me._info_cb0.style.visibility="hidden";
-					me._info_cb0.ggVisible=false;
-				}
-			}
-		}
-		me._info_cb0.logicBlock_visible();
-		me._info_cb0.onclick=function (e) {
-			player.setVariableValue('ProductNum', Number("0.00"));
-			me._info_ob0.style.transition='none';
-			me._info_ob0.style.visibility=(Number(me._info_ob0.style.opacity)>0||!me._info_ob0.style.opacity)?'inherit':'hidden';
-			me._info_ob0.ggVisible=true;
-			me._info_cb0.style.transition='none';
-			me._info_cb0.style.visibility='hidden';
-			me._info_cb0.ggVisible=false;
-		}
-		me._info_cb0.ggUpdatePosition=function (useTransition) {
-		}
-		me._sample_2.appendChild(me._info_cb0);
-		me._sample_2.logicBlock_visible();
-		me.elementMouseOver['sample_2']=false;
-		me._background_200.logicBlock_size();
-		me._background_200.logicBlock_alpha();
-		me._close_info0.logicBlock_visible();
-		me._product_image0.logicBlock_size();
-		me._info_ob0.logicBlock_size();
-		me._info_ob0.logicBlock_scaling();
-		me._info_ob0.logicBlock_visible();
-		me._info_cb0.logicBlock_size();
-		me._info_cb0.logicBlock_scaling();
-		me._info_cb0.logicBlock_visible();
-			me.ggEvent_changenode=function() {
-				me._sample_2.logicBlock_visible();
-				me._background_200.logicBlock_size();
-				me._background_200.logicBlock_alpha();
-				me._close_info0.logicBlock_visible();
-				me._product_image0.logicBlock_size();
-				me._info_ob0.logicBlock_size();
-				me._info_ob0.logicBlock_visible();
-				me._info_cb0.logicBlock_size();
-				me._info_cb0.logicBlock_visible();
-			};
-			me.ggEvent_configloaded=function() {
-				me._sample_2.logicBlock_visible();
-				me._background_200.logicBlock_size();
-				me._background_200.logicBlock_alpha();
-				me._close_info0.logicBlock_visible();
-				me._product_image0.logicBlock_size();
-				me._info_ob0.logicBlock_size();
-				me._info_ob0.logicBlock_visible();
-				me._info_cb0.logicBlock_size();
-				me._info_cb0.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_Desktop=function() {
-				me._background_200.logicBlock_size();
-				me._close_info0.logicBlock_visible();
-				me._product_image0.logicBlock_size();
-				me._info_ob0.logicBlock_size();
-				me._info_cb0.logicBlock_size();
-			};
-			me.ggEvent_varchanged_ProductNum=function() {
-				me._background_200.logicBlock_alpha();
-				me._info_ob0.logicBlock_visible();
-				me._info_cb0.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_closeinfo=function() {
-				me._close_info0.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_product_hotspot=function() {
-				me._sample_2.logicBlock_visible();
-			};
-			me.ggEvent_varchanged_ui_mode=function() {
-				me._background_200.logicBlock_size();
-				me._product_image0.logicBlock_size();
-				me._info_ob0.logicBlock_size();
-				me._info_cb0.logicBlock_size();
-			};
-			me.__div = me._sample_2;
-	};
 	me.addSkinHotspot=function(hotspot) {
 		var hsinst = null;
-			if (hotspot.skinid=='Sample 2') {
-				hotspot.skinid = 'Sample 2';
-				hsinst = new SkinHotspotClass_sample_2(me, hotspot);
-			if (!hotspotTemplates.hasOwnProperty(hotspot.skinid)) {
-				hotspotTemplates[hotspot.skinid] = [];
-			}
-			hotspotTemplates[hotspot.skinid].push(hsinst);
-		} else
-			if (hotspot.skinid=='Sample') {
-				hotspot.skinid = 'Sample';
-				hsinst = new SkinHotspotClass_sample(me, hotspot);
-			if (!hotspotTemplates.hasOwnProperty(hotspot.skinid)) {
-				hotspotTemplates[hotspot.skinid] = [];
-			}
-			hotspotTemplates[hotspot.skinid].push(hsinst);
-		} else
 			if (hotspot.skinid=='Signature Hardware-Boyce free standing tub') {
 				hotspot.skinid = 'Signature Hardware-Boyce free standing tub';
 				hsinst = new SkinHotspotClass_signature_hardwareboyce_free_standing_tub(me, hotspot);
