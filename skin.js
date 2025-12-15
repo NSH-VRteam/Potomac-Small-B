@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.8/20986
 // Filename: NSH-360 UI.ggsk
-// Generated 2025-12-13T12:27:08
+// Generated 2025-12-15T20:14:03
 
 function pano2vrSkin(player,base) {
 	player.addVariable('Room_visibility_1F', 2, false, { ignoreInState: 0  });
@@ -29543,9 +29543,9 @@ function pano2vrSkin(player,base) {
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_changenode();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_changenode();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_changenode();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -29999,9 +29999,9 @@ function pano2vrSkin(player,base) {
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_configloaded();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_configloaded();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_configloaded();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -30447,9 +30447,9 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_varchanged_Desktop();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_varchanged_Desktop();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_varchanged_Desktop();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -30869,9 +30869,9 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_varchanged_ProductNum();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_varchanged_ProductNum();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_varchanged_ProductNum();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -31207,9 +31207,9 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_varchanged_closeinfo();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_varchanged_closeinfo();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_varchanged_closeinfo();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -31329,9 +31329,9 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_varchanged_product_hotspot();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_varchanged_product_hotspot();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_varchanged_product_hotspot();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -31431,9 +31431,9 @@ console.log(`UI Mode Set: ${player.getVariableValue("ui_mode")}`);
 					hotspotTemplates['Visual comfort - Vendome wall Sconce'][i].ggEvent_varchanged_ui_mode();
 				}
 			}
-			if (hotspotTemplates.hasOwnProperty('Captial lighting-Tara wall sconce')) {
-				for(var i = 0; i < hotspotTemplates['Captial lighting-Tara wall sconce'].length; i++) {
-					hotspotTemplates['Captial lighting-Tara wall sconce'][i].ggEvent_varchanged_ui_mode();
+			if (hotspotTemplates.hasOwnProperty('Capital lighting-Tara wall sconce')) {
+				for(var i = 0; i < hotspotTemplates['Capital lighting-Tara wall sconce'].length; i++) {
+					hotspotTemplates['Capital lighting-Tara wall sconce'][i].ggEvent_varchanged_ui_mode();
 				}
 			}
 			if (hotspotTemplates.hasOwnProperty('Visual comfort - Maverick ceiling fan')) {
@@ -38654,7 +38654,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_1.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_1.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_1.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_1.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_1.ggCurrentLogicStateSize == 0) {
 					me._background_1.style.width='400px';
 					me._background_1.style.height='400px';
@@ -38692,17 +38692,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_1.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_1.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_1.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_1.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_1.ggCurrentLogicStateAlpha == 0) {
 					me._background_1.style.visibility=me._background_1.ggVisible?'inherit':'hidden';
 					me._background_1.style.opacity=1;
 				}
 				else if (me._background_1.ggCurrentLogicStateAlpha == 1) {
-					me._background_1.style.visibility="hidden";
+					setTimeout(function() { if (me._background_1.style.opacity == 0.0) { me._background_1.style.visibility="hidden"; } }, 505);
 					me._background_1.style.opacity=0;
 				}
 				else {
-					me._background_1.style.visibility="hidden";
+					setTimeout(function() { if (me._background_1.style.opacity == 0.0) { me._background_1.style.visibility="hidden"; } }, 505);
 					me._background_1.style.opacity=0;
 				}
 			}
@@ -39632,7 +39632,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_2.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_2.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_2.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_2.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_2.ggCurrentLogicStateSize == 0) {
 					me._background_2.style.width='400px';
 					me._background_2.style.height='400px';
@@ -39670,17 +39670,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_2.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_2.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_2.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_2.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_2.ggCurrentLogicStateAlpha == 0) {
 					me._background_2.style.visibility=me._background_2.ggVisible?'inherit':'hidden';
 					me._background_2.style.opacity=1;
 				}
 				else if (me._background_2.ggCurrentLogicStateAlpha == 1) {
-					me._background_2.style.visibility="hidden";
+					setTimeout(function() { if (me._background_2.style.opacity == 0.0) { me._background_2.style.visibility="hidden"; } }, 505);
 					me._background_2.style.opacity=0;
 				}
 				else {
-					me._background_2.style.visibility="hidden";
+					setTimeout(function() { if (me._background_2.style.opacity == 0.0) { me._background_2.style.visibility="hidden"; } }, 505);
 					me._background_2.style.opacity=0;
 				}
 			}
@@ -40603,7 +40603,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_3.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_3.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_3.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_3.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_3.ggCurrentLogicStateSize == 0) {
 					me._background_3.style.width='400px';
 					me._background_3.style.height='400px';
@@ -40641,17 +40641,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_3.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_3.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_3.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_3.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_3.ggCurrentLogicStateAlpha == 0) {
 					me._background_3.style.visibility=me._background_3.ggVisible?'inherit':'hidden';
 					me._background_3.style.opacity=1;
 				}
 				else if (me._background_3.ggCurrentLogicStateAlpha == 1) {
-					me._background_3.style.visibility="hidden";
+					setTimeout(function() { if (me._background_3.style.opacity == 0.0) { me._background_3.style.visibility="hidden"; } }, 505);
 					me._background_3.style.opacity=0;
 				}
 				else {
-					me._background_3.style.visibility="hidden";
+					setTimeout(function() { if (me._background_3.style.opacity == 0.0) { me._background_3.style.visibility="hidden"; } }, 505);
 					me._background_3.style.opacity=0;
 				}
 			}
@@ -41581,7 +41581,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_4.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_4.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_4.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_4.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_4.ggCurrentLogicStateSize == 0) {
 					me._background_4.style.width='400px';
 					me._background_4.style.height='400px';
@@ -41619,17 +41619,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_4.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_4.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_4.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_4.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_4.ggCurrentLogicStateAlpha == 0) {
 					me._background_4.style.visibility=me._background_4.ggVisible?'inherit':'hidden';
 					me._background_4.style.opacity=1;
 				}
 				else if (me._background_4.ggCurrentLogicStateAlpha == 1) {
-					me._background_4.style.visibility="hidden";
+					setTimeout(function() { if (me._background_4.style.opacity == 0.0) { me._background_4.style.visibility="hidden"; } }, 505);
 					me._background_4.style.opacity=0;
 				}
 				else {
-					me._background_4.style.visibility="hidden";
+					setTimeout(function() { if (me._background_4.style.opacity == 0.0) { me._background_4.style.visibility="hidden"; } }, 505);
 					me._background_4.style.opacity=0;
 				}
 			}
@@ -42571,7 +42571,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_5.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_5.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_5.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_5.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_5.ggCurrentLogicStateSize == 0) {
 					me._background_5.style.width='400px';
 					me._background_5.style.height='400px';
@@ -42609,17 +42609,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_5.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_5.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_5.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_5.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_5.ggCurrentLogicStateAlpha == 0) {
 					me._background_5.style.visibility=me._background_5.ggVisible?'inherit':'hidden';
 					me._background_5.style.opacity=1;
 				}
 				else if (me._background_5.ggCurrentLogicStateAlpha == 1) {
-					me._background_5.style.visibility="hidden";
+					setTimeout(function() { if (me._background_5.style.opacity == 0.0) { me._background_5.style.visibility="hidden"; } }, 505);
 					me._background_5.style.opacity=0;
 				}
 				else {
-					me._background_5.style.visibility="hidden";
+					setTimeout(function() { if (me._background_5.style.opacity == 0.0) { me._background_5.style.visibility="hidden"; } }, 505);
 					me._background_5.style.opacity=0;
 				}
 			}
@@ -43549,7 +43549,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_6.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_6.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_6.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_6.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_6.ggCurrentLogicStateSize == 0) {
 					me._background_6.style.width='400px';
 					me._background_6.style.height='400px';
@@ -43587,17 +43587,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_6.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_6.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_6.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_6.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_6.ggCurrentLogicStateAlpha == 0) {
 					me._background_6.style.visibility=me._background_6.ggVisible?'inherit':'hidden';
 					me._background_6.style.opacity=1;
 				}
 				else if (me._background_6.ggCurrentLogicStateAlpha == 1) {
-					me._background_6.style.visibility="hidden";
+					setTimeout(function() { if (me._background_6.style.opacity == 0.0) { me._background_6.style.visibility="hidden"; } }, 505);
 					me._background_6.style.opacity=0;
 				}
 				else {
-					me._background_6.style.visibility="hidden";
+					setTimeout(function() { if (me._background_6.style.opacity == 0.0) { me._background_6.style.visibility="hidden"; } }, 505);
 					me._background_6.style.opacity=0;
 				}
 			}
@@ -44368,7 +44368,7 @@ me._map_pin_active.style.transform=hs; });
 			};
 			me.__div = me._visual_comfort_maverick_ceiling_fan;
 	};
-	function SkinHotspotClass_captial_lightingtara_wall_sconce(parentScope,hotspot) {
+	function SkinHotspotClass_capital_lightingtara_wall_sconce(parentScope,hotspot) {
 		var me=this;
 		var flag=false;
 		var hs='';
@@ -44382,8 +44382,8 @@ me._map_pin_active.style.transform=hs; });
 		me.findElements=function(id,regex) {
 			return skin.findElements(id,regex);
 		}
-		el=me._captial_lightingtara_wall_sconce=document.createElement('div');
-		el.ggId="Captial lighting-Tara wall sconce";
+		el=me._capital_lightingtara_wall_sconce=document.createElement('div');
+		el.ggId="Capital lighting-Tara wall sconce";
 		el.ggDx=-50;
 		el.ggDy=-10;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
@@ -44400,7 +44400,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='pointer-events:auto;';
 		el.setAttribute('style',hs);
 		el.style.transformOrigin='50% 50%';
-		me._captial_lightingtara_wall_sconce.ggIsActive=function() {
+		me._capital_lightingtara_wall_sconce.ggIsActive=function() {
 			return player.getCurrentNode()==this.ggElementNodeId();
 		}
 		el.ggElementNodeId=function() {
@@ -44414,7 +44414,7 @@ me._map_pin_active.style.transform=hs; });
 				}
 			}
 		}
-		me._captial_lightingtara_wall_sconce.logicBlock_visible = function() {
+		me._capital_lightingtara_wall_sconce.logicBlock_visible = function() {
 			var newLogicStateVisible;
 			if (
 				((player.getVariableValue('product_hotspot') == true))
@@ -44431,45 +44431,45 @@ me._map_pin_active.style.transform=hs; });
 			else {
 				newLogicStateVisible = -1;
 			}
-			if (me._captial_lightingtara_wall_sconce.ggCurrentLogicStateVisible != newLogicStateVisible) {
-				me._captial_lightingtara_wall_sconce.ggCurrentLogicStateVisible = newLogicStateVisible;
-				me._captial_lightingtara_wall_sconce.style.transition='';
-				if (me._captial_lightingtara_wall_sconce.ggCurrentLogicStateVisible == 0) {
-					me._captial_lightingtara_wall_sconce.style.visibility=(Number(me._captial_lightingtara_wall_sconce.style.opacity)>0||!me._captial_lightingtara_wall_sconce.style.opacity)?'inherit':'hidden';
-					me._captial_lightingtara_wall_sconce.ggVisible=true;
+			if (me._capital_lightingtara_wall_sconce.ggCurrentLogicStateVisible != newLogicStateVisible) {
+				me._capital_lightingtara_wall_sconce.ggCurrentLogicStateVisible = newLogicStateVisible;
+				me._capital_lightingtara_wall_sconce.style.transition='';
+				if (me._capital_lightingtara_wall_sconce.ggCurrentLogicStateVisible == 0) {
+					me._capital_lightingtara_wall_sconce.style.visibility=(Number(me._capital_lightingtara_wall_sconce.style.opacity)>0||!me._capital_lightingtara_wall_sconce.style.opacity)?'inherit':'hidden';
+					me._capital_lightingtara_wall_sconce.ggVisible=true;
 				}
-				else if (me._captial_lightingtara_wall_sconce.ggCurrentLogicStateVisible == 1) {
-					me._captial_lightingtara_wall_sconce.style.visibility="hidden";
-					me._captial_lightingtara_wall_sconce.ggVisible=false;
+				else if (me._capital_lightingtara_wall_sconce.ggCurrentLogicStateVisible == 1) {
+					me._capital_lightingtara_wall_sconce.style.visibility="hidden";
+					me._capital_lightingtara_wall_sconce.ggVisible=false;
 				}
 				else {
-					me._captial_lightingtara_wall_sconce.style.visibility="hidden";
-					me._captial_lightingtara_wall_sconce.ggVisible=false;
+					me._capital_lightingtara_wall_sconce.style.visibility="hidden";
+					me._capital_lightingtara_wall_sconce.ggVisible=false;
 				}
 			}
 		}
-		me._captial_lightingtara_wall_sconce.logicBlock_visible();
-		me._captial_lightingtara_wall_sconce.onclick=function (e) {
+		me._capital_lightingtara_wall_sconce.logicBlock_visible();
+		me._capital_lightingtara_wall_sconce.onclick=function (e) {
 			player.triggerEvent('hsproxyclick', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
-		me._captial_lightingtara_wall_sconce.ondblclick=function (e) {
+		me._capital_lightingtara_wall_sconce.ondblclick=function (e) {
 			player.triggerEvent('hsproxydblclick', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
-		me._captial_lightingtara_wall_sconce.onmouseenter=function (e) {
+		me._capital_lightingtara_wall_sconce.onmouseenter=function (e) {
 			player.setActiveHotspot(me.hotspot);
-			me.elementMouseOver['captial_lightingtara_wall_sconce']=true;
+			me.elementMouseOver['capital_lightingtara_wall_sconce']=true;
 			me._info_ob5.logicBlock_scaling();
 			me._info_cb5.logicBlock_scaling();
 			player.triggerEvent('hsproxyover', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
-		me._captial_lightingtara_wall_sconce.onmouseleave=function (e) {
+		me._capital_lightingtara_wall_sconce.onmouseleave=function (e) {
 			player.setActiveHotspot(null);
-			me.elementMouseOver['captial_lightingtara_wall_sconce']=false;
+			me.elementMouseOver['capital_lightingtara_wall_sconce']=false;
 			me._info_ob5.logicBlock_scaling();
 			me._info_cb5.logicBlock_scaling();
 			player.triggerEvent('hsproxyout', {'id': me.hotspot.id, 'url': me.hotspot.url});
 		}
-		me._captial_lightingtara_wall_sconce.ggUpdatePosition=function (useTransition) {
+		me._capital_lightingtara_wall_sconce.ggUpdatePosition=function (useTransition) {
 		}
 		el=me._background_7=document.createElement('div');
 		el.ggId="Background 7";
@@ -44527,7 +44527,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_7.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_7.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_7.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_7.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_7.ggCurrentLogicStateSize == 0) {
 					me._background_7.style.width='400px';
 					me._background_7.style.height='400px';
@@ -44565,17 +44565,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_7.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_7.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_7.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_7.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_7.ggCurrentLogicStateAlpha == 0) {
 					me._background_7.style.visibility=me._background_7.ggVisible?'inherit':'hidden';
 					me._background_7.style.opacity=1;
 				}
 				else if (me._background_7.ggCurrentLogicStateAlpha == 1) {
-					me._background_7.style.visibility="hidden";
+					setTimeout(function() { if (me._background_7.style.opacity == 0.0) { me._background_7.style.visibility="hidden"; } }, 505);
 					me._background_7.style.opacity=0;
 				}
 				else {
-					me._background_7.style.visibility="hidden";
+					setTimeout(function() { if (me._background_7.style.opacity == 0.0) { me._background_7.style.visibility="hidden"; } }, 505);
 					me._background_7.style.opacity=0;
 				}
 			}
@@ -44724,7 +44724,7 @@ me._map_pin_active.style.transform=hs; });
 		els.setAttribute('style',hs);
 		me._product_name5.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("<div class=\"ggmarkdown\"><p><strong>Captial lighting<\/strong><br \/>\nTara wall sconce<\/p>\n<div>", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>CAPITAL LIGHTING<\/strong><br \/>\nTara wall sconce<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
@@ -44839,7 +44839,7 @@ me._map_pin_active.style.transform=hs; });
 		me._product_image5.ggUpdatePosition=function (useTransition) {
 		}
 		me._background_7.appendChild(me._product_image5);
-		me._captial_lightingtara_wall_sconce.appendChild(me._background_7);
+		me._capital_lightingtara_wall_sconce.appendChild(me._background_7);
 		el=me._info_ob5=document.createElement('div');
 		els=me._info_ob5__img=document.createElement('img');
 		els.className='ggskin ggskin_info_ob5';
@@ -44944,7 +44944,7 @@ me._map_pin_active.style.transform=hs; });
 		me._info_ob5.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
-				((me.elementMouseOver['captial_lightingtara_wall_sconce'] == true))
+				((me.elementMouseOver['capital_lightingtara_wall_sconce'] == true))
 			)
 			{
 				newLogicStateScaling = 0;
@@ -45107,7 +45107,7 @@ me._map_pin_active.style.transform=hs; });
 		}
 		me._info_ob5.ggUpdatePosition=function (useTransition) {
 		}
-		me._captial_lightingtara_wall_sconce.appendChild(me._info_ob5);
+		me._capital_lightingtara_wall_sconce.appendChild(me._info_ob5);
 		el=me._info_cb5=document.createElement('div');
 		els=me._info_cb5__img=document.createElement('img');
 		els.className='ggskin ggskin_info_cb5';
@@ -45213,7 +45213,7 @@ me._map_pin_active.style.transform=hs; });
 		me._info_cb5.logicBlock_scaling = function() {
 			var newLogicStateScaling;
 			if (
-				((me.elementMouseOver['captial_lightingtara_wall_sconce'] == true))
+				((me.elementMouseOver['capital_lightingtara_wall_sconce'] == true))
 			)
 			{
 				newLogicStateScaling = 0;
@@ -45285,9 +45285,9 @@ me._map_pin_active.style.transform=hs; });
 		}
 		me._info_cb5.ggUpdatePosition=function (useTransition) {
 		}
-		me._captial_lightingtara_wall_sconce.appendChild(me._info_cb5);
-		me._captial_lightingtara_wall_sconce.logicBlock_visible();
-		me.elementMouseOver['captial_lightingtara_wall_sconce']=false;
+		me._capital_lightingtara_wall_sconce.appendChild(me._info_cb5);
+		me._capital_lightingtara_wall_sconce.logicBlock_visible();
+		me.elementMouseOver['capital_lightingtara_wall_sconce']=false;
 		me._background_7.logicBlock_size();
 		me._background_7.logicBlock_alpha();
 		me._close_info5.logicBlock_visible();
@@ -45299,7 +45299,7 @@ me._map_pin_active.style.transform=hs; });
 		me._info_cb5.logicBlock_scaling();
 		me._info_cb5.logicBlock_visible();
 			me.ggEvent_changenode=function() {
-				me._captial_lightingtara_wall_sconce.logicBlock_visible();
+				me._capital_lightingtara_wall_sconce.logicBlock_visible();
 				me._background_7.logicBlock_size();
 				me._background_7.logicBlock_alpha();
 				me._close_info5.logicBlock_visible();
@@ -45310,7 +45310,7 @@ me._map_pin_active.style.transform=hs; });
 				me._info_cb5.logicBlock_visible();
 			};
 			me.ggEvent_configloaded=function() {
-				me._captial_lightingtara_wall_sconce.logicBlock_visible();
+				me._capital_lightingtara_wall_sconce.logicBlock_visible();
 				me._background_7.logicBlock_size();
 				me._background_7.logicBlock_alpha();
 				me._close_info5.logicBlock_visible();
@@ -45336,7 +45336,7 @@ me._map_pin_active.style.transform=hs; });
 				me._close_info5.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_product_hotspot=function() {
-				me._captial_lightingtara_wall_sconce.logicBlock_visible();
+				me._capital_lightingtara_wall_sconce.logicBlock_visible();
 			};
 			me.ggEvent_varchanged_ui_mode=function() {
 				me._background_7.logicBlock_size();
@@ -45344,7 +45344,7 @@ me._map_pin_active.style.transform=hs; });
 				me._info_ob5.logicBlock_size();
 				me._info_cb5.logicBlock_size();
 			};
-			me.__div = me._captial_lightingtara_wall_sconce;
+			me.__div = me._capital_lightingtara_wall_sconce;
 	};
 	function SkinHotspotClass_visual_comfort_vendome_wall_sconce(parentScope,hotspot) {
 		var me=this;
@@ -45505,7 +45505,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_8.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_8.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_8.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_8.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_8.ggCurrentLogicStateSize == 0) {
 					me._background_8.style.width='400px';
 					me._background_8.style.height='400px';
@@ -45543,17 +45543,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_8.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_8.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_8.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_8.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_8.ggCurrentLogicStateAlpha == 0) {
 					me._background_8.style.visibility=me._background_8.ggVisible?'inherit':'hidden';
 					me._background_8.style.opacity=1;
 				}
 				else if (me._background_8.ggCurrentLogicStateAlpha == 1) {
-					me._background_8.style.visibility="hidden";
+					setTimeout(function() { if (me._background_8.style.opacity == 0.0) { me._background_8.style.visibility="hidden"; } }, 505);
 					me._background_8.style.opacity=0;
 				}
 				else {
-					me._background_8.style.visibility="hidden";
+					setTimeout(function() { if (me._background_8.style.opacity == 0.0) { me._background_8.style.visibility="hidden"; } }, 505);
 					me._background_8.style.opacity=0;
 				}
 			}
@@ -46483,7 +46483,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_9.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_9.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_9.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_9.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_9.ggCurrentLogicStateSize == 0) {
 					me._background_9.style.width='400px';
 					me._background_9.style.height='400px';
@@ -46521,17 +46521,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_9.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_9.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_9.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_9.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_9.ggCurrentLogicStateAlpha == 0) {
 					me._background_9.style.visibility=me._background_9.ggVisible?'inherit':'hidden';
 					me._background_9.style.opacity=1;
 				}
 				else if (me._background_9.ggCurrentLogicStateAlpha == 1) {
-					me._background_9.style.visibility="hidden";
+					setTimeout(function() { if (me._background_9.style.opacity == 0.0) { me._background_9.style.visibility="hidden"; } }, 505);
 					me._background_9.style.opacity=0;
 				}
 				else {
-					me._background_9.style.visibility="hidden";
+					setTimeout(function() { if (me._background_9.style.opacity == 0.0) { me._background_9.style.visibility="hidden"; } }, 505);
 					me._background_9.style.opacity=0;
 				}
 			}
@@ -47461,7 +47461,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_10.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_10.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_10.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_10.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_10.ggCurrentLogicStateSize == 0) {
 					me._background_10.style.width='400px';
 					me._background_10.style.height='400px';
@@ -47499,17 +47499,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_10.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_10.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_10.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_10.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_10.ggCurrentLogicStateAlpha == 0) {
 					me._background_10.style.visibility=me._background_10.ggVisible?'inherit':'hidden';
 					me._background_10.style.opacity=1;
 				}
 				else if (me._background_10.ggCurrentLogicStateAlpha == 1) {
-					me._background_10.style.visibility="hidden";
+					setTimeout(function() { if (me._background_10.style.opacity == 0.0) { me._background_10.style.visibility="hidden"; } }, 505);
 					me._background_10.style.opacity=0;
 				}
 				else {
-					me._background_10.style.visibility="hidden";
+					setTimeout(function() { if (me._background_10.style.opacity == 0.0) { me._background_10.style.visibility="hidden"; } }, 505);
 					me._background_10.style.opacity=0;
 				}
 			}
@@ -48459,7 +48459,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_11.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_11.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_11.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_11.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_11.ggCurrentLogicStateSize == 0) {
 					me._background_11.style.width='400px';
 					me._background_11.style.height='400px';
@@ -48497,17 +48497,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_11.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_11.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_11.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_11.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_11.ggCurrentLogicStateAlpha == 0) {
 					me._background_11.style.visibility=me._background_11.ggVisible?'inherit':'hidden';
 					me._background_11.style.opacity=1;
 				}
 				else if (me._background_11.ggCurrentLogicStateAlpha == 1) {
-					me._background_11.style.visibility="hidden";
+					setTimeout(function() { if (me._background_11.style.opacity == 0.0) { me._background_11.style.visibility="hidden"; } }, 505);
 					me._background_11.style.opacity=0;
 				}
 				else {
-					me._background_11.style.visibility="hidden";
+					setTimeout(function() { if (me._background_11.style.opacity == 0.0) { me._background_11.style.visibility="hidden"; } }, 505);
 					me._background_11.style.opacity=0;
 				}
 			}
@@ -49431,7 +49431,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_12.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_12.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_12.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_12.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_12.ggCurrentLogicStateSize == 0) {
 					me._background_12.style.width='400px';
 					me._background_12.style.height='400px';
@@ -49469,17 +49469,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_12.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_12.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_12.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_12.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_12.ggCurrentLogicStateAlpha == 0) {
 					me._background_12.style.visibility=me._background_12.ggVisible?'inherit':'hidden';
 					me._background_12.style.opacity=1;
 				}
 				else if (me._background_12.ggCurrentLogicStateAlpha == 1) {
-					me._background_12.style.visibility="hidden";
+					setTimeout(function() { if (me._background_12.style.opacity == 0.0) { me._background_12.style.visibility="hidden"; } }, 505);
 					me._background_12.style.opacity=0;
 				}
 				else {
-					me._background_12.style.visibility="hidden";
+					setTimeout(function() { if (me._background_12.style.opacity == 0.0) { me._background_12.style.visibility="hidden"; } }, 505);
 					me._background_12.style.opacity=0;
 				}
 			}
@@ -49628,7 +49628,7 @@ me._map_pin_active.style.transform=hs; });
 		els.setAttribute('style',hs);
 		me._product_name10.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HADWARE<\/strong><br \/>\nRectangular Porcelain Undermount Bathroom Sink<\/p>\n<div>", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HADRWARE<\/strong><br \/>\nRectangular Porcelain Undermount Bathroom Sink<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
@@ -50403,7 +50403,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_13.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_13.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_13.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_13.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_13.ggCurrentLogicStateSize == 0) {
 					me._background_13.style.width='400px';
 					me._background_13.style.height='400px';
@@ -50441,17 +50441,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_13.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_13.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_13.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_13.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_13.ggCurrentLogicStateAlpha == 0) {
 					me._background_13.style.visibility=me._background_13.ggVisible?'inherit':'hidden';
 					me._background_13.style.opacity=1;
 				}
 				else if (me._background_13.ggCurrentLogicStateAlpha == 1) {
-					me._background_13.style.visibility="hidden";
+					setTimeout(function() { if (me._background_13.style.opacity == 0.0) { me._background_13.style.visibility="hidden"; } }, 505);
 					me._background_13.style.opacity=0;
 				}
 				else {
-					me._background_13.style.visibility="hidden";
+					setTimeout(function() { if (me._background_13.style.opacity == 0.0) { me._background_13.style.visibility="hidden"; } }, 505);
 					me._background_13.style.opacity=0;
 				}
 			}
@@ -51375,7 +51375,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_14.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_14.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_14.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_14.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_14.ggCurrentLogicStateSize == 0) {
 					me._background_14.style.width='400px';
 					me._background_14.style.height='400px';
@@ -51413,17 +51413,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_14.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_14.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_14.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_14.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_14.ggCurrentLogicStateAlpha == 0) {
 					me._background_14.style.visibility=me._background_14.ggVisible?'inherit':'hidden';
 					me._background_14.style.opacity=1;
 				}
 				else if (me._background_14.ggCurrentLogicStateAlpha == 1) {
-					me._background_14.style.visibility="hidden";
+					setTimeout(function() { if (me._background_14.style.opacity == 0.0) { me._background_14.style.visibility="hidden"; } }, 505);
 					me._background_14.style.opacity=0;
 				}
 				else {
-					me._background_14.style.visibility="hidden";
+					setTimeout(function() { if (me._background_14.style.opacity == 0.0) { me._background_14.style.visibility="hidden"; } }, 505);
 					me._background_14.style.opacity=0;
 				}
 			}
@@ -52348,7 +52348,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_15.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_15.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_15.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_15.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_15.ggCurrentLogicStateSize == 0) {
 					me._background_15.style.width='400px';
 					me._background_15.style.height='400px';
@@ -52386,17 +52386,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_15.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_15.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_15.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_15.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_15.ggCurrentLogicStateAlpha == 0) {
 					me._background_15.style.visibility=me._background_15.ggVisible?'inherit':'hidden';
 					me._background_15.style.opacity=1;
 				}
 				else if (me._background_15.ggCurrentLogicStateAlpha == 1) {
-					me._background_15.style.visibility="hidden";
+					setTimeout(function() { if (me._background_15.style.opacity == 0.0) { me._background_15.style.visibility="hidden"; } }, 505);
 					me._background_15.style.opacity=0;
 				}
 				else {
-					me._background_15.style.visibility="hidden";
+					setTimeout(function() { if (me._background_15.style.opacity == 0.0) { me._background_15.style.visibility="hidden"; } }, 505);
 					me._background_15.style.opacity=0;
 				}
 			}
@@ -53320,7 +53320,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_16.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_16.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_16.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_16.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_16.ggCurrentLogicStateSize == 0) {
 					me._background_16.style.width='400px';
 					me._background_16.style.height='400px';
@@ -53358,17 +53358,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_16.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_16.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_16.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_16.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_16.ggCurrentLogicStateAlpha == 0) {
 					me._background_16.style.visibility=me._background_16.ggVisible?'inherit':'hidden';
 					me._background_16.style.opacity=1;
 				}
 				else if (me._background_16.ggCurrentLogicStateAlpha == 1) {
-					me._background_16.style.visibility="hidden";
+					setTimeout(function() { if (me._background_16.style.opacity == 0.0) { me._background_16.style.visibility="hidden"; } }, 505);
 					me._background_16.style.opacity=0;
 				}
 				else {
-					me._background_16.style.visibility="hidden";
+					setTimeout(function() { if (me._background_16.style.opacity == 0.0) { me._background_16.style.visibility="hidden"; } }, 505);
 					me._background_16.style.opacity=0;
 				}
 			}
@@ -54292,7 +54292,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_17.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_17.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_17.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_17.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_17.ggCurrentLogicStateSize == 0) {
 					me._background_17.style.width='400px';
 					me._background_17.style.height='400px';
@@ -54330,17 +54330,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_17.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_17.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_17.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_17.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_17.ggCurrentLogicStateAlpha == 0) {
 					me._background_17.style.visibility=me._background_17.ggVisible?'inherit':'hidden';
 					me._background_17.style.opacity=1;
 				}
 				else if (me._background_17.ggCurrentLogicStateAlpha == 1) {
-					me._background_17.style.visibility="hidden";
+					setTimeout(function() { if (me._background_17.style.opacity == 0.0) { me._background_17.style.visibility="hidden"; } }, 505);
 					me._background_17.style.opacity=0;
 				}
 				else {
-					me._background_17.style.visibility="hidden";
+					setTimeout(function() { if (me._background_17.style.opacity == 0.0) { me._background_17.style.visibility="hidden"; } }, 505);
 					me._background_17.style.opacity=0;
 				}
 			}
@@ -55264,7 +55264,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_18.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_18.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_18.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_18.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_18.ggCurrentLogicStateSize == 0) {
 					me._background_18.style.width='400px';
 					me._background_18.style.height='400px';
@@ -55302,17 +55302,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_18.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_18.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_18.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_18.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_18.ggCurrentLogicStateAlpha == 0) {
 					me._background_18.style.visibility=me._background_18.ggVisible?'inherit':'hidden';
 					me._background_18.style.opacity=1;
 				}
 				else if (me._background_18.ggCurrentLogicStateAlpha == 1) {
-					me._background_18.style.visibility="hidden";
+					setTimeout(function() { if (me._background_18.style.opacity == 0.0) { me._background_18.style.visibility="hidden"; } }, 505);
 					me._background_18.style.opacity=0;
 				}
 				else {
-					me._background_18.style.visibility="hidden";
+					setTimeout(function() { if (me._background_18.style.opacity == 0.0) { me._background_18.style.visibility="hidden"; } }, 505);
 					me._background_18.style.opacity=0;
 				}
 			}
@@ -56236,7 +56236,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_19.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_19.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_19.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_19.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_19.ggCurrentLogicStateSize == 0) {
 					me._background_19.style.width='400px';
 					me._background_19.style.height='400px';
@@ -56274,17 +56274,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_19.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_19.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_19.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_19.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_19.ggCurrentLogicStateAlpha == 0) {
 					me._background_19.style.visibility=me._background_19.ggVisible?'inherit':'hidden';
 					me._background_19.style.opacity=1;
 				}
 				else if (me._background_19.ggCurrentLogicStateAlpha == 1) {
-					me._background_19.style.visibility="hidden";
+					setTimeout(function() { if (me._background_19.style.opacity == 0.0) { me._background_19.style.visibility="hidden"; } }, 505);
 					me._background_19.style.opacity=0;
 				}
 				else {
-					me._background_19.style.visibility="hidden";
+					setTimeout(function() { if (me._background_19.style.opacity == 0.0) { me._background_19.style.visibility="hidden"; } }, 505);
 					me._background_19.style.opacity=0;
 				}
 			}
@@ -57214,7 +57214,7 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_20.ggCurrentLogicStateSize != newLogicStateSize) {
 				me._background_20.ggCurrentLogicStateSize = newLogicStateSize;
-				me._background_20.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_20.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_20.ggCurrentLogicStateSize == 0) {
 					me._background_20.style.width='400px';
 					me._background_20.style.height='400px';
@@ -57252,17 +57252,17 @@ me._map_pin_active.style.transform=hs; });
 			}
 			if (me._background_20.ggCurrentLogicStateAlpha != newLogicStateAlpha) {
 				me._background_20.ggCurrentLogicStateAlpha = newLogicStateAlpha;
-				me._background_20.style.transition='width 0s, height 0s, opacity 0s';
+				me._background_20.style.transition='width 0s, height 0s, opacity 500ms ease 0ms';
 				if (me._background_20.ggCurrentLogicStateAlpha == 0) {
 					me._background_20.style.visibility=me._background_20.ggVisible?'inherit':'hidden';
 					me._background_20.style.opacity=1;
 				}
 				else if (me._background_20.ggCurrentLogicStateAlpha == 1) {
-					me._background_20.style.visibility="hidden";
+					setTimeout(function() { if (me._background_20.style.opacity == 0.0) { me._background_20.style.visibility="hidden"; } }, 505);
 					me._background_20.style.opacity=0;
 				}
 				else {
-					me._background_20.style.visibility="hidden";
+					setTimeout(function() { if (me._background_20.style.opacity == 0.0) { me._background_20.style.visibility="hidden"; } }, 505);
 					me._background_20.style.opacity=0;
 				}
 			}
@@ -58133,9 +58133,9 @@ me._map_pin_active.style.transform=hs; });
 			}
 			hotspotTemplates[hotspot.skinid].push(hsinst);
 		} else
-			if (hotspot.skinid=='Captial lighting-Tara wall sconce') {
-				hotspot.skinid = 'Captial lighting-Tara wall sconce';
-				hsinst = new SkinHotspotClass_captial_lightingtara_wall_sconce(me, hotspot);
+			if (hotspot.skinid=='Capital lighting-Tara wall sconce') {
+				hotspot.skinid = 'Capital lighting-Tara wall sconce';
+				hsinst = new SkinHotspotClass_capital_lightingtara_wall_sconce(me, hotspot);
 			if (!hotspotTemplates.hasOwnProperty(hotspot.skinid)) {
 				hotspotTemplates[hotspot.skinid] = [];
 			}
