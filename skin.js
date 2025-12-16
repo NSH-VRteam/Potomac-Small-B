@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.8/20986
 // Filename: NSH-360 UI.ggsk
-// Generated 2025-12-16T12:30:13
+// Generated 2025-12-16T12:43:49
 
 function pano2vrSkin(player,base) {
 	player.addVariable('Room_visibility_1F', 2, false, { ignoreInState: 0  });
@@ -38891,7 +38891,7 @@ me._map_pin_active.style.transform=hs; });
 		el.ggSubElement = els;
 		el.ggId="Product image";
 		el.ggDx=0;
-		el.ggDy=15;
+		el.ggDy=0;
 		el.ggParameter={ rx:0,ry:0,a:0,sx:1,sy:1,def:'' };
 		el.ggVisible=true;
 		el.className="ggskin ggskin_image ";
@@ -38900,7 +38900,7 @@ me._map_pin_active.style.transform=hs; });
 		hs+='height : 190px;';
 		hs+='left : calc(50% - ((190px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
-		hs+='top : calc(50% - ((190px + 0px) / 2) + 15px);';
+		hs+='top : calc(50% - ((190px + 0px) / 2) + 0px);';
 		hs+='visibility : inherit;';
 		hs+='width : 190px;';
 		hs+='pointer-events:auto;';
@@ -38943,21 +38943,21 @@ me._map_pin_active.style.transform=hs; });
 					me._product_image.style.width='300px';
 					me._product_image.style.height='300px';
 					me._product_image.style.left = 'calc(50% - (300px / 2))';
-					me._product_image.style.top = 'calc(50% - (300px / 2) - (0px / 2) + 15px)';
+					me._product_image.style.top = 'calc(50% - (300px / 2))';
 					skin.updateSize(me._product_image);
 				}
 				else if (me._product_image.ggCurrentLogicStateSize == 1) {
 					me._product_image.style.width='190px';
 					me._product_image.style.height='190px';
 					me._product_image.style.left = 'calc(50% - (190px / 2))';
-					me._product_image.style.top = 'calc(50% - (190px / 2) - (0px / 2) + 15px)';
+					me._product_image.style.top = 'calc(50% - (190px / 2))';
 					skin.updateSize(me._product_image);
 				}
 				else {
 					me._product_image.style.width='190px';
 					me._product_image.style.height='190px';
 					me._product_image.style.left = 'calc(50% - (190px / 2))';
-					me._product_image.style.top = 'calc(50% - (190px / 2) - (0px / 2) + 15px)';
+					me._product_image.style.top = 'calc(50% - (190px / 2))';
 					skin.updateSize(me._product_image);
 				}
 			}
