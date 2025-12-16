@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.8/20986
 // Filename: NSH-360 UI.ggsk
-// Generated 2025-12-15T20:14:03
+// Generated 2025-12-16T12:30:13
 
 function pano2vrSkin(player,base) {
 	player.addVariable('Room_visibility_1F', 2, false, { ignoreInState: 0  });
@@ -1594,7 +1594,7 @@ function pano2vrSkin(player,base) {
 		el.ggHPercentVisible = 1.0;
 		el.ggIsDragging = false;
 		hs ='';
-		hs+='height : 249px;';
+		hs+='height : 224px;';
 		hs+='left : 0px;';
 		hs+='overflow-x : visible;';
 		hs+='overflow-y : visible;';
@@ -2094,7 +2094,7 @@ function pano2vrSkin(player,base) {
 		hs ='';
 		hs+='z-index: -5;';
 		hs+='border : 0px solid #000000;';
-		hs+='height : 250px;';
+		hs+='height : 225px;';
 		hs+='left : calc(50% - ((110px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
 		hs+='top : 0px;';
@@ -16186,7 +16186,7 @@ function pano2vrSkin(player,base) {
 		el.ggHPercentVisible = 1.0;
 		el.ggIsDragging = false;
 		hs ='';
-		hs+='height : 349px;';
+		hs+='height : 314px;';
 		hs+='left : 0px;';
 		hs+='overflow-x : visible;';
 		hs+='overflow-y : visible;';
@@ -16686,7 +16686,7 @@ function pano2vrSkin(player,base) {
 		hs ='';
 		hs+='z-index: -5;';
 		hs+='border : 0px solid #000000;';
-		hs+='height : 350px;';
+		hs+='height : 315px;';
 		hs+='left : calc(50% - ((148px + 0px) / 2) + 0px);';
 		hs+='position : absolute;';
 		hs+='top : 0px;';
@@ -49628,7 +49628,7 @@ me._map_pin_active.style.transform=hs; });
 		els.setAttribute('style',hs);
 		me._product_name10.ggUpdateText=function() {
 			var params = [];
-			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HADRWARE<\/strong><br \/>\nRectangular Porcelain Undermount Bathroom Sink<\/p>\n<div>", params);
+			var hs = player._("<div class=\"ggmarkdown\"><p><strong>SIGNATURE HARDWARE<\/strong><br \/>\nRectangular Porcelain Undermount Bathroom Sink<\/p>\n<div>", params);
 			if (hs!=this.ggText) {
 				this.ggText=hs;
 				this.ggTextDiv.innerHTML=hs;
